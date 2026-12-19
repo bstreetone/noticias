@@ -276,12 +276,12 @@ def gemini(cands, cupos, perfil):
         cand = [m for m in fl if m == modelo] + est + ["gemini-flash-latest"]
     except Exception as e:
         print("No pude listar modelos:", str(e)[:100])
-    for m in cand[:6]:
+    for m in cand[:3]:
         try:
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
                 headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-            r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+            r = json.loads(urllib.request.urlopen(req, timeout=170).read())
             arr = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
             print(f"Gemini OK ({m}): {len(arr)} elegidas de {len(cands)}")
             return {str(x["id"]): x for x in arr}
@@ -321,12 +321,12 @@ def main():
                 continue
             usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
             lista.append((mejor, g))
-            if len(lista) >= 14:
+            if len(lista) >= 10:
                 break
         for k, (mejor, g) in enumerate(lista):
             cid = f"{sec}{k}"
             grupos_sec[cid] = (mejor, g)
-            cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:350],
+            cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:220],
                           "medios": len({i["fuente"] for i in g["items"]})})
 
     res = gemini(cands, cfg["cupos"], cfg["perfil"])
