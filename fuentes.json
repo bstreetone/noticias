@@ -1,42 +1,276 @@
 {
- "cupos": {"ia": 3, "mundo": 3, "espana": 3, "canarias": 2, "motion": 2, "radar": 2},
+ "cupos": {
+  "ia": 3,
+  "mundo": 3,
+  "espana": 3,
+  "canarias": 2,
+  "motion": 2,
+  "radar": 2
+ },
  "secciones": {
-  "ia": "IA y tecnología", "mundo": "Mundo", "espana": "España",
-  "canarias": "Canarias", "motion": "Motion y 3D", "radar": "Radar"
+  "ia": "IA y tecnología",
+  "mundo": "Mundo",
+  "espana": "España",
+  "canarias": "Canarias",
+  "motion": "Motion y 3D",
+  "radar": "Radar"
  },
  "fuentes": [
-  {"id": "elpais", "n": "El País", "nivel": "B", "s": "espana", "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"},
-  {"id": "elmundo", "n": "El Mundo", "nivel": "B", "s": "espana", "u": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"},
-  {"id": "abc", "n": "ABC", "nivel": "B", "s": "espana", "u": "https://www.abc.es/rss/2.0/portada/"},
-  {"id": "eldiario", "n": "elDiario.es", "nivel": "B", "s": "espana", "u": "https://www.eldiario.es/rss/"},
-  {"id": "efe", "n": "EFE", "nivel": "A", "s": "espana", "gn": "efe.com", "l": "es"},
-  {"id": "rtve", "n": "RTVE", "nivel": "A", "s": "espana", "gn": "rtve.es", "l": "es"},
-  {"id": "maldita", "n": "Maldita.es", "nivel": "A", "s": "espana", "verif": true, "u": "https://maldita.es/feed/"},
-  {"id": "newtral", "n": "Newtral", "nivel": "A", "s": "espana", "verif": true, "u": "https://www.newtral.es/feed/"},
-  {"id": "bbc", "n": "BBC", "nivel": "A", "s": "mundo", "u": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-  {"id": "guardian", "n": "The Guardian", "nivel": "B", "s": "mundo", "u": "https://www.theguardian.com/world/rss"},
-  {"id": "aljazeera", "n": "Al Jazeera", "nivel": "B", "s": "mundo", "u": "https://www.aljazeera.com/xml/rss/all.xml"},
-  {"id": "dw", "n": "DW", "nivel": "A", "s": "mundo", "u": "https://rss.dw.com/rdf/rss-en-all"},
-  {"id": "nyt", "n": "NYT", "nivel": "B", "s": "mundo", "u": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"},
-  {"id": "ap", "n": "AP", "nivel": "A", "s": "mundo", "gn": "apnews.com", "l": "en"},
-  {"id": "reuters", "n": "Reuters", "nivel": "A", "s": "mundo", "gn": "reuters.com", "l": "en"},
-  {"id": "laprovincia", "n": "La Provincia", "nivel": "B", "s": "canarias", "gn": "laprovincia.es", "l": "es"},
-  {"id": "canarias7", "n": "Canarias7", "nivel": "B", "s": "canarias", "gn": "canarias7.es", "l": "es"},
-  {"id": "rtvc", "n": "RTVC", "nivel": "A", "s": "canarias", "gn": "rtvc.es", "l": "es"},
-  {"id": "openai", "n": "OpenAI", "nivel": "A", "s": "ia", "u": "https://openai.com/news/rss.xml", "max": 12},
-  {"id": "anthropic", "n": "Anthropic", "nivel": "A", "s": "ia", "gn": "anthropic.com", "l": "en"},
-  {"id": "googleai", "n": "Google AI", "nivel": "A", "s": "ia", "u": "https://blog.google/technology/ai/rss/"},
-  {"id": "willison", "n": "Simon Willison", "nivel": "B", "s": "ia", "u": "https://simonwillison.net/atom/everything/"},
-  {"id": "ars", "n": "Ars Technica", "nivel": "B", "s": "ia", "u": "https://feeds.arstechnica.com/arstechnica/index"},
-  {"id": "hn", "n": "Hacker News", "nivel": "C", "s": "ia", "u": "https://hnrss.org/frontpage?points=150"},
-  {"id": "motionographer", "n": "Motionographer", "nivel": "B", "s": "motion", "u": "https://motionographer.com/feed/"},
-  {"id": "colossal", "n": "Colossal", "nivel": "B", "s": "motion", "u": "https://www.thisiscolossal.com/feed/"},
-  {"id": "can", "n": "Creative Applications", "nivel": "B", "s": "motion", "gn": "creativeapplications.net", "l": "en"},
-  {"id": "aott", "n": "Art of the Title", "nivel": "B", "s": "motion", "u": "https://www.artofthetitle.com/feed/"},
-  {"id": "r_claude", "n": "r/ClaudeAI", "nivel": "C", "s": "radar", "u": "https://www.reddit.com/r/ClaudeAI/top/.rss?t=day", "opcional": true},
-  {"id": "r_local", "n": "r/LocalLLaMA", "nivel": "C", "s": "radar", "u": "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day", "opcional": true},
-  {"id": "r_comfy", "n": "r/comfyui", "nivel": "C", "s": "radar", "u": "https://www.reddit.com/r/comfyui/top/.rss?t=day", "opcional": true},
-  {"id": "r_c4d", "n": "r/Cinema4D", "nivel": "C", "s": "radar", "u": "https://www.reddit.com/r/Cinema4D/top/.rss?t=day", "opcional": true},
-  {"id": "r_motion", "n": "r/MotionDesign", "nivel": "C", "s": "radar", "u": "https://www.reddit.com/r/MotionDesign/top/.rss?t=day", "opcional": true}
- ]
+  {
+   "id": "elpais",
+   "n": "El País",
+   "nivel": "B",
+   "s": "espana",
+   "u": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+   "id": "elmundo",
+   "n": "El Mundo",
+   "nivel": "B",
+   "s": "espana",
+   "u": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml"
+  },
+  {
+   "id": "abc",
+   "n": "ABC",
+   "nivel": "B",
+   "s": "espana",
+   "u": "https://www.abc.es/rss/2.0/portada/"
+  },
+  {
+   "id": "eldiario",
+   "n": "elDiario.es",
+   "nivel": "B",
+   "s": "espana",
+   "u": "https://www.eldiario.es/rss/"
+  },
+  {
+   "id": "efe",
+   "n": "EFE",
+   "nivel": "A",
+   "s": "espana",
+   "gn": "efe.com",
+   "l": "es"
+  },
+  {
+   "id": "rtve",
+   "n": "RTVE",
+   "nivel": "A",
+   "s": "espana",
+   "gn": "rtve.es",
+   "l": "es"
+  },
+  {
+   "id": "maldita",
+   "n": "Maldita.es",
+   "nivel": "A",
+   "s": "espana",
+   "verif": true,
+   "u": "https://maldita.es/feed/"
+  },
+  {
+   "id": "newtral",
+   "n": "Newtral",
+   "nivel": "A",
+   "s": "espana",
+   "verif": true,
+   "u": "https://www.newtral.es/feed/"
+  },
+  {
+   "id": "bbc",
+   "n": "BBC",
+   "nivel": "A",
+   "s": "mundo",
+   "u": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+   "id": "guardian",
+   "n": "The Guardian",
+   "nivel": "B",
+   "s": "mundo",
+   "u": "https://www.theguardian.com/world/rss"
+  },
+  {
+   "id": "aljazeera",
+   "n": "Al Jazeera",
+   "nivel": "B",
+   "s": "mundo",
+   "u": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+   "id": "dw",
+   "n": "DW",
+   "nivel": "A",
+   "s": "mundo",
+   "u": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+   "id": "nyt",
+   "n": "NYT",
+   "nivel": "B",
+   "s": "mundo",
+   "u": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+   "id": "ap",
+   "n": "AP",
+   "nivel": "A",
+   "s": "mundo",
+   "gn": "apnews.com",
+   "l": "en"
+  },
+  {
+   "id": "reuters",
+   "n": "Reuters",
+   "nivel": "A",
+   "s": "mundo",
+   "gn": "reuters.com",
+   "l": "en"
+  },
+  {
+   "id": "laprovincia",
+   "n": "La Provincia",
+   "nivel": "B",
+   "s": "canarias",
+   "gn": "laprovincia.es",
+   "l": "es"
+  },
+  {
+   "id": "canarias7",
+   "n": "Canarias7",
+   "nivel": "B",
+   "s": "canarias",
+   "gn": "canarias7.es",
+   "l": "es"
+  },
+  {
+   "id": "rtvc",
+   "n": "RTVC",
+   "nivel": "A",
+   "s": "canarias",
+   "gn": "rtvc.es",
+   "l": "es"
+  },
+  {
+   "id": "openai",
+   "n": "OpenAI",
+   "nivel": "A",
+   "s": "ia",
+   "u": "https://openai.com/news/rss.xml",
+   "max": 12
+  },
+  {
+   "id": "anthropic",
+   "n": "Anthropic",
+   "nivel": "A",
+   "s": "ia",
+   "gn": "anthropic.com",
+   "l": "en"
+  },
+  {
+   "id": "googleai",
+   "n": "Google AI",
+   "nivel": "A",
+   "s": "ia",
+   "u": "https://blog.google/technology/ai/rss/"
+  },
+  {
+   "id": "willison",
+   "n": "Simon Willison",
+   "nivel": "B",
+   "s": "ia",
+   "u": "https://simonwillison.net/atom/everything/"
+  },
+  {
+   "id": "ars",
+   "n": "Ars Technica",
+   "nivel": "B",
+   "s": "ia",
+   "u": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+   "id": "hn",
+   "n": "Hacker News",
+   "nivel": "C",
+   "s": "ia",
+   "u": "https://hnrss.org/frontpage?points=150"
+  },
+  {
+   "id": "motionographer",
+   "n": "Motionographer",
+   "nivel": "B",
+   "s": "motion",
+   "u": "https://motionographer.com/feed/"
+  },
+  {
+   "id": "colossal",
+   "n": "Colossal",
+   "nivel": "B",
+   "s": "motion",
+   "u": "https://www.thisiscolossal.com/feed/"
+  },
+  {
+   "id": "can",
+   "n": "Creative Applications",
+   "nivel": "B",
+   "s": "motion",
+   "gn": "creativeapplications.net",
+   "l": "en"
+  },
+  {
+   "id": "aott",
+   "n": "Art of the Title",
+   "nivel": "B",
+   "s": "motion",
+   "u": "https://www.artofthetitle.com/feed/"
+  },
+  {
+   "id": "r_claude",
+   "n": "r/ClaudeAI",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+   "opcional": true
+  },
+  {
+   "id": "r_local",
+   "n": "r/LocalLLaMA",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day",
+   "opcional": true
+  },
+  {
+   "id": "r_comfy",
+   "n": "r/comfyui",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://www.reddit.com/r/comfyui/top/.rss?t=day",
+   "opcional": true
+  },
+  {
+   "id": "r_c4d",
+   "n": "r/Cinema4D",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://www.reddit.com/r/Cinema4D/top/.rss?t=day",
+   "opcional": true
+  },
+  {
+   "id": "r_motion",
+   "n": "r/MotionDesign",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://www.reddit.com/r/MotionDesign/top/.rss?t=day",
+   "opcional": true
+  },
+  {
+   "id": "showhn",
+   "n": "Show HN",
+   "nivel": "C",
+   "s": "radar",
+   "u": "https://hnrss.org/show?points=100"
+  }
+ ],
+ "perfil": "Jose: motion designer y artista 3D freelance (Cinema 4D, Redshift, After Effects), vive en Gran Canaria. Le interesa: IA aplicada y herramientas creativas (Claude, ComfyUI, modelos nuevos que cambian el trabajo, agentes, programación con IA), tecnología y gadgets útiles de PC, diseño/motion/3D y proyectos visuales con ideas, política y economía de España y del mundo cuando hay decisiones o impacto real, y de Canarias lo que afecta a la vida diaria (vivienda, movilidad, servicios, política regional, sucesos graves, clima extremo). NO le interesa: deportes de ningún tipo, famosos, cine y televisión (salvo diseño de títulos o VFX), sucesos morbosos, opinión, clickbait, benchmarks y carreras de modelos. Radar: experimentos, cosas que la gente construye o prueba, descubrimientos útiles."
 }

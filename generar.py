@@ -216,29 +216,49 @@ def og_image(url):
     return html.unescape(m.group(1)) if m and m.group(1).startswith("http") else ""
 
 
-# ---------- resumen con Gemini (capa gratuita) ----------
-def gemini(pedido):
+# ---------- filtros de temas que no interesan ----------
+DEPORTE = re.compile(r"f[uú]tbol|laliga|la liga\b|champions|real madrid|bar[cç]a\b|bar[cç]elona fc|atl[eé]tico de madrid|mourinho|baloncesto|\bnba\b|tenis|"
+                     r"f[oó]rmula 1|\bf1\b|motogp|ciclis|olimp|\bgol(es)?\b|penalti|entrenador|premier league|copa del rey|selecci[oó]n espa|"
+                     r"mundial de|nadal|alcaraz|football|soccer|\bnfl\b|cricket|rugby|golf\b|u\.d\. las palmas|ud las palmas|hurac[aá]n|"
+                     r"\bboxeo|\bufc\b|balonmano|voleibol|jornada \d+", re.I)
+FAMOSOS = re.compile(r"alfombra roja|famos[oa]|celebrity|premiere|estreno|pel[ií]cula|serie de|netflix|oscar|goya|grammy|reality|horóscopo|loter[ií]a", re.I)
+
+
+def descartada(it):
+    t = it["titulo"] + " " + it["url"]
+    if DEPORTE.search(t) or re.search(r"/(deportes|sport|futbol|football)/", it["url"]):
+        return True
+    return it["seccion"] in ("mundo", "espana", "canarias") and bool(FAMOSOS.search(it["titulo"]))
+
+
+# ---------- selección y resumen con Gemini (capa gratuita) ----------
+def gemini(cands, cupos, perfil):
+    """Una sola llamada: elige las noticias que encajan con el perfil y las resume. Devuelve {id: {titulo, resumen}} en orden."""
     clave = os.environ.get("GEMINI_API_KEY")
-    if not clave or not pedido:
+    if not clave or not cands:
         return {}
     modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    prompt = ("Eres editor de un resumen diario de noticias en español. Para cada elemento devuelve un JSON "
-              "{\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si está en inglés, "
-              "máx. 110 caracteres, sin sensacionalismo) y resumen de 2-3 frases, solo hechos del texto dado, sin adjetivos "
-              "ni opinión, sin inventar. Responde SOLO con un array JSON.\n\n" + json.dumps(pedido, ensure_ascii=False))
+    prompt = (
+        "Eres el editor de un resumen diario de noticias para UNA persona concreta. PERFIL:\n" + perfil +
+        "\n\nTe paso candidatas por sección con su id. Elige, por sección, hasta el cupo indicado, SOLO las que de verdad "
+        "le interesan a esa persona y son importantes hoy; si pocas valen la pena, elige menos (mejor pocas buenas que relleno). "
+        "Descarta deportes, famosos, opinión, sucesos morbosos y clickbait. Si dos candidatas de secciones distintas tratan el "
+        "mismo hecho, queda solo en la sección más adecuada. Ordénalas de más a menos interesante dentro de cada sección. "
+        "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si hace falta, "
+        "máx. 100 caracteres, directo, sin sensacionalismo) y resumen de 2-3 frases con solo hechos del texto dado, sin adjetivos "
+        "ni opinión, sin inventar. Responde SOLO con un array JSON.\n\nCUPOS: " + json.dumps(cupos) +
+        "\n\nCANDIDATAS: " + json.dumps(cands, ensure_ascii=False))
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    # modelos disponibles hoy con esa clave: los nombres fijos caducan, así que se descubren
     cand = [modelo]
-    try:
+    try:  # los nombres fijos de modelo caducan: se descubren con la clave
         lst = json.loads(get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
                              cab={"x-goog-api-key": clave}))["models"]
         fl = [m["name"].split("/")[-1] for m in lst
-              if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]
-              and not any(x in m["name"] for x in ("lite", "image", "tts", "live", "audio", "thinking", "exp"))]
-        print("Modelos flash disponibles:", fl)
+              if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]]
         est = sorted((m for m in fl if re.fullmatch(r"gemini-\d+(\.\d+)?-flash", m)),
                      key=lambda m: float(re.search(r"(\d+(?:\.\d+)?)", m).group(1)), reverse=True)
+        print("Modelos flash:", est[:5])
         cand = [m for m in fl if m == modelo] + est + ["gemini-flash-latest"]
     except Exception as e:
         print("No pude listar modelos:", str(e)[:100])
@@ -247,9 +267,9 @@ def gemini(pedido):
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
                 headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-            r = json.loads(urllib.request.urlopen(req, timeout=70).read())
+            r = json.loads(urllib.request.urlopen(req, timeout=90).read())
             arr = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
-            print(f"Gemini OK ({m}): {len(arr)} resúmenes")
+            print(f"Gemini OK ({m}): {len(arr)} elegidas de {len(cands)}")
             return {str(x["id"]): x for x in arr}
         except Exception as e:
             print(f"Gemini {m} falló: {str(e)[:100]}")
@@ -259,62 +279,70 @@ def gemini(pedido):
 # ---------- principal ----------
 def main():
     cfg = json.loads((RAIZ / "fuentes.json").read_text(encoding="utf-8"))
-    fuentes = cfg["fuentes"]
     todos, estado = [], {}
     with cf.ThreadPoolExecutor(8) as ex:
-        for f, items, err in ex.map(bajar, fuentes):
+        for f, items, err in ex.map(bajar, cfg["fuentes"]):
             if f.get("opcional") and not items:
                 continue  # Reddit bloquea los servidores: se ignora sin avisar en la página
             estado[f["n"]] = len(items) if not err else f"FALLA {err}"
             todos += items
     todos += github_radar()
-    print("Fuentes:", {k: v for k, v in estado.items()})
+    print("Fuentes:", estado)
 
     verifs = [i for i in todos if i["verif"]]
     for v in verifs:
         v["_tk"] = tokens(v["titulo"])
-    elegidas, vistas_tk = [], []
-    for sec, cupo in cfg["cupos"].items():
-        pool = [i for i in todos if i["seccion"] == sec and not i["verif"]]
-        grupos = agrupar(pool)
+    descartadas = [i for i in todos if descartada(i)]
+    print(f"Filtradas por tema (deporte, famosos): {len(descartadas)}")
+    todos = [i for i in todos if not descartada(i)]
+
+    # candidatas por sección (las mejores por popularidad/recencia); Gemini elige por perfil
+    grupos_sec, cands = {}, []
+    for sec in cfg["cupos"]:
+        grupos = agrupar([i for i in todos if i["seccion"] == sec and not i["verif"]])
         pun = sorted(((puntuar(g), g) for g in grupos), key=lambda x: -x[0][0])
-        usados_medio = {}
-        n = 0
+        lista, usados = [], {}
         for (p, mejor), g in pun:
-            if n >= cupo:
-                break
-            if any(len(g["_tk"] & t) >= 3 and len(g["_tk"] & t) / len(g["_tk"] | t) >= 0.3 for t in vistas_tk):
-                continue  # mismo hecho ya elegido en otra sección
-            if usados_medio.get(mejor["fuente"], 0) >= (2 if sec != "espana" else 3):
+            if usados.get(mejor["fuente"], 0) >= 4:
                 continue
-            usados_medio[mejor["fuente"]] = usados_medio.get(mejor["fuente"], 0) + 1
+            usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
+            lista.append((mejor, g))
+            if len(lista) >= 10:
+                break
+        for k, (mejor, g) in enumerate(lista):
+            cid = f"{sec}{k}"
+            grupos_sec[cid] = (mejor, g)
+            cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:350],
+                          "medios": len({i["fuente"] for i in g["items"]})})
+
+    res = gemini(cands, cfg["cupos"], cfg["perfil"])
+    elegidas = []
+    for sec, cupo in cfg["cupos"].items():
+        ids = [c["id"] for c in cands if c["seccion"] == sec]
+        orden = [i for i in res if i in ids][:cupo] if res else ids[:cupo]
+        for n, cid in enumerate(orden):
+            mejor, g = grupos_sec[cid]
             versiones, vistos = [], set()
             for i in sorted(g["items"], key=lambda i: i["nivel"]):
                 if i["fuente"] not in vistos:
                     vistos.add(i["fuente"])
                     versiones.append({"medio": i["medio"], "titulo": i["titulo"], "url": i["url"], "nivel": i["nivel"]})
-            vistas_tk.append(g["_tk"])
-            elegidas.append({"id": f"{sec}{n}", "seccion": sec, "titulo": mejor["titulo"], "url": mejor["url"],
-                             "extracto": mejor["extracto"], "medio": mejor["medio"], "nivel": mejor["nivel"],
-                             "img": mejor["img"], "fiab": valorar(g, verifs),
-                             "alarma": alarma(mejor["titulo"], mejor["extracto"], sec), "versiones": versiones,
-                             "destacada": n == 0 or (sec == "espana" and False)})
-            n += 1
+            r = res.get(cid)
+            ext = mejor["extracto"]
+            elegidas.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "url": mejor["url"],
+                             "medio": mejor["medio"], "nivel": mejor["nivel"], "img": mejor["img"],
+                             "fiab": valorar(g, verifs), "alarma": alarma(mejor["titulo"], ext, sec),
+                             "versiones": versiones, "destacada": n == 0,
+                             "titulo_es": (r or {}).get("titulo") or mejor["titulo"],
+                             "resumen": (r or {}).get("resumen") or (ext[:260] + ("…" if len(ext) > 260 else "")),
+                             "con_modelo": bool(r)})
 
-    # imagen: solo destacadas (una por sección)
-    for e in elegidas:
-        if e["destacada"] and not e["img"]:
+    # foto de cada noticia (la de la fuente o su og:image); sin foto, la tarjeta usa su color
+    def poner_img(e):
+        if not e["img"]:
             e["img"] = og_image(e["url"])
-        if not e["destacada"]:
-            e["img"] = ""
-
-    res = gemini([{"id": e["id"], "seccion": e["seccion"], "titulo": e["titulo"], "texto": e["extracto"]}
-                  for e in elegidas])
-    for e in elegidas:
-        r = res.get(e["id"])
-        e["resumen"] = (r or {}).get("resumen") or (e["extracto"][:260] + ("…" if len(e["extracto"]) > 260 else ""))
-        e["titulo_es"] = (r or {}).get("titulo") or e["titulo"]
-        e["con_modelo"] = bool(r)
+    with cf.ThreadPoolExecutor(8) as ex:
+        list(ex.map(poner_img, elegidas))
 
     (RAIZ / "docs").mkdir(exist_ok=True)
     datos = {"generado": AHORA.isoformat(), "estado_fuentes": estado, "noticias": elegidas}
@@ -327,93 +355,133 @@ def main():
 ETQ_FIAB = {"confirmada": "Confirmada", "una sola fuente": "Una sola fuente", "rumor": "Rumor", "desmentida": "Desmentida"}
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
+COLOR = {"ia": "#d7f23a", "mundo": "#ff6a3d", "espana": "#ffd23f", "canarias": "#57d6c8", "motion": "#c6a8ff", "radar": "#ff9ec7"}
+SIGLA = {"ia": "IA", "mundo": "MUNDO", "espana": "ESPAÑA", "canarias": "CANARIAS", "motion": "MOTION", "radar": "RADAR"}
 
 
-def tarjeta(e):
+def tarjeta(e, num):
     esc = html.escape
-    t = esc(e["titulo_es"])
     img = (f'<a class="foto" href="{esc(e["url"])}" target="_blank" rel="noopener">'
            f'<img src="{esc(e["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer" '
-           f'onerror="this.parentNode.remove()"></a>') if e["img"] else ""
+           f'onerror="this.closest(\'.card\').classList.add(\'sinfoto\');this.parentNode.remove()"></a>') if e["img"] else ""
     ver = ""
     if len(e["versiones"]) > 1:
-        bt = "".join(f'<a class="chip" href="{esc(v["url"])}" target="_blank" rel="noopener" title="{esc(v["titulo"])}">'
-                     f'{esc(v["medio"])}</a>' for v in e["versiones"])
         if e["seccion"] == "espana":
-            lis = "".join(f'<li><b>{esc(v["medio"])}</b> <a href="{esc(v["url"])}" target="_blank" rel="noopener">'
+            lis = "".join(f'<li><b>{esc(v["medio"])}</b><a href="{esc(v["url"])}" target="_blank" rel="noopener">'
                           f'{esc(v["titulo"])}</a></li>' for v in e["versiones"])
-            ver = (f'<details class="ver"><summary class="chip">Cómo lo cuenta cada medio</summary><ul>{lis}</ul></details>')
+            ver = f'<details class="ver"><summary class="chip">Cómo lo cuenta cada medio ↓</summary><ul>{lis}</ul></details>'
         else:
-            ver = f'<div class="medios">{bt}</div>'
+            ver = '<div class="medios">' + "".join(
+                f'<a class="chip" href="{esc(v["url"])}" target="_blank" rel="noopener" title="{esc(v["titulo"])}">'
+                f'{esc(v["medio"])}</a>' for v in e["versiones"]) + "</div>"
     copiar = esc(f'{e["titulo_es"]}\n{e["url"]}\n{e["resumen"]}', quote=True)
-    alarma = "●" * e["alarma"] + "○" * (3 - e["alarma"])
-    ia = "" if e["con_modelo"] else '<span class="chip suave" title="Sin resumen del modelo: extracto del medio">extracto</span>'
-    return f'''<article class="card{" dest" if e["destacada"] else ""}">{img}
-<div class="cuerpo"><div class="meta"><span class="chip niv{e["nivel"]}" title="Nivel de fuente">{esc(e["medio"])} · {e["nivel"]}</span>
+    puntos = "●" * e["alarma"] + "○" * (3 - e["alarma"])
+    modelo = "" if e["con_modelo"] else '<span class="chip suave" title="Sin resumen del modelo: extracto del medio">extracto</span>'
+    cls = "card" + (" hero" if e["destacada"] else "") + ("" if e["img"] else " sinfoto")
+    return f'''<article class="{cls}">{img}
+<div class="cuerpo"><div class="meta"><span class="num">/{num:03d}</span>
+<span class="chip niv{e["nivel"]}" title="Nivel de fuente">{esc(e["medio"])} · {e["nivel"]}</span>
 <span class="chip fi {e["fiab"].replace(" ", "-")}">{ETQ_FIAB[e["fiab"]]}</span>
-<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{alarma}</i></span>{ia}</div>
-<h3><a href="{esc(e["url"])}" target="_blank" rel="noopener">{t}</a></h3>
+<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{puntos}</i></span>{modelo}</div>
+<h3><a href="{esc(e["url"])}" target="_blank" rel="noopener">{esc(e["titulo_es"])}</a></h3>
 <p>{esc(e["resumen"])}</p>{ver}
 <button class="chip btn" data-copiar="{copiar}">Copiar para revisar con Claude</button></div></article>'''
 
 
 def pagina(datos, cfg):
-    g = datetime.fromisoformat(datos["generado"]).astimezone(timezone(timedelta(hours=0)))
-    fch = f"{DIAS[g.weekday()]} {g.day} de {MESES[g.month-1]} de {g.year}"
+    g = datetime.fromisoformat(datos["generado"]).astimezone(timezone.utc)
     palabras = sum(len((e["titulo_es"] + " " + e["resumen"]).split()) for e in datos["noticias"])
-    minutos = max(5, round(palabras / 160))
-    secs = ""
+    secs, num = "", 0
     for sec, nombre in cfg["secciones"].items():
         es = [e for e in datos["noticias"] if e["seccion"] == sec]
-        if es:
-            secs += f'<section id="{sec}" data-sec="{sec}"><h2>{nombre}</h2><div class="rejilla">{"".join(tarjeta(e) for e in es)}</div></section>'
-    filtros = '<button class="chip btn on" data-f="todas">Todas</button>' + "".join(
-        f'<button class="chip btn" data-f="{s}">{n}</button>' for s, n in cfg["secciones"].items()
+        if not es:
+            continue
+        cards = ""
+        for e in es:
+            num += 1
+            cards += tarjeta(e, num)
+        secs += (f'<section id="{sec}" data-sec="{sec}" style="--c:{COLOR[sec]}"><header class="sh"><h2>{html.escape(nombre)}</h2>'
+                 f'<span class="cnt">{len(es):02d}</span></header><div class="rejilla">{cards}</div></section>')
+    filtros = '<button class="tab on" data-f="todas">Todas</button>' + "".join(
+        f'<button class="tab" data-f="{s}" style="--c:{COLOR[s]}">{n}</button>' for s, n in cfg["secciones"].items()
         if any(e["seccion"] == s for e in datos["noticias"]))
     caidas = [k for k, v in datos["estado_fuentes"].items() if not isinstance(v, int) or v == 0]
     nota = f'<p class="nota">Fuentes sin respuesta hoy: {html.escape(", ".join(caidas))}.</p>' if caidas else ""
-    return PLANTILLA.replace("{{FECHA}}", fch).replace("{{MIN}}", str(minutos)).replace(
-        "{{N}}", str(len(datos["noticias"]))).replace("{{FILTROS}}", filtros).replace("{{SECCIONES}}", secs).replace(
-        "{{NOTA}}", nota).replace("{{HORA}}", g.strftime("%H:%M UTC"))
+    d = {"{{DIA}}": f"{DIAS[g.weekday()]}", "{{FECHA}}": f"{g.day} {MESES[g.month-1]} {g.year}",
+         "{{MIN}}": str(max(5, round(palabras / 160))), "{{N}}": str(len(datos["noticias"])), "{{FILTROS}}": filtros,
+         "{{SECCIONES}}": secs, "{{NOTA}}": nota, "{{HORA}}": g.strftime("%H:%M UTC")}
+    out = PLANTILLA
+    for k, v in d.items():
+        out = out.replace(k, v)
+    return out
 
 
 PLANTILLA = """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Noticias · {{FECHA}}</title>
+<title>Noticias · {{DIA}} {{FECHA}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f1ea;--tx:#1d1b18;--mu:#6b655b;--card:#fffdf8;--li:#e2dccf;--ac:#c2410c;--ok:#1f7a4d;--wa:#b7791f;--ma:#b42318}
-@media(prefers-color-scheme:dark){:root{--bg:#15130f;--tx:#efeae0;--mu:#a39b8c;--card:#1f1c17;--li:#332f27;--ac:#f08a4b;--ok:#4cc38a;--wa:#e0b341;--ma:#ff7a6b}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{max-width:1200px;margin:0 auto;padding:28px 20px 8px}h1{margin:0;font:700 30px/1.15 Georgia,serif}
-.sub{color:var(--mu);margin:6px 0 16px}nav{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;background:var(--bg);padding:10px 20px;max-width:1200px;margin:0 auto;z-index:5}
-main{max-width:1200px;margin:0 auto;padding:0 20px 60px}h2{font:700 20px Georgia,serif;margin:30px 0 12px;border-bottom:2px solid var(--ac);padding-bottom:6px}
-.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;align-items:stretch}
-.card{background:var(--card);border:1px solid var(--li);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.dest{grid-column:span 2}@media(max-width:700px){.dest{grid-column:auto}}
-.foto{display:block;aspect-ratio:16/9;background:var(--li)}.foto img{width:100%;height:100%;object-fit:cover;display:block}
-.cuerpo{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.meta{display:flex;flex-wrap:wrap;gap:6px}.chip{display:inline-block;border-radius:999px;border:1px solid var(--li);padding:2px 10px;font-size:12.5px;color:var(--mu);background:transparent;text-decoration:none;font-family:inherit}
-.chip i{font-style:normal;letter-spacing:1px}
-.nivA{color:var(--ok)}.nivC{color:var(--wa)}
+:root{--paper:#eeeadf;--ink:#0d0d0d;--mu:#5d584d;--line:#0d0d0d;--card:#f7f4ea;--ok:#12703f;--wa:#9a6400;--ma:#b3261e}
+@media(prefers-color-scheme:dark){:root{--paper:#121110;--ink:#f1ede2;--mu:#a49d8c;--line:#f1ede2;--card:#1b1916;--ok:#4cc38a;--wa:#e0b341;--ma:#ff7a6b}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;
+ background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:5px 5px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
+.top{display:flex;justify-content:space-between;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;padding:14px 0;border-bottom:1px solid var(--line)}
+.mast{background:var(--ink);color:var(--paper);margin:18px 0 0;padding:22px 26px 16px;border-radius:6px;position:relative}
+.mast h1{margin:0;font:400 clamp(58px,13.5vw,190px)/.88 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.mast .row{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-top:14px;font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em}
+.mast .sello{background:var(--paper);color:var(--ink);padding:3px 10px;border-radius:999px}
+.hand{font:600 30px Caveat,cursive;text-transform:none;letter-spacing:0;color:#d7f23a;transform:rotate(-2deg);display:inline-block}
+nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;border-bottom:1px solid var(--line);margin-top:6px}
+.tab{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer}
+.tab:hover,.tab.on{background:var(--c,#d7f23a);color:#0d0d0d;border-color:#0d0d0d}
+.sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--ink);margin:46px 0 16px;padding-bottom:4px}
+.sh h2{margin:0;font:400 clamp(44px,8vw,104px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;background:linear-gradient(transparent 62%,var(--c) 62%);padding:0 6px 0 0}
+.cnt{font:500 14px "IBM Plex Mono",monospace;color:var(--mu)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px;align-items:stretch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;border-top:8px solid var(--c)}
+.card.hero{grid-column:1/-1;flex-direction:row;min-height:380px}
+.card.hero .foto{flex:1.25;aspect-ratio:auto}.card.hero .cuerpo{flex:1;padding:24px 28px 26px}
+.card.hero.sinfoto .cuerpo{flex:1}
+.foto{display:block;aspect-ratio:16/10;background:var(--c);border-bottom:1px solid var(--line);overflow:hidden}
+.card.hero .foto{border-bottom:0;border-right:1px solid var(--line)}
+.foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.foto:hover img{transform:scale(1.04)}
+.cuerpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.num{font:500 13px "IBM Plex Mono",monospace;margin-right:4px}
+.chip{display:inline-block;border-radius:999px;border:1px solid var(--line);padding:2px 11px;font:500 11.5px "IBM Plex Mono",monospace;color:var(--ink);background:transparent;text-decoration:none;text-transform:uppercase;letter-spacing:.03em}
+.chip i{font-style:normal;letter-spacing:1px}.nivA{background:var(--c);color:#0d0d0d}.suave{opacity:.6}
 .fi.confirmada{color:var(--ok);border-color:var(--ok)}.fi.una-sola-fuente,.fi.rumor{color:var(--wa);border-color:var(--wa)}.fi.desmentida{color:var(--ma);border-color:var(--ma)}
-.a2,.a3{color:var(--ma);border-color:var(--ma)}.a1{color:var(--wa)}
-h3{margin:2px 0;font:700 18px/1.3 Georgia,serif}h3 a{color:inherit;text-decoration:none}h3 a:hover{color:var(--ac)}
-.card p{margin:0;color:var(--tx);opacity:.88}.dest h3{font-size:22px}
-.medios{display:flex;flex-wrap:wrap;gap:6px}.ver ul{margin:8px 0 0;padding-left:18px;font-size:14px}.ver summary{cursor:pointer;list-style:none}.ver a{color:var(--ac)}
-.btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover{border-color:var(--ac);color:var(--ac)}.btn.on{background:var(--ac);color:#fff;border-color:var(--ac)}
-.suave{opacity:.7}.nota,footer{color:var(--mu);font-size:13px;margin-top:30px}
-</style></head><body>
-<header><h1>Noticias del día</h1><p class="sub">{{FECHA}} · {{N}} noticias · unos {{MIN}} min de lectura · generado a las {{HORA}}</p></header>
+.a2,.a3{color:var(--ma);border-color:var(--ma)}.a1{color:var(--wa);border-color:var(--wa)}
+h3{margin:2px 0 0;font:400 clamp(27px,2.6vw,36px)/1.04 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
+.hero h3{font-size:clamp(36px,4.4vw,64px);line-height:1}
+h3 a{color:inherit;text-decoration:none;background:linear-gradient(var(--c),var(--c)) 0 100%/0 .28em no-repeat;transition:background-size .25s}
+h3 a:hover{background-size:100% .28em}
+.card p{margin:0;color:var(--ink);opacity:.9}.hero p{font-size:18px}
+.medios{display:flex;flex-wrap:wrap;gap:6px}.ver ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px;display:grid;gap:7px}
+.ver li b{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu)}.ver a{color:var(--ink)}
+.ver summary{cursor:pointer;list-style:none;display:inline-block}
+.btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover,.ver summary:hover{background:var(--c);color:#0d0d0d;border-color:#0d0d0d}
+.nota,footer{font:500 12px "IBM Plex Mono",monospace;color:var(--mu);margin:34px 0 0}
+footer{border-top:1px solid var(--line);padding:16px 0 50px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .hand{color:var(--ink)}
+@media(max-width:760px){.card.hero{flex-direction:column;min-height:0}.card.hero .foto{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}.mast{padding:16px}}
+</style></head><body><div class="wrap">
+<div class="top"><span>Edición diaria · sin paja</span><span>{{DIA}} {{FECHA}}</span><span>~{{MIN}} min de lectura</span></div>
+<div class="mast"><h1>Noticias<br>del día.</h1>
+<div class="row"><span class="sello">{{N}} historias filtradas para ti</span><span class="hand">Lo que importa, sin ruido.</span><span>Generado {{HORA}}</span></div></div>
 <nav>{{FILTROS}}</nav>
-<main>{{SECCIONES}}{{NOTA}}
-<footer>Fuentes: A = agencias, públicos y oficiales · B = prensa seria · C = Reddit/HN/GitHub (detectan, no confirman). «Confirmada» = al menos 2 fuentes A/B independientes. Alarma 0-3 por reglas. Cada tarjeta enlaza al original.</footer></main>
+<main>{{SECCIONES}}{{NOTA}}</main>
+<footer><span>A = agencias, públicos, oficiales · B = prensa seria · C = Reddit/HN/GitHub (detectan, no confirman). «Confirmada» = 2+ fuentes A/B independientes. Alarma 0-3 por reglas.</span><span class="hand">Data, pero con criterio.</span></footer>
+</div>
 <script>
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-copiar]');
- if(b){navigator.clipboard.writeText(b.dataset.copiar);const t=b.textContent;b.textContent='Copiado';setTimeout(()=>b.textContent=t,1500)}
+ if(b){navigator.clipboard.writeText(b.dataset.copiar);const t=b.textContent;b.textContent='Copiado ✓';setTimeout(()=>b.textContent=t,1500)}
  const f=e.target.closest('[data-f]');
  if(f){document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===f));
-  document.querySelectorAll('section[data-sec]').forEach(s=>s.hidden=f.dataset.f!=='todas'&&s.dataset.sec!==f.dataset.f)}
+  document.querySelectorAll('section[data-sec]').forEach(s=>s.hidden=f.dataset.f!=='todas'&&s.dataset.sec!==f.dataset.f);scrollTo({top:0})}
 });
 </script></body></html>"""
 

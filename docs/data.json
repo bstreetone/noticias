@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:22:50.107353+00:00",
+ "generado": "2026-12-19T12:29:19.420063+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
@@ -29,11 +29,7 @@
   "Colossal": 10,
   "Creative Applications": 1,
   "Art of the Title": 7,
-  "r/ClaudeAI": "FALLA HTTP Error 404: Not Found",
-  "r/LocalLLaMA": "FALLA HTTP Error 429: Too Many Requests",
-  "r/comfyui": "FALLA HTTP Error 429: Too Many Requests",
-  "r/Cinema4D": "FALLA HTTP Error 429: Too Many Requests",
-  "r/MotionDesign": "FALLA HTTP Error 429: Too Many Requests"
+  "Show HN": 1
  },
  "noticias": [
   {
@@ -41,7 +37,6 @@
    "seccion": "ia",
    "titulo": "Anna's Archive Torrent Swarm Triage",
    "url": "https://project-elyx.github.io/ATor/",
-   "extracto": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1228 # Comments: 333",
    "medio": "Hacker News",
    "nivel": "C",
    "img": "",
@@ -56,16 +51,15 @@
     }
    ],
    "destacada": true,
-   "resumen": "Se ha publicado un artículo técnico sobre la gestión de torrents de Anna's Archive en la plataforma de Elyx. El tema ha acumulado más de 1200 puntos y más de 300 comentarios en Hacker News.",
-   "titulo_es": "Gestión del enjambre de torrents de Anna's Archive",
-   "con_modelo": true
+   "titulo_es": "Anna's Archive Torrent Swarm Triage",
+   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1235 # Comments: 335",
+   "con_modelo": false
   },
   {
    "id": "ia1",
    "seccion": "ia",
    "titulo": "Expanding our safeguards on AI research",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-   "extracto": "Expanding our safeguards on AI research Anthropic",
    "medio": "Anthropic",
    "nivel": "A",
    "img": "",
@@ -86,19 +80,18 @@
     }
    ],
    "destacada": false,
-   "resumen": "La compañía Anthropic ha anunciado una ampliación en sus medidas de protección aplicadas a la investigación en inteligencia artificial. La información fue difundida de manera oficial por la propia empresa.",
-   "titulo_es": "Anthropic amplía sus medidas de seguridad en investigación de inteligencia artificial",
-   "con_modelo": true
+   "titulo_es": "Expanding our safeguards on AI research",
+   "resumen": "Expanding our safeguards on AI research Anthropic",
+   "con_modelo": false
   },
   {
    "id": "ia2",
    "seccion": "ia",
    "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "extracto": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "medio": "OpenAI",
    "nivel": "A",
-   "img": "",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
@@ -116,16 +109,15 @@
     }
    ],
    "destacada": false,
-   "resumen": "GPT-Live-1.2 incorpora funciones de vídeo bidireccional a ChatGPT y a la interfaz de programación de OpenAI. El modelo tiene la capacidad de observar lo que el usuario comparte mientras escucha y contesta de forma simultánea.",
-   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo bidireccional en tiempo real",
-   "con_modelo": true
+   "titulo_es": "Introducing GPT-Live-1.2 with full-duplex video",
+   "resumen": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "con_modelo": false
   },
   {
    "id": "mundo0",
    "seccion": "mundo",
    "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-   "extracto": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
    "medio": "AP",
    "nivel": "A",
    "img": "",
@@ -152,121 +144,76 @@
     }
    ],
    "destacada": true,
-   "resumen": "Luigi Mangione ha sido sentenciado a una pena superior a los 35 años de cárcel. La condena responde a su implicación en la muerte de Brian Thompson, responsable de la aseguradora UnitedHealthcare.",
-   "titulo_es": "Condenan a más de 35 años de prisión a Luigi Mangione por la muerte de Brian Thompson",
-   "con_modelo": true
+   "titulo_es": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "resumen": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
+   "con_modelo": false
   },
   {
    "id": "mundo1",
    "seccion": "mundo",
-   "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "extracto": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "medio": "BBC",
+   "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "BBC",
-     "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "medio": "DW",
+     "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+     "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
      "nivel": "A"
     },
     {
-     "medio": "DW",
-     "titulo": "China 'Dune' premiere canceled amid rumored costume furore",
-     "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+     "medio": "AP",
+     "titulo": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
      "nivel": "A"
     }
    ],
    "destacada": false,
-   "resumen": "La producción de la película «Dune» ha emitido una disculpa tras declaraciones realizadas por su diseñador de vestuario. A raíz de lo sucedido, salas de cine en diversas ciudades chinas suspendieron los pases previos y el estreno oficial.",
-   "titulo_es": "El equipo de «Dune» se disculpa y China cancela los preestrenos de la película",
-   "con_modelo": true
+   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "con_modelo": false
   },
   {
    "id": "mundo2",
    "seccion": "mundo",
-   "titulo": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-   "extracto": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
-   "medio": "Reuters",
+   "titulo": "India news: Watchdog proposes social media curbs for children",
+   "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Reuters",
-     "titulo": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+     "medio": "DW",
+     "titulo": "India news: Watchdog proposes social media curbs for children",
+     "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
      "nivel": "A"
     },
     {
-     "medio": "The Guardian",
-     "titulo": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-     "nivel": "B"
+     "medio": "Reuters",
+     "titulo": "India watchdog proposes social media curbs, not ban, for children",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+     "nivel": "A"
     }
    ],
    "destacada": false,
-   "resumen": "Las autoridades chinas han suspendido el estreno y las funciones anticipadas de «Dune: Parte Tres». La decisión responde a informaciones que vinculan la producción con la figura del Dalái Lama.",
-   "titulo_es": "China cancela el estreno de «Dune: Parte Tres» por un supuesto vínculo con el Dalái Lama",
-   "con_modelo": true
+   "titulo_es": "India news: Watchdog proposes social media curbs for children",
+   "resumen": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+   "con_modelo": false
   },
   {
    "id": "espana0",
    "seccion": "espana",
-   "titulo": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
-   "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
-   "extracto": "Era el nombre propio del día. Unos días después de haber pedido salir del Real Madrid públicamente , Endrick acaparaba todas las miradas en la antesala del duelo ante el Deportivo de este domingo (21.00). «No he hablado, no voy a hablar, y si la puerta estaba cerrada, ahora está más cerrada todavía», sentenció José Mourinho nada más empezar a comparecer. El portugués descartó que la situación afecte al vestuario: «Un jugador puede estar más feliz, menos feliz, pero no creo que pueda condicionar. El grupo es muy bueno, ellos son muy amigos».El delantero brasileño, de 20 años, apenas ha tenido p",
-   "medio": "ABC",
-   "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/19/DAMBin-R1EF73RYbN9aMyTy9kVGPhP-1200x840@diario_abc.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "Jose Mourinho, sobre Endrick: «Si la puerta estaba cerrada, ahora está más cerrada» - EFE",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdmMtZUNGTDY1T3dLU2lqMFhmOUhLUzgwTXRuUkFuUFhmRnYzMlh0TFBZSXUwdHE5bmNENUJFcV9ZeUVvYXBCbmtiblloLUNoOXR3c2haS1k2Q3UxMlhGdGNETV95ZjloOTBDOEYzeVFFUjIydHE0WnVEcFhiZw?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "RTVE",
-     "titulo": "Jose Mourinho se pone serio sobre Endrick: \"Si la puerta estaba cerrada, ahora está más cerrada\"",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjBkak55MUgtMFRYZWJ5ZTQ3R0IzSnFGcGxJeFVQQnNDZWlGcXE4MDg5d2x6VjZGWE1vX08ydl9WbmxjVXlJbjczZGZ2clNJQmhmaU9SMTV0WDNIa2pSamVmVXg3cnVJMDdzU0dZR2JyaHphU1JvczhvaFN5d3dDRWZZVkFIcFdmY3B2SHZvT1BxRGtRQXdTWWRiVmNqeFZVNVJVTnpKMGlyaWRNb1NmUTlOdEtnb3R2UUd4MDVzcG54em1PbVZDUklKU0R6NnBQUU9hMTd1Y1Rrdw?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "El País",
-     "titulo": "Mourinho, sobre Endrick: “Si la puerta estaba cerrada, ahora más todavía”",
-     "url": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
-     "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
-     "nivel": "B"
-    }
-   ],
-   "destacada": true,
-   "resumen": "José Mourinho declaró que la puerta de salida para Endrick permanece cerrada tras la solicitud pública del jugador para abandonar el Real Madrid. El técnico portugués aseguró que esta situación no perjudicará la dinámica interna del vestuario. El delantero cuenta con veinte años y ha tenido escasa participación en los partidos recientes.",
-   "titulo_es": "José Mourinho descarta la salida de Endrick tras sus declaraciones públicas",
-   "con_modelo": true
-  },
-  {
-   "id": "espana1",
-   "seccion": "espana",
    "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
    "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-   "extracto": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que no identifica a estas fuentes, asegura, no obstante, que los objetivos y el cronograma de dicha operación siguen sin estar claros del todo.Desarrollar una operación militar contra la nación insular, situada a 90 millas al sur de Florida (unos 140 kilómetros), fue el tema de una reunión presidida esta semana por Ricky Buria, jefe de gabine",
    "medio": "ABC",
    "nivel": "B",
-   "img": "",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/19/1521819943-kSL-U40960407208cEE-1200x840@diario_abc.jpg",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
@@ -289,20 +236,19 @@
      "nivel": "B"
     }
    ],
-   "destacada": false,
-   "resumen": "Altos mandos de las fuerzas armadas de Estados Unidos planifican una posible intervención militar en territorio cubano, de acuerdo con fuentes oficiales citadas por CNN. Por el momento, los fines específicos y el calendario de la operación no han sido fijados. El plan fue abordado recientemente en un encuentro encabezado por el jefe de gabinete Ricky Buria.",
-   "titulo_es": "Estados Unidos contempla preparativos militares para una posible operación en Cuba",
-   "con_modelo": true
+   "destacada": true,
+   "titulo_es": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+   "resumen": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que …",
+   "con_modelo": false
   },
   {
-   "id": "espana2",
+   "id": "espana1",
    "seccion": "espana",
    "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
    "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-   "extracto": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad bajo vigilancia.La sentencia fue leída por la jueza que supervisa su caso en la justicia federal, Margaret Garnett, en los juzgados del sur de Manhattan, no muy lejos del lugar del crimen, en la acera de un hotel del Midtown donde la compañía de Thompson celebraba una conferencia. Le disparó por la espalda y salió huyendo en una bicicleta",
    "medio": "ABC",
    "nivel": "B",
-   "img": "",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/mangione-U2067382949759E-RVhkwFLZsBKgtnt1uf4ixuK-1200x840@diario_abc.jpg",
    "fiab": "confirmada",
    "alarma": 3,
    "versiones": [
@@ -326,16 +272,44 @@
     }
    ],
    "destacada": false,
-   "resumen": "Una jueza federal de Manhattan impuso a Luigi Mangione una condena de 35 años y cinco meses de prisión por la muerte de Brian Thompson, además de cinco años de libertad vigilada. El hecho ocurrió en la entrada de un hotel donde la entidad médica celebraba un congreso. Mangione atacó a la víctima por la espalda y huyó del sitio en bicicleta.",
-   "titulo_es": "Luigi Mangione recibe una condena de más de 35 años por asesinar al director de UnitedHealthcare",
-   "con_modelo": true
+   "titulo_es": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+   "resumen": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad …",
+   "con_modelo": false
+  },
+  {
+   "id": "espana2",
+   "seccion": "espana",
+   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+   "medio": "El Mundo",
+   "nivel": "B",
+   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "El Mundo",
+     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
+     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer",
+   "con_modelo": false
   },
   {
    "id": "canarias0",
    "seccion": "canarias",
    "titulo": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YWhOSFduUFBYc2szT25YNTZfWmRualhKU0s0UFl0dFFoZzJhYzRvRHAxY3FRUHhKRy10WGRwVzZOZnR6SE5wc01vWWJ3alhndi0zancwS1NZRXBWeE50RFdnWExXcnRXY1dEckdOckFZWXNGa1E?oc=5",
-   "extracto": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros Radio Televisión Canaria",
    "medio": "RTVC",
    "nivel": "A",
    "img": "",
@@ -356,16 +330,15 @@
     }
    ],
    "destacada": true,
-   "resumen": "El plan destinado a la reforma y mantenimiento de 446 inmuebles en Jinámar cuenta con un presupuesto superior a los cinco millones de euros. Los detalles del proyecto fueron transmitidos por Radio Televisión Canaria.",
-   "titulo_es": "La rehabilitación de 446 viviendas en Jinámar requerirá más de cinco millones de euros",
-   "con_modelo": true
+   "titulo_es": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
+   "resumen": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros Radio Televisión Canaria",
+   "con_modelo": false
   },
   {
    "id": "canarias1",
    "seccion": "canarias",
    "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-   "extracto": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
    "medio": "RTVC",
    "nivel": "A",
    "img": "",
@@ -380,16 +353,15 @@
     }
    ],
    "destacada": false,
-   "resumen": "Se ha decretado el corte de tráfico en una sección de la autovía de Circunvalación de Las Palmas orientada hacia el municipio de Arucas. La información fue reportada por el ente público Radio Televisión Canaria.",
-   "titulo_es": "Cierran un tramo de la Circunvalación de Las Palmas con dirección a Arucas",
-   "con_modelo": true
+   "titulo_es": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "resumen": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
+   "con_modelo": false
   },
   {
    "id": "motion0",
    "seccion": "motion",
    "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
    "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
-   "extracto": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle appeared first on Colossal .",
    "medio": "Colossal",
    "nivel": "B",
    "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
@@ -404,16 +376,15 @@
     }
    ],
    "destacada": true,
-   "resumen": "La artista Portia Munson presenta la obra «Her Chamber», compuesta por una estructura cubierta con tejidos de vestidos de novia, encajes y tul. La descripción del proyecto fue compartida en la publicación sobre arte Colossal.",
-   "titulo_es": "Portia Munson exhibe la instalación «Her Chamber» elaborada con vestidos de novia",
-   "con_modelo": true
+   "titulo_es": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+   "resumen": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Mu…",
+   "con_modelo": false
   },
   {
    "id": "motion1",
    "seccion": "motion",
    "titulo": "Operorama – How attention shapes belief",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
-   "extracto": "Operorama – How attention shapes belief CreativeApplications.Net",
    "medio": "Creative Applications",
    "nivel": "B",
    "img": "",
@@ -428,19 +399,18 @@
     }
    ],
    "destacada": false,
-   "resumen": "La plataforma CreativeApplications.Net ha presentado la obra «Operorama». El proyecto explora los mecanismos mediante los cuales los focos de atención intervienen en la conformación de las creencias humanas.",
-   "titulo_es": "Publican «Operorama», un análisis interactivo sobre cómo la atención moldea las creencias",
-   "con_modelo": true
+   "titulo_es": "Operorama – How attention shapes belief",
+   "resumen": "Operorama – How attention shapes belief CreativeApplications.Net",
+   "con_modelo": false
   },
   {
    "id": "radar0",
    "seccion": "radar",
    "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "extracto": "Repositorio nuevo con 32300 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/9a464c9e9c73464b21ee4b012bc0039b5641b5a263125dd01712b451159d77bd/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/b7d45cdaa13c528c7608e38bbcf5c99792e877b7cad75ddb37adbbb6b8272dd2/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -452,19 +422,18 @@
     }
    ],
    "destacada": true,
-   "resumen": "Se ha publicado Freefall, una herramienta de código abierto diseñada para macOS que gestiona órdenes por voz e interactúa con la interfaz gráfica mediante diferentes modelos de inteligencia artificial. El repositorio ha acumulado más de 32.000 estrellas en su primera semana de disponibilidad.",
-   "titulo_es": "Freefall, agente de voz y pantalla de código abierto para macOS, supera las 32.000 estrellas",
-   "con_modelo": true
+   "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "resumen": "Repositorio nuevo con 32331 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "con_modelo": false
   },
   {
    "id": "radar1",
    "seccion": "radar",
    "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
    "url": "https://github.com/saadkamal/opensky",
-   "extracto": "Repositorio nuevo con 5960 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "",
+   "img": "https://repository-images.githubusercontent.com/1496974666/73d97837-78f7-4812-9005-3281a970087e",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -476,9 +445,9 @@
     }
    ],
    "destacada": false,
-   "resumen": "El proyecto de código abierto Opensky permite interactuar con equipos bajo macOS, Windows y Linux mediante texto o voz utilizando ChatGPT, Gemini Live o modelos locales con Ollama y Whisper. El proyecto sumó casi 6.000 estrellas en su primera semana en línea.",
-   "titulo_es": "Opensky permite el control del escritorio por voz y texto en diversos sistemas operativos",
-   "con_modelo": true
+   "titulo_es": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
+   "resumen": "Repositorio nuevo con 5963 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "con_modelo": false
   }
  ]
 }
