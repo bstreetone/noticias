@@ -237,10 +237,12 @@ def gemini(pedido):
               if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]
               and not any(x in m["name"] for x in ("lite", "image", "tts", "live", "audio", "thinking", "exp"))]
         print("Modelos flash disponibles:", fl)
-        cand = [m for m in fl if m == modelo] + sorted(fl, reverse=True)
+        est = sorted((m for m in fl if re.fullmatch(r"gemini-\d+(\.\d+)?-flash", m)),
+                     key=lambda m: float(re.search(r"(\d+(?:\.\d+)?)", m).group(1)), reverse=True)
+        cand = [m for m in fl if m == modelo] + est + ["gemini-flash-latest"]
     except Exception as e:
         print("No pude listar modelos:", str(e)[:100])
-    for m in cand[:4]:
+    for m in cand[:6]:
         try:
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
