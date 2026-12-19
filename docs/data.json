@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:14:03.476757+00:00",
+ "generado": "2026-12-19T12:17:32.520640+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
@@ -123,14 +123,14 @@
   {
    "id": "mundo0",
    "seccion": "mundo",
-   "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-   "extracto": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters",
-   "medio": "Reuters",
+   "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "extracto": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
+   "medio": "AP",
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 3,
+   "alarma": 2,
    "versiones": [
     {
      "medio": "BBC",
@@ -149,17 +149,11 @@
      "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
      "nivel": "A"
-    },
-    {
-     "medio": "Reuters",
-     "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-     "nivel": "A"
     }
    ],
    "destacada": true,
-   "resumen": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters",
-   "titulo_es": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "resumen": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
+   "titulo_es": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
    "con_modelo": false
   },
   {
@@ -443,10 +437,10 @@
    "seccion": "radar",
    "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "extracto": "Repositorio nuevo con 32271 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "extracto": "Repositorio nuevo con 32283 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/38ba9e2456b160b396cbaf668e307264e735e196328b47db49c4210d544b6c78/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/aed1e2659d58723b0f324dcefd3ea4e74930e3c5b2ca9a647d7e253173839e0a/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -458,7 +452,7 @@
     }
    ],
    "destacada": true,
-   "resumen": "Repositorio nuevo con 32271 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "resumen": "Repositorio nuevo con 32283 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "con_modelo": false
   },
