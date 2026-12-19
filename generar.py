@@ -164,7 +164,8 @@ def agrupar(items):
         it["_tk"] = tk
         for g in grupos:
             comunes = tk & g["_tk"]
-            if len(comunes) >= 3 and len(comunes) / max(1, len(tk | g["_tk"])) >= 0.3:
+            jac = len(comunes) / max(1, len(tk | g["_tk"]))
+            if (len(comunes) >= 3 and jac >= 0.3) or (len(comunes) >= 2 and jac >= 0.5):
                 g["items"].append(it)
                 g["_tk"] |= tk
                 break
@@ -260,7 +261,7 @@ def gemini(cands, cupos, perfil):
         "Descarta deportes, famosos, opinión, sucesos morbosos y clickbait. Si dos candidatas de secciones distintas tratan el "
         "mismo hecho, queda solo en la sección más adecuada. Ordénalas de más a menos interesante dentro de cada sección. "
         "CRITERIO en MUNDO y ESPAÑA: manda la repercusión (lo que abriría portadas hoy: guerras, elecciones, gobierno, Congreso, tribunales, economía, "
-        "decisiones de EE. UU., China y la UE) y, además, los temas de la persona aunque pesen menos. Cubre siempre que haya material: "
+        "decisiones de EE. UU., China y la UE) y, además, los temas de la persona aunque pesen menos. En ESPAÑA pesa más la política (Gobierno, Congreso, partidos, tribunales, economía) que los sucesos; no rellenes con ciencia, tecnología o noticias de otros países si hay política. Cubre siempre que haya material: "
         "Ucrania/Rusia, Oriente Medio, EE. UU./China/UE, Gobierno-Congreso-partidos y economía; no repitas el mismo hecho dos veces. "
         "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si hace falta, "
         "máx. 100 caracteres, directo, sin sensacionalismo) y resumen de 2-3 frases con solo hechos del texto dado, sin adjetivos "
@@ -326,7 +327,7 @@ def main():
                 continue
             usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
             lista.append((mejor, g))
-            if len(lista) >= max(10, cfg["cupos"][sec] * 2):  # el doble del cupo para que Gemini tenga de dónde elegir
+            if len(lista) >= max(10, cfg["cupos"][sec] * (3 if sec in ("mundo", "espana") else 2)):  # el doble del cupo para que Gemini tenga de dónde elegir
                 break
         for k, (mejor, g) in enumerate(lista):
             cid = f"{sec}{k}"
@@ -334,6 +335,7 @@ def main():
             cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:200],
                           "medios": len({i["fuente"] for i in g["items"]})})
 
+    print("Candidatas por sección:", {s: sum(1 for c in cands if c["seccion"] == s) for s in cfg["cupos"]})
     # dos llamadas en paralelo (política y el resto): más rápidas y Gemini rellena mejor los cupos
     partes = [("mundo", "espana"), ("ia", "canarias", "motion", "curiosa", "radar")]
     def llamar(secs):
