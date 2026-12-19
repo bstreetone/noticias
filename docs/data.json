@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-19T12:43:41.863628+00:00",
+ "generado": "2026-12-19T12:50:32.856956+00:00",
  "estado_fuentes": {
   "El País": 25,
-  "El Mundo": 22,
+  "El Mundo": 21,
   "ABC": 25,
   "elDiario.es": 25,
   "EFE": 25,
@@ -66,58 +66,6 @@
  },
  "noticias": [
   {
-   "id": "ia0",
-   "seccion": "ia",
-   "titulo": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Anna's Archive Torrent Swarm Triage",
-     "url": "https://project-elyx.github.io/ATor/",
-     "nivel": "C"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "Anna's Archive Torrent Swarm Triage",
-   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1246 # Comments: 336",
-   "con_modelo": false
-  },
-  {
-   "id": "ia1",
-   "seccion": "ia",
-   "titulo": "Expanding our safeguards on AI research",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-   "medio": "Anthropic",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Anthropic",
-     "titulo": "Expanding our safeguards on AI research",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "Hacker News",
-     "titulo": "Expanding our safeguards on AI research",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "nivel": "C"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Expanding our safeguards on AI research",
-   "resumen": "Expanding our safeguards on AI research Anthropic",
-   "con_modelo": false
-  },
-  {
    "id": "ia2",
    "seccion": "ia",
    "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -141,10 +89,56 @@
      "nivel": "C"
     }
    ],
+   "destacada": true,
+   "titulo_es": "OpenAI lanza GPT-Live-1.2 con interacción de vídeo en tiempo real",
+   "resumen": "La compañía ha presentado GPT-Live-1.2 tanto en ChatGPT como en su API. Este modelo integra vídeo bidireccional en tiempo real, permitiendo observar imágenes simultáneamente mientras escucha y responde al usuario.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia3",
+   "seccion": "ia",
+   "titulo": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/8d59c36c7dbd46e92f2e2c1abd936c8d8b7a9b9d3d68eca451fc9eb47a3e3017/anthropics/rattle",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hacker News",
+     "titulo": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "nivel": "C"
+    }
+   ],
    "destacada": false,
-   "titulo_es": "Introducing GPT-Live-1.2 with full-duplex video",
-   "resumen": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "con_modelo": false
+   "titulo_es": "Anthropic publica el repositorio de su lenguaje Rattle",
+   "resumen": "La empresa de inteligencia artificial ha compartido en GitHub el código fuente de Rattle. El proyecto ha acumulado cientos de comentarios y valoraciones técnicas en foros de desarrollo.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia0",
+   "seccion": "ia",
+   "titulo": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hacker News",
+     "titulo": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Herramienta de triaje distribuido para el archivo masivo de Anna's Archive",
+   "resumen": "Se ha publicado el proyecto ATor enfocado en coordinar enjambres de torrents para Anna's Archive. La iniciativa busca gestionar y preservar los datos bibliográficos a gran escala.",
+   "con_modelo": true
   },
   {
    "id": "mundo0",
@@ -155,7 +149,7 @@
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "BBC",
@@ -177,9 +171,38 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "resumen": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
-   "con_modelo": false
+   "titulo_es": "Condenan a más de 35 años de cárcel a Luigi Mangione",
+   "resumen": "La justicia estadounidense ha dictado una pena superior a los 35 años de prisión para Luigi Mangione. El acusado fue procesado por el homicidio de Brian Thompson, responsable de la aseguradora UnitedHealthcare.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo4",
+   "seccion": "mundo",
+   "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+   "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+     "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
+    },
+    {
+     "medio": "Reuters",
+     "titulo": "Rubio lays groundwork to deport Somali refugees from US",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Estados Unidos inicia la expulsión de 4.400 refugiados somalíes sin residencia",
+   "resumen": "La administración estadounidense ha iniciado el proceso de deportación de ciudadanos de Somalia que llegaron como refugiados y carecen de tarjeta de residencia. Diversas organizaciones señalan retrasos federales en la resolución de sus expedientes.",
+   "con_modelo": true
   },
   {
    "id": "mundo1",
@@ -206,166 +229,125 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
-   "con_modelo": false
+   "titulo_es": "Trump planea negociar con Kim Jong Un y presiona a Corea del Sur por costes de tropas",
+   "resumen": "El presidente de Estados Unidos comunicó su intención de reunirse con el líder de Corea del Norte durante el próximo año. Asimismo, condicionó la continuidad de las tropas estadounidenses desplegadas a un acuerdo sobre gastos comerciales y de defensa.",
+   "con_modelo": true
   },
   {
-   "id": "mundo2",
-   "seccion": "mundo",
-   "titulo": "India news: Watchdog proposes social media curbs for children",
-   "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
-   "medio": "DW",
-   "nivel": "A",
+   "id": "espana6",
+   "seccion": "espana",
+   "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+   "medio": "Google News · inmigración",
+   "nivel": "B",
    "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "DW",
-     "titulo": "India news: Watchdog proposes social media curbs for children",
-     "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A"
-    },
-    {
-     "medio": "Reuters",
-     "titulo": "India watchdog proposes social media curbs, not ban, for children",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
-     "nivel": "A"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "India news: Watchdog proposes social media curbs for children",
-   "resumen": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
-   "con_modelo": false
-  },
-  {
-   "id": "espana0",
-   "seccion": "espana",
-   "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-   "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-   "medio": "ABC",
-   "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/19/1521819943-kSL-U40960407208cEE-1200x840@diario_abc.jpg",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "EEUU prepara una posible operación militar en Cuba, según CNN - EFE",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU9OYWZtU0JaOGJKQk9OSThldWRrNWNadkJ6NXBuNzhYaldDa21xMWw0dVliQXFINHBubmhvd05uc2FZRGNJV2VlbkUxSVdyaXhMX3g0NkpDOGtjeEdWeE1yeFJhYXh1YW5WSHY5R2lWRmNwZGRZb1VKYXdlbHVZZU9FVlFFd1gx?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
-     "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+     "medio": "Google News · inmigración",
+     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
      "nivel": "B"
     },
     {
-     "medio": "ABC",
-     "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+     "medio": "Google News · política",
+     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
      "nivel": "B"
     }
    ],
    "destacada": true,
-   "titulo_es": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-   "resumen": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que …",
-   "con_modelo": false
+   "titulo_es": "España prepara cambios en su marco migratorio",
+   "resumen": "El país evalúa modificaciones en su legislación sobre inmigración que podrían transformar su estrategia común frente a la Unión Europea. La propuesta redefine las posiciones mantenidas hasta la fecha en los acuerdos continentales.",
+   "con_modelo": true
   },
   {
-   "id": "espana1",
+   "id": "espana3",
    "seccion": "espana",
-   "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-   "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-   "medio": "ABC",
+   "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+   "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+   "medio": "El País",
    "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/mangione-U2067382949759E-RVhkwFLZsBKgtnt1uf4ixuK-1200x840@diario_abc.jpg",
+   "img": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4",
    "fiab": "confirmada",
-   "alarma": 3,
+   "alarma": 1,
    "versiones": [
     {
-     "medio": "RTVE",
-     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de la aseguradora UnitedHealthcare",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0Q5b29SbmtnNGpQNTNrR3BEQjJESkFkdEJ1akUwc3hXMnFYQzEwTGNaQ05uMEFzaUtPbmh0R2FYNDRxVkgyYVllRHAyYUlhSTdkSG9pSHBUcWc3dk0xaWQxaUpQVHZzVU5zSGdqTjdMV1FtbU5WQ1pfUGhjZHNocUw5Sy1kUTZXajUxR1pYQTI1ZlFGTGlnQTRkYmdLbENxa2JtOHc3N2RWeUdpUTZ6N01BY3VZdTBlYkppV0dkaW1vdmJneHVReHNMSk9Ma0wzYjFfSG51QjFiZ1l6ZmdHUHN3?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-     "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+     "medio": "El País",
+     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
      "nivel": "B"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+     "medio": "Google News · inmigración",
+     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV05wZjBzY25LS082eXZaVFJQYkhyNk9IaGxfbHdHcUVzYnVaNGxFOHlyUWhkdGoydVRseXV0NHhXeWFJandaU1VUSkZYampJMURJdVBEdnMzZkNkY3ZqSERIczZQV2k4Y3JQRG1FN2o4THpSRHpJQVdaN3NlUnQzY0VNNS1TZGF5UGkzUkxmX0h6b1YyVWZnNXRMNnByM2E3bkE1cU5QaDBVWll5cFpCcHFNdDk2aUZIbGJKQjRFTE5zTlNWbUpmV2JCUdIB3wFBVV95cUxNZ1BuQ0RiR2NmQ3pnRDRYMDItdVBrb0t2dUJZbkhhWS1vcWw4RXoxSkVwWUVVdmd6RjhnemNmTkFDeGV5TVdhMFZ6aTZ3dWJ5RjdRdC1CeTRHeWZzSVpaZktTX3NhVHpZLTdyRXFNZXZuT2pwVTRtdVZ6SHJkczdPczI2eFBZcUJhbDliWjNnRUhxZ3lobVRLbDJiTTZUNW9qSFdUNjc5YWdBcjRIa1RUa1BIRHZmeDBLQlRTZ3JyenJZTEtYN0FROWUzcTdRbzNZdkNEU2RVNlozWU9JcWE0?oc=5",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-   "resumen": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad …",
-   "con_modelo": false
+   "titulo_es": "PP y Vox mantienen discrepancias sobre el término remigración en sus pactos",
+   "resumen": "Ambas formaciones políticas continúan consensuando medidas sobre inmigración, género y educación con interpretaciones diferentes de los acuerdos. Los partidos difieren sobre el alcance concreto de los conceptos vinculados a la expulsión y retorno de inmigrantes.",
+   "con_modelo": true
   },
   {
-   "id": "espana2",
+   "id": "espana5",
    "seccion": "espana",
-   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-   "medio": "El Mundo",
+   "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+   "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+   "medio": "ABC",
    "nivel": "B",
-   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
      "medio": "El Mundo",
-     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+     "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
      "nivel": "B"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
-     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
+     "medio": "ABC",
+     "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+     "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer",
-   "con_modelo": false
+   "titulo_es": "La Fiscalía Europea mantendrá abierta tres meses la investigación a Vox",
+   "resumen": "El órgano europeo investiga si se emplearon fondos asignados a la actividad del Parlamento Europeo para financiar gastos internos del partido. Las diligencias preliminares se extenderán durante al menos un trimestre.",
+   "con_modelo": true
   },
   {
-   "id": "canarias0",
+   "id": "canarias7",
    "seccion": "canarias",
-   "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
+   "titulo": "El servicio del tranvía de Tenerife volverá a verse interrumpido este fin de semana por falta de personal",
+   "url": "https://www.eldiario.es/canariasahora/tenerifeahora/servicio-tranvia-tenerife-volvera-verse-interrumpido-semana-falta-personal_1_13748324.html",
+   "medio": "Canarias Ahora",
+   "nivel": "B",
+   "img": "https://static.eldiario.es/clip/577d358f-ea8d-430a-aef6-e6843794c4d2_16-9-discover-aspect-ratio_default_0_x1550y673.jpg",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
      "medio": "RTVC",
-     "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+     "titulo": "El tranvía de Tenerife suspenderá el servicio en varios tramos horarios este fin de semana",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXludU5WUEpSQ3NrOTFhSWZRQTdmN21lay1SQnV3Y0RQRlBKUncyTzdXeFJwcEJJRTA1cXp0NkplemFoektYMGdEek9DSGl4c01hRUR5b2thQjNlcDNyQ2RIVFA5cnp3ZlI4cVc0eVUzX2NIMm5vNV9BOUZOWEg2VVh2RG04XzAySTBkamZkcWlYSVpUWUE1SEhkRQ?oc=5",
      "nivel": "A"
     },
     {
-     "medio": "Diario de Avisos",
-     "titulo": "Santa Cruz habilita 20 plazas adicionales para personas sin hogar ante la llegada del invierno",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-plazas-personas-sin-hogar-invierno/",
+     "medio": "Canarias Ahora",
+     "titulo": "El servicio del tranvía de Tenerife volverá a verse interrumpido este fin de semana por falta de personal",
+     "url": "https://www.eldiario.es/canariasahora/tenerifeahora/servicio-tranvia-tenerife-volvera-verse-interrumpido-semana-falta-personal_1_13748324.html",
      "nivel": "B"
     }
    ],
    "destacada": true,
-   "titulo_es": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
-   "resumen": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife Radio Televisión Canaria",
-   "con_modelo": false
+   "titulo_es": "El tranvía de Tenerife suspende sus servicios por falta de personal este fin de semana",
+   "resumen": "La circulación de las líneas 1 y 2 del tranvía queda interrumpida en horario de tarde ante la escasez de trabajadores. La empresa de transportes TITSA añadirá hasta 300 viajes en líneas de guagua para cubrir la demanda.",
+   "con_modelo": true
   },
   {
    "id": "canarias1",
@@ -392,67 +374,9 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-   "resumen": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
-   "con_modelo": false
-  },
-  {
-   "id": "canarias2",
-   "seccion": "canarias",
-   "titulo": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmRwSzN0UVNuc1QyTzJ5LWhBUnJmU2dicm83OEVydGJXeGFuM2o1UE1CQnVlMG0zTFBxUWMyR2RTaVA0dGhJR3NUOXd1ZTZ4eXNIN2lKRnJtZGh3bUNGMkpxMzIweERCN1FwaG9fUVo3TDJaSTE3SzBRYXNVZzl6a0pia1Z2Qk5lT1ZqaVRkMzBFWHFna3Vz?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "RTVC",
-     "titulo": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmRwSzN0UVNuc1QyTzJ5LWhBUnJmU2dicm83OEVydGJXeGFuM2o1UE1CQnVlMG0zTFBxUWMyR2RTaVA0dGhJR3NUOXd1ZTZ4eXNIN2lKRnJtZGh3bUNGMkpxMzIweERCN1FwaG9fUVo3TDJaSTE3SzBRYXNVZzl6a0pia1Z2Qk5lT1ZqaVRkMzBFWHFna3Vz?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "Diario de Avisos",
-     "titulo": "El tranvía de Tenerife dejará de prestar servicio este fin de semana durante más de 17 horas por falta de personal",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/tranvia-de-tenerife-nueva-suspension-falta-personal/",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
-   "resumen": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana Radio Televisión Canaria",
-   "con_modelo": false
-  },
-  {
-   "id": "canarias3",
-   "seccion": "canarias",
-   "titulo": "Gáldar vive una multitudinaria «Noche de Navidad»",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjV5WjFzLUktNWxxczB6SVhraXAwbV9mNXFiUFpOSy1NTlkycHlIZ1dqSXpxeF9NRnJMWXJpeGJMZ1BwTkpTSmhpZGRVSGo2WVBFUEstSjE2RC0zaFE5dW9kODFFbnI1TlE5RWdYMjliVml6VExCY052OWl0ckg1UTZhMmxMNEhkcndULXVVQWlNUHFrZVpzM2N3?oc=5",
-   "medio": "Google News · Canarias actualidad",
-   "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Canarias7",
-     "titulo": "La 'Noche de Navidad' de Gáldar deja una jornada mágica para el recuerdo",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVVnM0lkVjUydVJiQU1aQTB0Y3UxTEhXblBoWmYzbHdhRGxNengyUDdvQlJUczNad0tHd3c2eERobFJKUTlyeHdFNUpJbkg5dk9EUmFPWkExazlJZko5VERGZmpodzBKZGRSZlpnR29OZEVHYV9RbnNMdngwcUpNZWMtWGlpZzl4Nmh5djNhdmpYcWNheWFwY1ZQMFdWaUZOTF9Vd1U5UXc3Q0ZQSXhvNkVMdmxjZl9QMWs00gHAAUFVX3lxTFBzemNlN1ZZdy1zOTUwVm1yR2dDaUpVZ0w4aWk3YjZrZkNadFFRdFNVSEtKMVltYmIxSGFRLVZZQ28tUnpWMUx0ZmtjV0wyRklqZXp4RGNsZFVjNVVsVlZFSjBfRlMyUXdjR3RvUWVmbl9pcjBEVDlPOGk0TnJTaHpnb0NuejI4TE1GaTE2V1R4b2NHTmlKaWpjNS13MG5yNThNaVloTUl3YjdOM2UwMk02QWNaWWpaMzFTWmxWcThoag?oc=5",
-     "nivel": "B"
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "Gáldar vive una multitudinaria «Noche de Navidad»",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjV5WjFzLUktNWxxczB6SVhraXAwbV9mNXFiUFpOSy1NTlkycHlIZ1dqSXpxeF9NRnJMWXJpeGJMZ1BwTkpTSmhpZGRVSGo2WVBFUEstSjE2RC0zaFE5dW9kODFFbnI1TlE5RWdYMjliVml6VExCY052OWl0ckg1UTZhMmxMNEhkcndULXVVQWlNUHFrZVpzM2N3?oc=5",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Gáldar vive una multitudinaria «Noche de Navidad»",
-   "resumen": "Gáldar vive una multitudinaria «Noche de Navidad» NorteGranCanaria",
-   "con_modelo": false
+   "titulo_es": "Cierre al tráfico en un tramo de la Circunvalación de Las Palmas hacia Arucas",
+   "resumen": "Las autoridades han establecido cortes de tráfico en la vía de circunvalación en dirección norte. La medida afecta la circulación regular hacia el municipio grancanario de Arucas.",
+   "con_modelo": true
   },
   {
    "id": "motion0",
@@ -479,78 +403,78 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Ubisoft Animator Shares Expression Test for Rayman Legends Retold",
-   "resumen": "See how Lucas Pico animated the character in Maya.",
-   "con_modelo": false
+   "titulo_es": "El animador Lucas Pico muestra pruebas de expresiones faciales en Maya para Rayman",
+   "resumen": "Un animador de Ubisoft ha publicado pruebas técnicas de deformación y expresiones faciales realizadas para un proyecto de Rayman. El trabajo detalla el sistema de animación del personaje utilizando Autodesk Maya.",
+   "con_modelo": true
   },
   {
-   "id": "motion1",
+   "id": "motion4",
    "seccion": "motion",
-   "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
-   "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
-   "medio": "Creative Bloq",
+   "titulo": "March Foods Branding Takes Its Cue from the Line",
+   "url": "https://abduzeedo.com/march-foods-branding/",
+   "medio": "Abduzeedo",
    "nivel": "B",
-   "img": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/march-foods-hero.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Creative Bloq",
-     "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
-     "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+     "medio": "Abduzeedo",
+     "titulo": "March Foods Branding Takes Its Cue from the Line",
+     "url": "https://abduzeedo.com/march-foods-branding/",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
-   "resumen": "Remember Frutiger Aero? Meet its festive cousin.",
-   "con_modelo": false
+   "titulo_es": "Colorido Studios basa la identidad visual de March Foods en cadenas de producción",
+   "resumen": "El estudio ha diseñado la marca para un fabricante industrial empleando símbolos basados en trayectorias mecánicas. El sistema gráfico combina elementos en bucle, iconografía limpia e ilustraciones técnicas.",
+   "con_modelo": true
   },
   {
-   "id": "motion2",
+   "id": "motion8",
    "seccion": "motion",
-   "titulo": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
-   "url": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
-   "medio": "Creative Bloq",
+   "titulo": "Operorama – How attention shapes belief",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
+   "medio": "Creative Applications",
    "nivel": "B",
-   "img": "https://cdn.mos.cms.futurecdn.net/gpfMUXYXUbcfitvaavN3UD-1920-80.jpg",
+   "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Creative Bloq",
-     "titulo": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
-     "url": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
+     "medio": "Creative Applications",
+     "titulo": "Operorama – How attention shapes belief",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
-   "resumen": "The big hits are over, the best new shows are elsewhere, the ads keep coming. What are we paying for, again?",
-   "con_modelo": false
+   "titulo_es": "Operorama explora en un formato interactivo el impacto de la atención",
+   "resumen": "La plataforma CreativeApplications ha recogido el proyecto visual interactivo Operorama. La pieza examina visualmente los mecanismos por los que la concentración y el estímulo configuran los sistemas de creencias.",
+   "con_modelo": true
   },
   {
-   "id": "motion3",
+   "id": "motion6",
    "seccion": "motion",
-   "titulo": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
-   "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
-   "medio": "Creative Bloq",
+   "titulo": "Spellbook: Contract AI Brand Identity by AREA 17",
+   "url": "https://abduzeedo.com/spellbook-contract-ai-brand-identity-area-17/",
+   "medio": "Abduzeedo",
    "nivel": "B",
-   "img": "https://cdn.mos.cms.futurecdn.net/JLPi8QUQtvHqaQhywtGj2G-1920-80.jpg",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_area-17-draws-history-contracts-spellbook-s-brand-identity.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Creative Bloq",
-     "titulo": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
-     "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
+     "medio": "Abduzeedo",
+     "titulo": "Spellbook: Contract AI Brand Identity by AREA 17",
+     "url": "https://abduzeedo.com/spellbook-contract-ai-brand-identity-area-17/",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
-   "resumen": "Dive into the sketchbook of Richard Luong, who draws on his most-loved films and TV for creative inspiration.",
-   "con_modelo": false
+   "titulo_es": "AREA 17 diseña la identidad tipográfica y visual para Spellbook",
+   "resumen": "El estudio AREA 17 ha creado la marca para una herramienta jurídica combinando gráficos de doble diamante y tipografía de estilo rotunda. El desarrollo visual se inspira en la documentación contractual histórica.",
+   "con_modelo": true
   },
   {
    "id": "curiosa0",
@@ -571,9 +495,32 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
-   "resumen": "Nintendo Wii Remote &#8220;Wiimote&#8221; Reveal (2006) \" data-large-file=\"https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500\" /> The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in…",
-   "con_modelo": false
+   "titulo_es": "WiiDot traslada el motor Godot Engine a la consola Nintendo Wii",
+   "resumen": "Un proyecto técnico ha logrado compilar y ejecutar el motor de videojuegos Godot en la consola Wii de Nintendo. La adaptación permite programar títulos de código abierto para el hardware original de la plataforma.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa3",
+   "seccion": "curiosa",
+   "titulo": "A Festive Ring Accelerator for the Holidays",
+   "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
+   "medio": "Hackaday",
+   "nivel": "B",
+   "img": "https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hackaday",
+     "titulo": "A Festive Ring Accelerator for the Holidays",
+     "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Desarrollan un acelerador electromagnético circular doméstico para las fiestas",
+   "resumen": "Un experimento técnico muestra la construcción de un acelerador de partículas en anillo a pequeña escala utilizando electromagnetismo. El dispositivo acelera objetos metálicos en circuito cerrado a gran velocidad.",
+   "con_modelo": true
   },
   {
    "id": "curiosa1",
@@ -594,32 +541,9 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
-   "resumen": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre. The post Street bisects limestone-clad conference centre in Nîmes by 3XN appeared first …",
-   "con_modelo": false
-  },
-  {
-   "id": "curiosa2",
-   "seccion": "curiosa",
-   "titulo": "The top 10 home interiors of 2026",
-   "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-   "medio": "Dezeen",
-   "nivel": "B",
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/sabine-marcelis-home-rotterdam-sq-1024x1024.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Dezeen",
-     "titulo": "The top 10 home interiors of 2026",
-     "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "The top 10 home interiors of 2026",
-   "resumen": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen .",
-   "con_modelo": false
+   "titulo_es": "Un centro de congresos en Nîmes queda dividido visualmente por una calle histórica",
+   "resumen": "El estudio danés 3XN ha completado un edificio de piedra caliza en el centro histórico de la ciudad francesa. La volumetría de la obra se diseñó para aparentar una partición física provocada por la calzada existente.",
+   "con_modelo": true
   },
   {
    "id": "radar0",
@@ -628,7 +552,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/dac8a19845f6158a064c19b90b320aa7bed6a6b7295528697aa53c959afd0f2f/wrong-nebula/sculta",
+   "img": "https://opengraph.githubassets.com/f5e58796a77b9f77a247fa4fd0f870ebf734b17c99d220b144eab920fedffbf1/wrong-nebula/sculta",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -640,32 +564,9 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "resumen": "Repositorio de código abierto (GPL-3.0) con 32752 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "con_modelo": false
-  },
-  {
-   "id": "radar1",
-   "seccion": "radar",
-   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "medio": "GitHub",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/ebd0338ed57f56d635d6dadd068c3aa654fff51fb2bb842490890d75a642745b/walidboulanouar/freefall",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "GitHub",
-     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "nivel": "C"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "resumen": "Repositorio de código abierto (MIT) con 32368 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "con_modelo": false
+   "titulo_es": "Sculta: motor de modelado 3D de 1,2 MB en Rust para agentes autónomos",
+   "resumen": "Sculta es un motor ligero de modelado B-rep de código abierto pensado como alternativa a instancias pesadas de Blender. Ofrece interfaz de línea de comandos y compatibilidad con el protocolo MCP para interactuar con agentes.",
+   "con_modelo": true
   },
   {
    "id": "radar2",
@@ -674,7 +575,7 @@
    "url": "https://github.com/Koimsurai/Arke",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/ebd0338ed57f56d635d6dadd068c3aa654fff51fb2bb842490890d75a642745b/Koimsurai/Arke",
+   "img": "https://opengraph.githubassets.com/309130c0216658393004ff0065843994b62ed936ac724cde7a272516c5f66d47/Koimsurai/Arke",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -686,32 +587,55 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-   "resumen": "Repositorio de código abierto (AGPL-3.0) con 18950 estrellas, tema windows. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-   "con_modelo": false
+   "titulo_es": "Arke: explorador de archivos ligero para Windows escrito en Rust y GPUI",
+   "resumen": "Este gestor de archivos para Windows busca sustituir al explorador estándar priorizando la velocidad de respuesta. Su interfaz gráfica utiliza el framework acelerado GPUI.",
+   "con_modelo": true
   },
   {
-   "id": "radar3",
+   "id": "radar4",
    "seccion": "radar",
-   "titulo": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "url": "https://wisdomtable.ai/",
+   "titulo": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
    "medio": "Show HN",
    "nivel": "C",
-   "img": "https://wisdomtable.ai/og-image-v2.png",
+   "img": "https://opengraph.githubassets.com/dcb5dea6af4f7f0642df38b835e86ff452b03ebefc9fd4135e0f8c8e64277012/V3sr/chonk.cpp",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
      "medio": "Show HN",
-     "titulo": "Show HN: I'm 80 and built a wisdom playground with AI",
-     "url": "https://wisdomtable.ai/",
+     "titulo": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "url": "https://github.com/V3sr/chonk.cpp",
      "nivel": "C"
     }
    ],
    "destacada": false,
-   "titulo_es": "Show HN: I'm 80 and built a wisdom playground with AI",
-   "resumen": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by …",
-   "con_modelo": false
+   "titulo_es": "chonk.cpp optimiza la inferencia local de Mistral en GPUs de gama doméstica",
+   "resumen": "Un repositorio de código abierto permite ejecutar modelos densos de Mistral alcanzando tasas de más de 100 tokens por segundo en una sola tarjeta RTX 3090. La biblioteca optimiza el uso de memoria en hardware convencional.",
+   "con_modelo": true
+  },
+  {
+   "id": "radar5",
+   "seccion": "radar",
+   "titulo": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
+   "medio": "Show HN",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/7ebb52453e974ba3d8c5f7d37adef22b0b4f7f973a3986c8d94f40bf9ef12b80/Gradiated/grad",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Show HN",
+     "titulo": "Show HN: Grad – open-source post-training stack for developers",
+     "url": "https://github.com/gradiated/grad",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Grad: conjunto de herramientas de post-entrenamiento para modelos pequeños",
+   "resumen": "Se ha publicado Grad, un entorno abierto para entrenar modelos locales reducidos mediante trazas extraídas de sistemas de producción. El sistema permite ajustar modelos abiertos para tareas específicas sin requerir arquitecturas masivas.",
+   "con_modelo": true
   }
  ]
 }
