@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:29:19.420063+00:00",
+ "generado": "2026-12-19T12:29:46.412338+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
@@ -33,58 +33,6 @@
  },
  "noticias": [
   {
-   "id": "ia0",
-   "seccion": "ia",
-   "titulo": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Anna's Archive Torrent Swarm Triage",
-     "url": "https://project-elyx.github.io/ATor/",
-     "nivel": "C"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "Anna's Archive Torrent Swarm Triage",
-   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1235 # Comments: 335",
-   "con_modelo": false
-  },
-  {
-   "id": "ia1",
-   "seccion": "ia",
-   "titulo": "Expanding our safeguards on AI research",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-   "medio": "Anthropic",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Anthropic",
-     "titulo": "Expanding our safeguards on AI research",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-     "nivel": "A"
-    },
-    {
-     "medio": "Hacker News",
-     "titulo": "Expanding our safeguards on AI research",
-     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-     "nivel": "C"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Expanding our safeguards on AI research",
-   "resumen": "Expanding our safeguards on AI research Anthropic",
-   "con_modelo": false
-  },
-  {
    "id": "ia2",
    "seccion": "ia",
    "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -108,45 +56,33 @@
      "nivel": "C"
     }
    ],
-   "destacada": false,
-   "titulo_es": "Introducing GPT-Live-1.2 with full-duplex video",
-   "resumen": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "con_modelo": false
+   "destacada": true,
+   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo interactivo en tiempo real",
+   "resumen": "OpenAI ha lanzado GPT-Live-1.2 tanto en ChatGPT como en su API. Este sistema incorpora procesamiento de vídeo bidireccional completo, permitiendo que el modelo observe la señal transmitida mientras escucha y responde al usuario de forma simultánea.",
+   "con_modelo": true
   },
   {
-   "id": "mundo0",
-   "seccion": "mundo",
-   "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-   "medio": "AP",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 2,
+   "id": "ia3",
+   "seccion": "ia",
+   "titulo": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/f400120dbcb9ce3dde7c2c1af042db38708a42dd66279a750516b1351a9f887d/anthropics/rattle",
+   "fiab": "rumor",
+   "alarma": 0,
    "versiones": [
     {
-     "medio": "BBC",
-     "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "nivel": "A"
-    },
-    {
-     "medio": "DW",
-     "titulo": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A"
-    },
-    {
-     "medio": "AP",
-     "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-     "nivel": "A"
+     "medio": "Hacker News",
+     "titulo": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "nivel": "C"
     }
    ],
-   "destacada": true,
-   "titulo_es": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "resumen": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
-   "con_modelo": false
+   "destacada": false,
+   "titulo_es": "Anthropic publica el repositorio de su nuevo lenguaje Rattle",
+   "resumen": "Anthropic ha hecho público el código fuente de Rattle, su nuevo lenguaje de programación. El proyecto ha sido compartido en GitHub junto a su documentación técnica.",
+   "con_modelo": true
   },
   {
    "id": "mundo1",
@@ -172,10 +108,10 @@
      "nivel": "A"
     }
    ],
-   "destacada": false,
-   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
-   "con_modelo": false
+   "destacada": true,
+   "titulo_es": "Trump plantea reunirse con Kim Jong Un y condiciona la presencia militar en Corea del Sur",
+   "resumen": "Durante un encuentro con el presidente surcoreano, Donald Trump declaró que prevé reunirse con Kim Jong Un el próximo año. Asimismo, amenazó con retirar las tropas estadounidenses de Corea del Sur si ambos países no alcanzan un acuerdo sobre el reparto de costes militares.",
+   "con_modelo": true
   },
   {
    "id": "mundo2",
@@ -202,79 +138,38 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "India news: Watchdog proposes social media curbs for children",
-   "resumen": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
-   "con_modelo": false
+   "titulo_es": "La India propone restricciones en el acceso de menores a redes sociales",
+   "resumen": "El organismo regulador de la India ha planteado una serie de directrices dirigidas a limitar el uso de redes sociales por parte de niños. La normativa requeriría que las plataformas rediseñen los sistemas y mecanismos de acceso a sus servicios en el país.",
+   "con_modelo": true
   },
   {
-   "id": "espana0",
-   "seccion": "espana",
-   "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-   "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-   "medio": "ABC",
-   "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/19/1521819943-kSL-U40960407208cEE-1200x840@diario_abc.jpg",
+   "id": "mundo4",
+   "seccion": "mundo",
+   "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+   "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "EFE",
-     "titulo": "EEUU prepara una posible operación militar en Cuba, según CNN - EFE",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU9OYWZtU0JaOGJKQk9OSThldWRrNWNadkJ6NXBuNzhYaldDa21xMWw0dVliQXFINHBubmhvd05uc2FZRGNJV2VlbkUxSVdyaXhMX3g0NkpDOGtjeEdWeE1yeFJhYXh1YW5WSHY5R2lWRmNwZGRZb1VKYXdlbHVZZU9FVlFFd1gx?oc=5",
+     "medio": "DW",
+     "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+     "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
      "nivel": "A"
     },
     {
-     "medio": "El Mundo",
-     "titulo": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
-     "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
-     "nivel": "B"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
-   "resumen": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que …",
-   "con_modelo": false
-  },
-  {
-   "id": "espana1",
-   "seccion": "espana",
-   "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-   "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-   "medio": "ABC",
-   "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/18/mangione-U2067382949759E-RVhkwFLZsBKgtnt1uf4ixuK-1200x840@diario_abc.jpg",
-   "fiab": "confirmada",
-   "alarma": 3,
-   "versiones": [
-    {
-     "medio": "RTVE",
-     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de la aseguradora UnitedHealthcare",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0Q5b29SbmtnNGpQNTNrR3BEQjJESkFkdEJ1akUwc3hXMnFYQzEwTGNaQ05uMEFzaUtPbmh0R2FYNDRxVkgyYVllRHAyYUlhSTdkSG9pSHBUcWc3dk0xaWQxaUpQVHZzVU5zSGdqTjdMV1FtbU5WQ1pfUGhjZHNocUw5Sy1kUTZXajUxR1pYQTI1ZlFGTGlnQTRkYmdLbENxa2JtOHc3N2RWeUdpUTZ6N01BY3VZdTBlYkppV0dkaW1vdmJneHVReHNMSk9Ma0wzYjFfSG51QjFiZ1l6ZmdHUHN3?oc=5",
+     "medio": "Reuters",
+     "titulo": "Rubio lays groundwork to deport Somali refugees from US",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
      "nivel": "A"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-     "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "elDiario.es",
-     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
-     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
-     "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
-   "resumen": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad …",
-   "con_modelo": false
+   "titulo_es": "La administración de EE. UU. inicia la expulsión de 4.400 refugiados somalíes",
+   "resumen": "El gobierno estadounidense ha puesto en marcha un plan para deportar a miles de refugiados somalíes que aún no cuentan con permiso de residencia permanente. Organizaciones críticas señalan que muchos de los afectados llevaban meses esperando la tramitación de sus documentos por parte de las autoridades federales.",
+   "con_modelo": true
   },
   {
    "id": "espana2",
@@ -300,10 +195,85 @@
      "nivel": "B"
     }
    ],
+   "destacada": true,
+   "titulo_es": "Un investigador principal de Google DeepMind dimite alertando sobre el ritmo del sector",
+   "resumen": "Neel Nanda ha dejado su puesto en DeepMind señalando los riesgos derivados de la intensa competencia empresarial en el sector de la inteligencia artificial. El especialista advirtió de que las compañías desarrollan esta tecnología sin llegar a comprenderla por completo.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana3",
+   "seccion": "espana",
+   "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+   "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+   "medio": "ABC",
+   "nivel": "B",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "El Mundo",
+     "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+     "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+     "nivel": "B"
+    }
+   ],
    "destacada": false,
-   "titulo_es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer",
-   "con_modelo": false
+   "titulo_es": "La Fiscalía Europea investiga a Vox por posible desvío de fondos comunitarios",
+   "resumen": "La Fiscalía Europea ha abierto diligencias que se prolongarán al menos tres meses para determinar si Vox destinó asignaciones del Parlamento Europeo a actividades del propio partido. Las pesquisas buscan esclarecer si se incurrió en presuntos delitos de fraude presupuestario, malversación o falsedad documental.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana4",
+   "seccion": "espana",
+   "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
+   "medio": "EFE",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "EFE",
+     "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Gambia intercepta una embarcación con 113 personas rumbo a Canarias",
+   "resumen": "Las autoridades de Gambia interceptaron a 113 migrantes que intentaban realizar la travesía hacia las Islas Canarias. La detención se produjo antes de que la embarcación lograra adentrarse en la ruta atlántica.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias1",
+   "seccion": "canarias",
+   "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "Cierre al tráfico de un tramo de la Circunvalación de Las Palmas en dirección a Arucas",
+   "resumen": "Las autoridades han procedido al corte de un tramo de la Circunvalación de Las Palmas de Gran Canaria en sentido norte hacia el municipio de Arucas. La incidencia afecta a la circulación habitual en este enlace viario.",
+   "con_modelo": true
   },
   {
    "id": "canarias0",
@@ -329,102 +299,79 @@
      "nivel": "B"
     }
    ],
-   "destacada": true,
-   "titulo_es": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
-   "resumen": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros Radio Televisión Canaria",
-   "con_modelo": false
-  },
-  {
-   "id": "canarias1",
-   "seccion": "canarias",
-   "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "RTVC",
-     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-     "nivel": "A"
-    }
-   ],
    "destacada": false,
-   "titulo_es": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-   "resumen": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
-   "con_modelo": false
+   "titulo_es": "El plan para rehabilitar 446 viviendas en Jinámar supera los cinco millones de euros",
+   "resumen": "Las administraciones públicas han presupuestado más de cinco millones de euros para la rehabilitación residencial en el barrio de Jinámar. Las actuaciones previstas abarcan trabajos de mejora estructural y adecuación en 446 inmuebles de la zona.",
+   "con_modelo": true
   },
   {
-   "id": "motion0",
+   "id": "motion3",
    "seccion": "motion",
-   "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
-   "medio": "Colossal",
+   "titulo": "1984 London | Humanity in War",
+   "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+   "medio": "Motionographer",
    "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg?fit=700%2C391&quality=89&ssl=1",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Colossal",
-     "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-     "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+     "medio": "Motionographer",
+     "titulo": "1984 London | Humanity in War",
+     "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
      "nivel": "B"
     }
    ],
    "destacada": true,
-   "titulo_es": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-   "resumen": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Mu…",
-   "con_modelo": false
+   "titulo_es": "1984 London recurre a animación 3D para un metraje histórico de la Cruz Roja",
+   "resumen": "El estudio 1984 London ha elaborado una pieza audiovisual para el Comité Internacional de la Cruz Roja centrada en conflictos bélicos. El proyecto integra un elemento gráfico en tres dimensiones que conecta secuencias documentales a lo largo de ochenta años de archivo.",
+   "con_modelo": true
   },
   {
-   "id": "motion1",
+   "id": "motion2",
    "seccion": "motion",
-   "titulo": "Operorama – How attention shapes belief",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
-   "medio": "Creative Applications",
+   "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+   "medio": "Motionographer",
    "nivel": "B",
-   "img": "",
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=700%2C525&quality=80&ssl=1",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Creative Applications",
-     "titulo": "Operorama – How attention shapes belief",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
+     "medio": "Motionographer",
+     "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+     "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Operorama – How attention shapes belief",
-   "resumen": "Operorama – How attention shapes belief CreativeApplications.Net",
-   "con_modelo": false
+   "titulo_es": "Volvox Labs expone sus procesos de diseño cinético e interactivo en OFFF Barcelona",
+   "resumen": "El estudio neoyorquino Volvox Labs presentó en el festival OFFF Barcelona sus proyectos de arte e instalaciones visuales. Su trabajo combina robótica aplicada, pintura sobre paneles LED y desarrollo de dispositivos en colaboración directa con programadores e ingenieros.",
+   "con_modelo": true
   },
   {
-   "id": "radar0",
+   "id": "radar3",
    "seccion": "radar",
-   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
+   "titulo": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+   "url": "https://github.com/azakhary/humanoit",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/b7d45cdaa13c528c7608e38bbcf5c99792e877b7cad75ddb37adbbb6b8272dd2/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/2d9d8bbe3b883dd9db0834449f672db2fd25ce8def04729125577fc7a9164294/azakhary/humanoit",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
      "medio": "GitHub",
-     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
+     "titulo": "azakhary/humanoit: Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+     "url": "https://github.com/azakhary/humanoit",
      "nivel": "C"
     }
    ],
    "destacada": true,
-   "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "resumen": "Repositorio nuevo con 32331 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "con_modelo": false
+   "titulo_es": "Humanoit: editor 3D de código abierto para escultura y animación de personajes",
+   "resumen": "Se ha publicado un nuevo software abierto enfocado en la creación de personajes tridimensionales. La herramienta incluye funciones de modelado corporal y facial, peinado mediante curvas y diseño de vestimenta y animación.",
+   "con_modelo": true
   },
   {
    "id": "radar1",
@@ -445,9 +392,9 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
-   "resumen": "Repositorio nuevo con 5963 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-   "con_modelo": false
+   "titulo_es": "OpenSky: control de escritorio multiplataforma mediante modelos de lenguaje y voz",
+   "resumen": "OpenSky es una alternativa de código abierto disponible para macOS, Windows y Linux que permite controlar el sistema operativo mediante órdenes de texto o voz. El proyecto se conecta con modelos comerciales como ChatGPT y Gemini Live, o en local a través de Whisper y Ollama.",
+   "con_modelo": true
   }
  ]
 }
