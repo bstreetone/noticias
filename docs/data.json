@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:01:57.850543+00:00",
+ "generado": "2026-12-19T12:14:03.476757+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
@@ -15,21 +15,21 @@
   "DW": 25,
   "NYT": 25,
   "AP": 25,
-  "Reuters": "FALLA HTTP Error 429: Too Many Requests",
+  "Reuters": 25,
   "La Provincia": 25,
   "Canarias7": 25,
   "RTVC": 25,
   "OpenAI": 8,
-  "Anthropic": "FALLA HTTP Error 429: Too Many Requests",
+  "Anthropic": 4,
   "Google AI": 4,
   "Simon Willison": 9,
   "Ars Technica": 20,
-  "Hacker News": "FALLA <urlopen error timed out>",
+  "Hacker News": 16,
   "Motionographer": 5,
   "Colossal": 10,
-  "Creative Applications": "FALLA HTTP Error 429: Too Many Requests",
+  "Creative Applications": 1,
   "Art of the Title": 7,
-  "r/ClaudeAI": "FALLA HTTP Error 429: Too Many Requests",
+  "r/ClaudeAI": "FALLA HTTP Error 404: Not Found",
   "r/LocalLLaMA": "FALLA HTTP Error 429: Too Many Requests",
   "r/comfyui": "FALLA HTTP Error 429: Too Many Requests",
   "r/Cinema4D": "FALLA HTTP Error 429: Too Many Requests",
@@ -39,33 +39,63 @@
   {
    "id": "ia0",
    "seccion": "ia",
-   "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "extracto": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "medio": "Google AI",
-   "nivel": "A",
-   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
-   "fiab": "una sola fuente",
-   "alarma": 0,
+   "titulo": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "extracto": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1228 # Comments: 333",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "",
+   "fiab": "rumor",
+   "alarma": 1,
    "versiones": [
     {
-     "medio": "Google AI",
-     "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-     "nivel": "A"
+     "medio": "Hacker News",
+     "titulo": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/",
+     "nivel": "C"
     }
    ],
    "destacada": true,
-   "resumen": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "titulo_es": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1228 # Comments: 333",
+   "titulo_es": "Anna's Archive Torrent Swarm Triage",
    "con_modelo": false
   },
   {
    "id": "ia1",
    "seccion": "ia",
-   "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "extracto": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "titulo": "Expanding our safeguards on AI research",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "extracto": "Expanding our safeguards on AI research Anthropic",
+   "medio": "Anthropic",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Anthropic",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Hacker News",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "resumen": "Expanding our safeguards on AI research Anthropic",
+   "titulo_es": "Expanding our safeguards on AI research",
+   "con_modelo": false
+  },
+  {
+   "id": "ia2",
+   "seccion": "ia",
+   "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "extracto": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "medio": "OpenAI",
    "nivel": "A",
    "img": "",
@@ -74,49 +104,73 @@
    "versiones": [
     {
      "medio": "OpenAI",
-     "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2",
      "nivel": "A"
-    }
-   ],
-   "destacada": false,
-   "resumen": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "titulo_es": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "con_modelo": false
-  },
-  {
-   "id": "ia2",
-   "seccion": "ia",
-   "titulo": "Chemists turn carbon dioxide from the air into recyclable plastic",
-   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-   "extracto": "During recycling, the carbon dioxide gets captured into a mineral.",
-   "medio": "Ars Technica",
-   "nivel": "B",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
+    },
     {
-     "medio": "Ars Technica",
-     "titulo": "Chemists turn carbon dioxide from the air into recyclable plastic",
-     "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-     "nivel": "B"
+     "medio": "Hacker News",
+     "titulo": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+     "nivel": "C"
     }
    ],
    "destacada": false,
-   "resumen": "During recycling, the carbon dioxide gets captured into a mineral.",
-   "titulo_es": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "resumen": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "titulo_es": "Introducing GPT-Live-1.2 with full-duplex video",
    "con_modelo": false
   },
   {
    "id": "mundo0",
+   "seccion": "mundo",
+   "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+   "extracto": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters",
+   "medio": "Reuters",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 3,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "nivel": "A"
+    },
+    {
+     "medio": "DW",
+     "titulo": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
+    },
+    {
+     "medio": "AP",
+     "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Reuters",
+     "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters",
+   "titulo_es": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "con_modelo": false
+  },
+  {
+   "id": "mundo1",
    "seccion": "mundo",
    "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
    "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
    "extracto": "Cinemas in several Chinese cities have also pulled advance screenings.",
    "medio": "BBC",
    "nivel": "A",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
@@ -133,69 +187,39 @@
      "nivel": "A"
     }
    ],
-   "destacada": true,
+   "destacada": false,
    "resumen": "Cinemas in several Chinese cities have also pulled advance screenings.",
    "titulo_es": "Dune apologises for costume designer's comments after China premiere cancelled",
    "con_modelo": false
   },
   {
-   "id": "mundo1",
-   "seccion": "mundo",
-   "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
-   "extracto": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
-   "medio": "DW",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "DW",
-     "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-     "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A"
-    },
-    {
-     "medio": "AP",
-     "titulo": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-     "nivel": "A"
-    }
-   ],
-   "destacada": false,
-   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
-   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-   "con_modelo": false
-  },
-  {
    "id": "mundo2",
    "seccion": "mundo",
-   "titulo": "US says thousands of Somali refugees could be deported",
-   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "extracto": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "medio": "BBC",
+   "titulo": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+   "extracto": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+   "medio": "Reuters",
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "BBC",
-     "titulo": "US says thousands of Somali refugees could be deported",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "medio": "Reuters",
+     "titulo": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
      "nivel": "A"
     },
     {
-     "medio": "AP",
-     "titulo": "Rubio determines Somali refugees without permanent residence can be deported",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5",
-     "nivel": "A"
+     "medio": "The Guardian",
+     "titulo": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+     "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+     "nivel": "B"
     }
    ],
    "destacada": false,
-   "resumen": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "titulo_es": "US says thousands of Somali refugees could be deported",
+   "resumen": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+   "titulo_es": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
    "con_modelo": false
   },
   {
@@ -393,25 +417,25 @@
   {
    "id": "motion1",
    "seccion": "motion",
-   "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-   "extracto": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand and share a lab with the people who build them.",
-   "medio": "Motionographer",
+   "titulo": "Operorama – How attention shapes belief",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
+   "extracto": "Operorama – How attention shapes belief CreativeApplications.Net",
+   "medio": "Creative Applications",
    "nivel": "B",
    "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Motionographer",
-     "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-     "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+     "medio": "Creative Applications",
+     "titulo": "Operorama – How attention shapes belief",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "resumen": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand and share a lab with the people who build them.",
-   "titulo_es": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+   "resumen": "Operorama – How attention shapes belief CreativeApplications.Net",
+   "titulo_es": "Operorama – How attention shapes belief",
    "con_modelo": false
   },
   {
@@ -419,10 +443,10 @@
    "seccion": "radar",
    "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "extracto": "Repositorio nuevo con 32239 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "extracto": "Repositorio nuevo con 32271 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/20b3ed6cb4ea505ccb49ac50daa0bb2d1355c82231e2b059a9ee85edbdf6e7b9/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/38ba9e2456b160b396cbaf668e307264e735e196328b47db49c4210d544b6c78/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -434,7 +458,7 @@
     }
    ],
    "destacada": true,
-   "resumen": "Repositorio nuevo con 32239 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "resumen": "Repositorio nuevo con 32271 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "con_modelo": false
   },
@@ -443,7 +467,7 @@
    "seccion": "radar",
    "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
    "url": "https://github.com/saadkamal/opensky",
-   "extracto": "Repositorio nuevo con 5954 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "extracto": "Repositorio nuevo con 5958 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "medio": "GitHub",
    "nivel": "C",
    "img": "",
@@ -458,7 +482,7 @@
     }
    ],
    "destacada": false,
-   "resumen": "Repositorio nuevo con 5954 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "resumen": "Repositorio nuevo con 5958 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "titulo_es": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
    "con_modelo": false
   }
