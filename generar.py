@@ -126,14 +126,19 @@ TEMAS_GH = ["comfyui", "motion-graphics", "design-tools", "creative-coding", "3d
             "windows", "desktop-app", "self-hosted", "browser-extension"]
 
 
-def github_radar():
+# repos para trastear y para el flujo de trabajo creativo (sección Recursos)
+TEMAS_RECURSOS = ["blender-addon", "after-effects", "davinci-resolve", "houdini", "touchdesigner", "esp32", "raspberry-pi",
+                  "firmware", "android", "home-automation", "automation", "plugin"]
+
+
+def github_radar(temas=None, seccion="radar"):
     """Repos de código abierto que suben, por temas útiles para un creativo (API pública; con GITHUB_TOKEN sube el límite)."""
     desde = (AHORA - timedelta(days=45)).strftime("%Y-%m-%d")
     cab = {"Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN"):
         cab["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
     out, vistos = [], set()
-    for t in TEMAS_GH:
+    for t in (temas or TEMAS_GH):
         q = urllib.parse.quote(f"topic:{t} created:>{desde} stars:>60")
         try:
             d = json.loads(get(f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=6", cab=cab))
@@ -147,7 +152,7 @@ def github_radar():
                         "extracto": f"Repositorio de código abierto ({r.get('license') and r['license'].get('spdx_id') or 'licencia no indicada'}) "
                                     f"con {r['stargazers_count']} estrellas, tema {t}. {r['description']}",
                         "fecha": AHORA, "img": "", "fuente": "github", "medio": "GitHub", "nivel": "C",
-                        "seccion": "radar", "verif": False, "puntos": r["stargazers_count"]})
+                        "seccion": seccion, "verif": False, "puntos": r["stargazers_count"]})
     return out
 
 
@@ -263,9 +268,9 @@ def gemini(cands, cupos, perfil):
         "CRITERIO en MUNDO y ESPAÑA: manda la repercusión (lo que abriría portadas hoy: guerras, elecciones, gobierno, Congreso, tribunales, economía, "
         "decisiones de EE. UU., China y la UE) y, además, los temas de la persona aunque pesen menos. En ESPAÑA pesa más la política (Gobierno, Congreso, partidos, tribunales, economía) que los sucesos; no rellenes con ciencia, tecnología o noticias de otros países si hay política. Cubre siempre que haya material: "
         "Ucrania/Rusia, Oriente Medio, EE. UU./China/UE, Gobierno-Congreso-partidos y economía; no repitas el mismo hecho dos veces. "
-        "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si hace falta, "
+        "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..,\"alarma\":0-3}: título en español claro (traduce si hace falta, "
         "máx. 100 caracteres, directo, sin sensacionalismo) y resumen de 2-3 frases con solo hechos del texto dado, sin adjetivos "
-        "ni opinión, sin inventar. Responde SOLO con un array JSON.\n\nCUPOS: " + json.dumps(cupos) +
+        "ni opinión, sin inventar. \"alarma\" (solo en ia, mundo, espana y canarias; 0 en el resto) mide la gravedad para la gente: 0 = normal, 1 = relevante, 2 = grave (decisión oficial importante, conflicto, crisis, daños), 3 = muy grave (muertes, ataque, emergencia, riesgo inmediato); no la subas por dramatismo del titular. Responde SOLO con un array JSON.\n\nCUPOS: " + json.dumps(cupos) +
         "\n\nCANDIDATAS: " + json.dumps(cands, ensure_ascii=False))
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
@@ -301,12 +306,13 @@ def main():
     cfg = json.loads((RAIZ / "fuentes.json").read_text(encoding="utf-8"))
     todos, estado = [], {}
     with cf.ThreadPoolExecutor(8) as ex:
-        for f, items, err in ex.map(bajar, cfg["fuentes"]):
+        for f, items, err in ex.map(bajar, [f for f in cfg["fuentes"] if not f.get("off")]):
             if f.get("opcional") and not items:
                 continue  # Reddit bloquea los servidores: se ignora sin avisar en la página
             estado[f["n"]] = len(items) if not err else f"FALLA {err}"
             todos += items
     todos += github_radar()
+    todos += github_radar(TEMAS_RECURSOS, "curiosa")
     print("Fuentes:", estado)
 
     verifs = [i for i in todos if i["verif"]]
@@ -369,7 +375,9 @@ def main():
                              "con_modelo": bool(r)})
 
     for e in elegidas:
-        e["alarma"] = alarma(e["titulo_es"] + " " + e["resumen"], e["seccion"])
+        g_al = (res.get(e["id"]) or {}).get("alarma")
+        e["alarma"] = max(0, min(3, int(g_al))) if isinstance(g_al, (int, float)) and e["seccion"] in SECC_ALARMA \
+            else alarma(e["titulo_es"] + " " + e["resumen"], e["seccion"])
     # mismo hecho en dos secciones (titulares ya en español): se queda el primero
     unicas, tks = [], []
     for e in elegidas:
@@ -424,8 +432,8 @@ def tarjeta(e, num):
     copiar = esc(f'{e["titulo_es"]}\n{e["url"]}\n{e["resumen"]}', quote=True)
     puntos = "●" * e["alarma"] + "○" * (3 - e["alarma"])
     modelo = "" if e["con_modelo"] else '<span class="chip suave" title="Sin resumen del modelo: extracto del medio">extracto</span>'
-    alarma_chip = (f'<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{puntos}</i></span>'
-                   if e["seccion"] in SECC_ALARMA else "")
+    alarma_chip = (f'<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma {e["alarma"]}/3 <i>{puntos}</i></span>'
+                   if e["seccion"] in SECC_ALARMA and e["alarma"] else "")
     cls = "card" + (" hero" if e["destacada"] else "") + (" denso" if e["denso"] else "") + ("" if e["img"] else " sinfoto")
     return f'''<article class="{cls}">{img}
 <div class="cuerpo"><div class="meta"><span class="num">/{num:03d}</span>
@@ -469,57 +477,57 @@ PLANTILLA = """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noticias · {{DIA}} {{FECHA}}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#eeeadf;--ink:#0d0d0d;--mu:#5d584d;--line:rgba(13,13,13,.16);--card:#f7f4ea;--ma:#b3261e}
-@media(prefers-color-scheme:dark){:root{--paper:#121110;--ink:#f1ede2;--mu:#a49d8c;--line:rgba(241,237,226,.18);--card:#1b1916;--ma:#ff7a6b}}
+:root{--paper:#f6f4ee;--ink:#111;--mu:#77726a;--line:rgba(17,17,17,.14);--ma:#b3261e}
+@media(prefers-color-scheme:dark){:root{--paper:#131211;--ink:#efebe1;--mu:#9a9486;--line:rgba(239,235,225,.16);--ma:#ff7a6b}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;
- background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:5px 5px}
-.wrap{max-width:1280px;margin:0 auto;padding:0 22px}
-.top{display:flex;justify-content:space-between;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;padding:14px 0}
-.mast{background:var(--ink);color:var(--paper);margin:18px 0 0;padding:22px 26px 16px;border-radius:6px;position:relative}
-.mast h1{margin:0;font:400 clamp(58px,13.5vw,190px)/.88 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
-.mast .row{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-top:14px;font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em}
-.mast .sello{background:var(--paper);color:var(--ink);padding:3px 10px;border-radius:999px}
-nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;margin-top:6px}
-.tab{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid rgba(128,128,128,.45);border-radius:999px;padding:6px 16px;cursor:pointer}
-.tab:hover,.tab.on{background:var(--c,#d7f23a);color:#0d0d0d;border-color:#0d0d0d}
-.sh{display:flex;justify-content:space-between;align-items:baseline;margin:54px 0 18px}
-.sh h2{margin:0;font:400 clamp(44px,8vw,104px)/.95 Anton,Impact,sans-serif;text-transform:uppercase}
-.cnt{font:500 14px "IBM Plex Mono",monospace;color:var(--mu)}
-.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px;align-items:stretch}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
-.card.hero{grid-column:1/-1;flex-direction:row;min-height:380px}
-.card.hero .foto{flex:1.25;aspect-ratio:auto}.card.hero .cuerpo{flex:1;padding:24px 28px 26px}
-.card.hero.sinfoto .cuerpo{flex:1}
-.foto{display:block;aspect-ratio:16/10;background:var(--line);overflow:hidden}
-.card.hero .foto{border:0}
-.foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.foto:hover img{transform:scale(1.04)}
-.cuerpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
-.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.num{font:500 13px "IBM Plex Mono",monospace;margin-right:4px}
-.chip{display:inline-block;border-radius:999px;border:1px solid var(--line);padding:2px 11px;font:500 11.5px "IBM Plex Mono",monospace;color:var(--ink);background:transparent;text-decoration:none;text-transform:uppercase;letter-spacing:.03em}
-.chip i{font-style:normal;letter-spacing:1px}.suave{opacity:.6}
-.fi.desmentida,.a2,.a3{color:var(--ma)}
-h3{margin:2px 0 0;font:400 clamp(27px,2.6vw,36px)/1.04 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
-.hero h3{font-size:clamp(36px,4.4vw,64px);line-height:1}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:400 12px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--mu);padding:22px 0}
+.mast{padding:46px 0 34px;border-bottom:1px solid var(--ink)}
+.mast h1{margin:0;font:700 clamp(54px,11vw,150px)/.9 "Inter Tight",Inter,sans-serif;letter-spacing:-.045em;text-transform:uppercase}
+.mast .row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;font:400 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em;color:var(--mu)}
+nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wrap:wrap;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tab{font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 15px;cursor:pointer}
+.tab:hover,.tab.on{background:var(--c,#d7f23a);color:#111;border-color:#111}
+.sh{display:flex;justify-content:space-between;align-items:baseline;margin:96px 0 10px}
+.sh h2{margin:0;font:700 clamp(34px,5.5vw,72px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.035em;text-transform:uppercase}
+.cnt{font:400 12px "IBM Plex Mono",monospace;color:var(--mu)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:0 56px}
+.card{border-top:1px solid var(--ink);padding:26px 0 38px;display:grid;grid-template-columns:1fr 148px;gap:0 26px;align-content:start}
+.card.sinfoto{grid-template-columns:1fr}
+.card.hero{grid-column:1/-1;grid-template-columns:1.2fr 1fr;gap:0 48px;padding:34px 0 56px}
+.card.hero.sinfoto{grid-template-columns:1fr}
+.foto{grid-column:2;grid-row:1;display:block;aspect-ratio:1/1;background:var(--line);overflow:hidden;align-self:start}
+.card.hero .foto{grid-column:1;aspect-ratio:4/3}.card.hero .cuerpo{grid-column:2}
+.foto img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .3s}.foto:hover img{opacity:.85}
+.cuerpo{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:12px}
+.card.sinfoto .cuerpo{grid-column:1}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font:400 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--mu)}
+.num{color:var(--ink)}
+.chip{display:inline;border:0;padding:0;font:inherit;color:inherit;background:none;text-decoration:none;letter-spacing:inherit;text-transform:inherit}
+.chip i{font-style:normal;letter-spacing:2px}.suave{opacity:.6}
+.fi.desmentida,.al.a2,.al.a3{color:var(--ma)}.al.a3 i,.al.a2 i{color:var(--ma)}
+h3{margin:0;font:500 clamp(22px,2.1vw,28px)/1.22 "Inter Tight",Inter,sans-serif;letter-spacing:-.018em}
+.hero h3{font-size:clamp(32px,4vw,54px);line-height:1.08;font-weight:600;letter-spacing:-.03em}
 h3 a{color:inherit;text-decoration:none}
-h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.card p{margin:0;color:var(--ink);opacity:.9}.hero p{font-size:18px}
-.medios{display:flex;flex-wrap:wrap;gap:6px}.ver ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px;display:grid;gap:7px}
-.ver li b{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu)}.ver a{color:var(--ink)}
-.ver summary{cursor:pointer;list-style:none;display:inline-block}
-.btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover,.ver summary:hover{background:var(--ink);color:var(--paper)}
-.card.denso h3{font-size:clamp(21px,1.9vw,26px)}.card.denso p{font-size:14.5px}.card.denso .cuerpo{padding:14px 16px 16px}
-.etq{font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu);align-self:center}
-.vm{cursor:pointer}.vm.on{background:var(--ink);color:var(--paper)}.vm:hover{background:var(--ink);color:var(--paper)}
-.nota,footer{font:500 12px "IBM Plex Mono",monospace;color:var(--mu);margin:34px 0 0}
-footer{padding:16px 0 50px}
-@media(max-width:760px){.card.hero{flex-direction:column;min-height:0}.card.hero .foto{aspect-ratio:16/10}.mast{padding:16px}}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.card p{margin:0;color:var(--ink);opacity:.72;font-size:15px;max-width:60ch}.hero p{font-size:18px}
+.card.denso h3{font-size:clamp(19px,1.7vw,23px)}.card.denso{padding:22px 0 30px}
+.medios{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.etq{font:400 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu)}
+.vm{font:400 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;background:none;border:0;border-bottom:1px solid transparent;padding:0;color:var(--mu)}
+.vm:hover{color:var(--ink)}.vm.on{color:var(--ink);border-bottom-color:var(--ink)}
+.btn{font:400 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;margin-top:4px;align-self:flex-start;color:var(--mu);border-bottom:1px solid var(--line)!important}
+.btn:hover{color:var(--ink)}
+.nota,footer{font:400 12px "IBM Plex Mono",monospace;color:var(--mu);margin:60px 0 0}
+footer{padding:20px 0 70px;border-top:1px solid var(--ink)}
+@media(max-width:700px){.wrap{padding:0 18px}.rejilla{grid-template-columns:1fr}.card{grid-template-columns:1fr 104px;gap:0 16px}.card.hero{grid-template-columns:1fr}.card.hero .foto,.card.hero .cuerpo{grid-column:1}.card.hero .foto{grid-row:1;margin-bottom:18px}.card.hero .cuerpo{grid-row:2}}
 </style></head><body><div class="wrap">
 <div class="top"><span>Edición diaria · sin paja</span><span>{{DIA}} {{FECHA}}</span><span>~{{MIN}} min de lectura</span></div>
-<div class="mast"><h1>Noticias<br>del día.</h1>
-<div class="row"><span class="sello">{{N}} historias filtradas para ti</span><span>Generado {{HORA}}</span></div></div>
+<div class="mast"><h1>Noticias<br>del día</h1>
+<div class="row"><span>{{N}} historias filtradas para ti</span><span>Generado {{HORA}}</span></div></div>
 <nav>{{FILTROS}}</nav>
 <main>{{SECCIONES}}{{NOTA}}</main>
 <footer><span>A = agencias, públicos, oficiales · B = prensa seria · C = Reddit/HN/GitHub (detectan, no confirman). «Confirmada» = 2+ fuentes A/B independientes. Alarma 0-3 por reglas.</span></footer>

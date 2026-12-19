@@ -14,7 +14,7 @@
   "espana": "España",
   "canarias": "Canarias",
   "motion": "Motion y 3D",
-  "curiosa": "Para curiosear",
+  "curiosa": "Recursos y herramientas",
   "radar": "Radar gratis"
  },
  "fuentes": [
@@ -279,49 +279,56 @@
    "u": "https://feeds.kottke.org/main",
    "s": "curiosa",
    "nivel": "B",
-   "max": 15
+   "max": 15,
+   "off": true
   },
   {
    "id": "openculture",
    "n": "Open Culture",
    "u": "https://feeds.feedburner.com/OpenCulture",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "atlas",
    "n": "Atlas Obscura",
    "u": "https://www.atlasobscura.com/feeds/latest",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "marginalian",
    "n": "The Marginalian",
    "u": "https://www.themarginalian.org/feed/",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "aeon",
    "n": "Aeon",
    "u": "https://aeon.co/feed.rss",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "quanta",
    "n": "Quanta",
    "u": "https://www.quantamagazine.org/feed/",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "laughing",
    "n": "Laughing Squid",
    "u": "https://laughingsquid.com/feed/",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "hackaday",
@@ -343,14 +350,16 @@
    "u": "https://www.dezeen.com/feed/",
    "s": "curiosa",
    "nivel": "B",
-   "max": 15
+   "max": 15,
+   "off": true
   },
   {
    "id": "designboom",
    "n": "Designboom",
    "u": "https://www.designboom.com/feed/",
    "s": "curiosa",
-   "nivel": "B"
+   "nivel": "B",
+   "off": true
   },
   {
    "id": "booooooom",
@@ -653,7 +662,47 @@
    "s": "espana",
    "q": "economía España vivienda inflación empleo",
    "l": "es"
+  },
+  {
+   "id": "blendernation",
+   "n": "Blender Nation",
+   "nivel": "B",
+   "s": "curiosa",
+   "u": "https://www.blendernation.com/feed/",
+   "l": "en"
+  },
+  {
+   "id": "adafruit",
+   "n": "Adafruit",
+   "nivel": "B",
+   "s": "curiosa",
+   "u": "https://blog.adafruit.com/feed/",
+   "l": "en"
+  },
+  {
+   "id": "xda",
+   "n": "XDA",
+   "nivel": "B",
+   "s": "curiosa",
+   "u": "https://www.xda-developers.com/feed/",
+   "l": "en"
+  },
+  {
+   "id": "howtogeek",
+   "n": "How-To Geek",
+   "nivel": "B",
+   "s": "curiosa",
+   "u": "https://www.howtogeek.com/feed/",
+   "l": "en"
+  },
+  {
+   "id": "toolfarm",
+   "n": "Toolfarm",
+   "nivel": "B",
+   "s": "curiosa",
+   "u": "https://www.toolfarm.com/feed/",
+   "l": "en"
   }
  ],
- "perfil": "Jose: motion designer y artista 3D freelance (Cinema 4D, Redshift, After Effects), vive en Gran Canaria. Quiere informarse mejor y descubrir cosas, no solo ver 'ha salido tal modelo'. IA/TECH: avances y usos que cambian el trabajo creativo o el día a día (herramientas, agentes, programación con IA, polémicas importantes); no benchmarks ni carreras de modelos. MUNDO y ESPAÑA: lo que abre portadas (repercusión alta) y además sus temas: geopolítica (Ucrania/Rusia, Oriente Medio, EE. UU., China, UE/OTAN), política española (Gobierno, Congreso, partidos, tribunales y corrupción), inmigración y economía (vivienda, inflación, empleo, aranceles); temas candentes, no anécdotas. CANARIAS: lo importante y candente de las islas (política regional, inmigración y cayucos, sucesos graves, clima extremo, economía, servicios clave); NO planes de obras o rehabilitaciones menores ni noticias de barrio. MOTION Y 3D: proyectos, estudios, técnicas, herramientas y trabajos visuales inspiradores, arte generativo, VFX, títulos de crédito. PARA CURIOSEAR: lecturas y hallazgos creativos, ciencia o cultura sorprendente, objetos, hacks, arte, ideas que dan curiosidad; que sea curioso, no una noticia de producto. RADAR GRATIS: apps, repositorios, extensiones, widgets, gadgets y utilidades que sean GRATUITOS o de código abierto y útiles para un creativo con PC Windows (diseño, 3D, IA local, productividad); descarta lo de pago y lo que sea humo o clon sin gracia. NO le interesa: deportes de ningún tipo, famosos, cine y TV (salvo diseño de títulos o VFX), sucesos morbosos, opinión, clickbait."
+ "perfil": "Jose: motion designer y artista 3D freelance (Cinema 4D, Redshift, After Effects), vive en Gran Canaria. Quiere informarse mejor y descubrir cosas, no solo ver 'ha salido tal modelo'. IA/TECH: avances y usos que cambian el trabajo creativo o el día a día (herramientas, agentes, programación con IA, polémicas importantes); no benchmarks ni carreras de modelos. MUNDO y ESPAÑA: lo que abre portadas (repercusión alta) y además sus temas: geopolítica (Ucrania/Rusia, Oriente Medio, EE. UU., China, UE/OTAN), política española (Gobierno, Congreso, partidos, tribunales y corrupción), inmigración y economía (vivienda, inflación, empleo, aranceles); temas candentes, no anécdotas. CANARIAS: lo importante y candente de las islas (política regional, inmigración y cayucos, sucesos graves, clima extremo, economía, servicios clave); NO planes de obras o rehabilitaciones menores ni noticias de barrio. MOTION Y 3D: proyectos, estudios, técnicas, herramientas y trabajos visuales inspiradores, arte generativo, VFX, títulos de crédito. RECURSOS Y HERRAMIENTAS: recursos GRATUITOS útiles para su trabajo o su futuro: plugins, scripts, presets, repositorios y tutoriales de Cinema 4D, After Effects, Blender, Houdini, TouchDesigner, ComfyUI; flujos que ahorran tiempo; noticias relevantes del mundo 3D y de la tecnología; proyectos para modificar y trastear dispositivos (firmware, handhelds, ESP32, Raspberry Pi, Android, domótica). Descarta ofertas, reviews de producto de pago, listas 'los mejores X', gadgets de consumo sin interés técnico y tutoriales para principiantes. RADAR GRATIS: apps, repositorios, extensiones, widgets, gadgets y utilidades que sean GRATUITOS o de código abierto y útiles para un creativo con PC Windows (diseño, 3D, IA local, productividad); descarta lo de pago y lo que sea humo o clon sin gracia. NO le interesa: deportes de ningún tipo, famosos, cine y TV (salvo diseño de títulos o VFX), sucesos morbosos, opinión, clickbait."
 }
