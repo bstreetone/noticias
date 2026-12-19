@@ -1,35 +1,68 @@
 {
- "generado": "2026-12-19T12:31:58.258513+00:00",
+ "generado": "2026-12-19T12:43:41.863628+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
   "ABC": 25,
   "elDiario.es": 25,
-  "EFE": "FALLA HTTP Error 429: Too Many Requests",
-  "RTVE": "FALLA HTTP Error 503: Service Unavailable",
-  "Maldita.es": 14,
+  "EFE": 25,
+  "RTVE": 25,
+  "Maldita.es": 12,
   "Newtral": 10,
   "BBC": 20,
   "The Guardian": 25,
   "Al Jazeera": 25,
   "DW": 25,
   "NYT": 25,
-  "AP": "FALLA HTTP Error 503: Service Unavailable",
-  "Reuters": "FALLA HTTP Error 503: Service Unavailable",
-  "La Provincia": "FALLA HTTP Error 503: Service Unavailable",
-  "Canarias7": "FALLA HTTP Error 429: Too Many Requests",
-  "RTVC": "FALLA HTTP Error 503: Service Unavailable",
+  "AP": 25,
+  "Reuters": 25,
+  "La Provincia": 25,
+  "Canarias7": 25,
+  "RTVC": 25,
   "OpenAI": 8,
-  "Anthropic": "FALLA HTTP Error 429: Too Many Requests",
+  "Anthropic": 4,
   "Google AI": 4,
   "Simon Willison": 9,
   "Ars Technica": 20,
   "Hacker News": 16,
   "Motionographer": 5,
   "Colossal": 10,
-  "Creative Applications": "FALLA HTTP Error 503: Service Unavailable",
+  "Creative Applications": 1,
   "Art of the Title": 7,
-  "Show HN": 1
+  "Show HN": 7,
+  "Kottke.org": 15,
+  "Open Culture": 11,
+  "Atlas Obscura": 20,
+  "The Marginalian": 18,
+  "Aeon": 5,
+  "Quanta": 5,
+  "Laughing Squid": 20,
+  "Hackaday": 7,
+  "Cool Tools": 10,
+  "Dezeen": 15,
+  "Designboom": 9,
+  "Booooooom": 5,
+  "Creative Boom": 20,
+  "Codrops": 10,
+  "80 Level": 10,
+  "CG Channel": 10,
+  "fxguide": 2,
+  "Abduzeedo": 15,
+  "Awwwards": 1,
+  "Creative Bloq": 25,
+  "Product Hunt": 3,
+  "gHacks": 20,
+  "It's FOSS": 4,
+  "Lifehacker": 15,
+  "The Verge": 10,
+  "Wired": 15,
+  "Canarias Ahora": 15,
+  "Diario de Avisos": 20,
+  "Google News · Canarias migración": 12,
+  "Google News · Canarias política": 25,
+  "Google News · Canarias actualidad": 25,
+  "Google News · inmigración": 25,
+  "Google News · política": 25
  },
  "noticias": [
   {
@@ -41,7 +74,7 @@
    "nivel": "C",
    "img": "",
    "fiab": "rumor",
-   "alarma": 1,
+   "alarma": 0,
    "versiones": [
     {
      "medio": "Hacker News",
@@ -52,11 +85,40 @@
    ],
    "destacada": true,
    "titulo_es": "Anna's Archive Torrent Swarm Triage",
-   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1235 # Comments: 335",
+   "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1246 # Comments: 336",
    "con_modelo": false
   },
   {
    "id": "ia1",
+   "seccion": "ia",
+   "titulo": "Expanding our safeguards on AI research",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "medio": "Anthropic",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Anthropic",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Hacker News",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Expanding our safeguards on AI research",
+   "resumen": "Expanding our safeguards on AI research Anthropic",
+   "con_modelo": false
+  },
+  {
+   "id": "ia2",
    "seccion": "ia",
    "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -85,38 +147,15 @@
    "con_modelo": false
   },
   {
-   "id": "ia2",
-   "seccion": "ia",
-   "titulo": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/73e0c43f46b0acb7a8be4882be592ef543ae7761f855ccc70f5f45e52b0cef0f/anthropics/rattle",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Anthropic's Rattle Language",
-     "url": "https://github.com/anthropics/rattle",
-     "nivel": "C"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Anthropic's Rattle Language",
-   "resumen": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 693 # Comments: 400",
-   "con_modelo": false
-  },
-  {
    "id": "mundo0",
    "seccion": "mundo",
-   "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "medio": "BBC",
+   "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+   "medio": "AP",
    "nivel": "A",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+   "img": "",
    "fiab": "confirmada",
-   "alarma": 3,
+   "alarma": 0,
    "versiones": [
     {
      "medio": "BBC",
@@ -129,102 +168,79 @@
      "titulo": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
      "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
      "nivel": "A"
+    },
+    {
+     "medio": "AP",
+     "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
+     "nivel": "A"
     }
    ],
    "destacada": true,
-   "titulo_es": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "resumen": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "titulo_es": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "resumen": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson AP News",
    "con_modelo": false
   },
   {
    "id": "mundo1",
    "seccion": "mundo",
-   "titulo": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-   "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-   "medio": "The Guardian",
-   "nivel": "B",
-   "img": "https://i.guim.co.uk/img/media/713b0aa5a846c0911557beec18a71b2ab07fb069/209_43_4011_3209/master/4011.jpg?width=140&quality=85&auto=format&fit=max&s=e882dbeb949366bcc3f57e51bed6455e",
+   "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "The Guardian",
-     "titulo": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-     "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-     "nivel": "B"
+     "medio": "DW",
+     "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+     "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
     },
     {
-     "medio": "NYT",
-     "titulo": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-     "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-     "nivel": "B"
+     "medio": "AP",
+     "titulo": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+     "nivel": "A"
     }
    ],
    "destacada": false,
-   "titulo_es": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-   "resumen": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords…",
+   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
    "con_modelo": false
   },
   {
    "id": "mundo2",
    "seccion": "mundo",
-   "titulo": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-   "medio": "Al Jazeera",
-   "nivel": "B",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440",
+   "titulo": "India news: Watchdog proposes social media curbs for children",
+   "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "The Guardian",
-     "titulo": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-     "nivel": "B"
+     "medio": "DW",
+     "titulo": "India news: Watchdog proposes social media curbs for children",
+     "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
     },
     {
-     "medio": "Al Jazeera",
-     "titulo": "Trump threatens to pull US troops from South Korea over trade deficit",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-     "nivel": "B"
+     "medio": "Reuters",
+     "titulo": "India watchdog proposes social media curbs, not ban, for children",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+     "nivel": "A"
     }
    ],
    "destacada": false,
-   "titulo_es": "Trump threatens to pull US troops from South Korea over trade deficit",
-   "resumen": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+   "titulo_es": "India news: Watchdog proposes social media curbs for children",
+   "resumen": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
    "con_modelo": false
   },
   {
    "id": "espana0",
-   "seccion": "espana",
-   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-   "medio": "El Mundo",
-   "nivel": "B",
-   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "El Mundo",
-     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "elDiario.es",
-     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
-     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
-     "nivel": "B"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer",
-   "con_modelo": false
-  },
-  {
-   "id": "espana1",
    "seccion": "espana",
    "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
    "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
@@ -234,6 +250,12 @@
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
+    {
+     "medio": "EFE",
+     "titulo": "EEUU prepara una posible operación militar en Cuba, según CNN - EFE",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU9OYWZtU0JaOGJKQk9OSThldWRrNWNadkJ6NXBuNzhYaldDa21xMWw0dVliQXFINHBubmhvd05uc2FZRGNJV2VlbkUxSVdyaXhMX3g0NkpDOGtjeEdWeE1yeFJhYXh1YW5WSHY5R2lWRmNwZGRZb1VKYXdlbHVZZU9FVlFFd1gx?oc=5",
+     "nivel": "A"
+    },
     {
      "medio": "El Mundo",
      "titulo": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
@@ -247,13 +269,13 @@
      "nivel": "B"
     }
    ],
-   "destacada": false,
+   "destacada": true,
    "titulo_es": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
    "resumen": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que …",
    "con_modelo": false
   },
   {
-   "id": "espana2",
+   "id": "espana1",
    "seccion": "espana",
    "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
    "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
@@ -263,6 +285,12 @@
    "fiab": "confirmada",
    "alarma": 3,
    "versiones": [
+    {
+     "medio": "RTVE",
+     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de la aseguradora UnitedHealthcare",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0Q5b29SbmtnNGpQNTNrR3BEQjJESkFkdEJ1akUwc3hXMnFYQzEwTGNaQ05uMEFzaUtPbmh0R2FYNDRxVkgyYVllRHAyYUlhSTdkSG9pSHBUcWc3dk0xaWQxaUpQVHZzVU5zSGdqTjdMV1FtbU5WQ1pfUGhjZHNocUw5Sy1kUTZXajUxR1pYQTI1ZlFGTGlnQTRkYmdLbENxa2JtOHc3N2RWeUdpUTZ6N01BY3VZdTBlYkppV0dkaW1vdmJneHVReHNMSk9Ma0wzYjFfSG51QjFiZ1l6ZmdHUHN3?oc=5",
+     "nivel": "A"
+    },
     {
      "medio": "ABC",
      "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
@@ -282,59 +310,348 @@
    "con_modelo": false
   },
   {
-   "id": "motion0",
-   "seccion": "motion",
-   "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
-   "medio": "Colossal",
+   "id": "espana2",
+   "seccion": "espana",
+   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+   "medio": "El Mundo",
    "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
-   "fiab": "una sola fuente",
+   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El Mundo",
+     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
+     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "resumen": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias0",
+   "seccion": "canarias",
+   "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Colossal",
-     "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-     "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+     "medio": "RTVC",
+     "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Diario de Avisos",
+     "titulo": "Santa Cruz habilita 20 plazas adicionales para personas sin hogar ante la llegada del invierno",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-plazas-personas-sin-hogar-invierno/",
      "nivel": "B"
     }
    ],
    "destacada": true,
-   "titulo_es": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
-   "resumen": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Mu…",
+   "titulo_es": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+   "resumen": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife Radio Televisión Canaria",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias1",
+   "seccion": "canarias",
+   "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Google News · Canarias actualidad",
+     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "resumen": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias2",
+   "seccion": "canarias",
+   "titulo": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmRwSzN0UVNuc1QyTzJ5LWhBUnJmU2dicm83OEVydGJXeGFuM2o1UE1CQnVlMG0zTFBxUWMyR2RTaVA0dGhJR3NUOXd1ZTZ4eXNIN2lKRnJtZGh3bUNGMkpxMzIweERCN1FwaG9fUVo3TDJaSTE3SzBRYXNVZzl6a0pia1Z2Qk5lT1ZqaVRkMzBFWHFna3Vz?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmRwSzN0UVNuc1QyTzJ5LWhBUnJmU2dicm83OEVydGJXeGFuM2o1UE1CQnVlMG0zTFBxUWMyR2RTaVA0dGhJR3NUOXd1ZTZ4eXNIN2lKRnJtZGh3bUNGMkpxMzIweERCN1FwaG9fUVo3TDJaSTE3SzBRYXNVZzl6a0pia1Z2Qk5lT1ZqaVRkMzBFWHFna3Vz?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Diario de Avisos",
+     "titulo": "El tranvía de Tenerife dejará de prestar servicio este fin de semana durante más de 17 horas por falta de personal",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/tranvia-de-tenerife-nueva-suspension-falta-personal/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana",
+   "resumen": "Interrumpida la línea 1 y 2 del tranvía de Tenerife durante las tardes de este fin de semana Radio Televisión Canaria",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias3",
+   "seccion": "canarias",
+   "titulo": "Gáldar vive una multitudinaria «Noche de Navidad»",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjV5WjFzLUktNWxxczB6SVhraXAwbV9mNXFiUFpOSy1NTlkycHlIZ1dqSXpxeF9NRnJMWXJpeGJMZ1BwTkpTSmhpZGRVSGo2WVBFUEstSjE2RC0zaFE5dW9kODFFbnI1TlE5RWdYMjliVml6VExCY052OWl0ckg1UTZhMmxMNEhkcndULXVVQWlNUHFrZVpzM2N3?oc=5",
+   "medio": "Google News · Canarias actualidad",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Canarias7",
+     "titulo": "La 'Noche de Navidad' de Gáldar deja una jornada mágica para el recuerdo",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVVnM0lkVjUydVJiQU1aQTB0Y3UxTEhXblBoWmYzbHdhRGxNengyUDdvQlJUczNad0tHd3c2eERobFJKUTlyeHdFNUpJbkg5dk9EUmFPWkExazlJZko5VERGZmpodzBKZGRSZlpnR29OZEVHYV9RbnNMdngwcUpNZWMtWGlpZzl4Nmh5djNhdmpYcWNheWFwY1ZQMFdWaUZOTF9Vd1U5UXc3Q0ZQSXhvNkVMdmxjZl9QMWs00gHAAUFVX3lxTFBzemNlN1ZZdy1zOTUwVm1yR2dDaUpVZ0w4aWk3YjZrZkNadFFRdFNVSEtKMVltYmIxSGFRLVZZQ28tUnpWMUx0ZmtjV0wyRklqZXp4RGNsZFVjNVVsVlZFSjBfRlMyUXdjR3RvUWVmbl9pcjBEVDlPOGk0TnJTaHpnb0NuejI4TE1GaTE2V1R4b2NHTmlKaWpjNS13MG5yNThNaVloTUl3YjdOM2UwMk02QWNaWWpaMzFTWmxWcThoag?oc=5",
+     "nivel": "B"
+    },
+    {
+     "medio": "Google News · Canarias actualidad",
+     "titulo": "Gáldar vive una multitudinaria «Noche de Navidad»",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMjV5WjFzLUktNWxxczB6SVhraXAwbV9mNXFiUFpOSy1NTlkycHlIZ1dqSXpxeF9NRnJMWXJpeGJMZ1BwTkpTSmhpZGRVSGo2WVBFUEstSjE2RC0zaFE5dW9kODFFbnI1TlE5RWdYMjliVml6VExCY052OWl0ckg1UTZhMmxMNEhkcndULXVVQWlNUHFrZVpzM2N3?oc=5",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Gáldar vive una multitudinaria «Noche de Navidad»",
+   "resumen": "Gáldar vive una multitudinaria «Noche de Navidad» NorteGranCanaria",
+   "con_modelo": false
+  },
+  {
+   "id": "motion0",
+   "seccion": "motion",
+   "titulo": "Ubisoft Animator Shares Expression Test for Rayman Legends Retold",
+   "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold/",
+   "medio": "80 Level",
+   "nivel": "B",
+   "img": "https://cdn.80.lv/api/upload/post/42689/images/6b2515fc142b6/cover_800x800.jpg",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "80 Level",
+     "titulo": "Ubisoft Animator Shares Expression Test for Rayman Legends Retold",
+     "url": "https://80.lv/articles/ubisoft-animator-shares-expression-test-for-rayman-legends-retold/",
+     "nivel": "B"
+    },
+    {
+     "medio": "Creative Bloq",
+     "titulo": "Why Ubisoft put one game engine inside another to make Rayman Legends Retold",
+     "url": "https://www.creativebloq.com/news/why-ubisoft-put-one-game-engine-inside-another-to-make-rayman-legends-retold",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "Ubisoft Animator Shares Expression Test for Rayman Legends Retold",
+   "resumen": "See how Lucas Pico animated the character in Maya.",
    "con_modelo": false
   },
   {
    "id": "motion1",
    "seccion": "motion",
-   "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
-   "medio": "Motionographer",
+   "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+   "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+   "medio": "Creative Bloq",
    "nivel": "B",
-   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/volvox-labs-astral-twin-offf-barcelona-2026.webp?fit=700%2C525&quality=80&ssl=1",
+   "img": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Motionographer",
-     "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-     "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+     "medio": "Creative Bloq",
+     "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+     "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
-   "resumen": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand and share a lab with the people who build them.",
+   "titulo_es": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+   "resumen": "Remember Frutiger Aero? Meet its festive cousin.",
+   "con_modelo": false
+  },
+  {
+   "id": "motion2",
+   "seccion": "motion",
+   "titulo": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
+   "url": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
+   "medio": "Creative Bloq",
+   "nivel": "B",
+   "img": "https://cdn.mos.cms.futurecdn.net/gpfMUXYXUbcfitvaavN3UD-1920-80.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Creative Bloq",
+     "titulo": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
+     "url": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
+   "resumen": "The big hits are over, the best new shows are elsewhere, the ads keep coming. What are we paying for, again?",
+   "con_modelo": false
+  },
+  {
+   "id": "motion3",
+   "seccion": "motion",
+   "titulo": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+   "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
+   "medio": "Creative Bloq",
+   "nivel": "B",
+   "img": "https://cdn.mos.cms.futurecdn.net/JLPi8QUQtvHqaQhywtGj2G-1920-80.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Creative Bloq",
+     "titulo": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+     "url": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+   "resumen": "Dive into the sketchbook of Richard Luong, who draws on his most-loved films and TV for creative inspiration.",
+   "con_modelo": false
+  },
+  {
+   "id": "curiosa0",
+   "seccion": "curiosa",
+   "titulo": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+   "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+   "medio": "Hackaday",
+   "nivel": "B",
+   "img": "https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hackaday",
+     "titulo": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+     "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+   "resumen": "Nintendo Wii Remote &#8220;Wiimote&#8221; Reveal (2006) \" data-large-file=\"https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg?w=500\" /> The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in…",
+   "con_modelo": false
+  },
+  {
+   "id": "curiosa1",
+   "seccion": "curiosa",
+   "titulo": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+   "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+   "medio": "Dezeen",
+   "nivel": "B",
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_sq-1024x1024.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Dezeen",
+     "titulo": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+     "url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+   "resumen": "Danish studio 3XN has created a limestone-clad conference centre in Nîmes, France, which appears to have been cut in two by an existing road in the city's historic centre. The post Street bisects limestone-clad conference centre in Nîmes by 3XN appeared first …",
+   "con_modelo": false
+  },
+  {
+   "id": "curiosa2",
+   "seccion": "curiosa",
+   "titulo": "The top 10 home interiors of 2026",
+   "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+   "medio": "Dezeen",
+   "nivel": "B",
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/sabine-marcelis-home-rotterdam-sq-1024x1024.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Dezeen",
+     "titulo": "The top 10 home interiors of 2026",
+     "url": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "The top 10 home interiors of 2026",
+   "resumen": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen .",
    "con_modelo": false
   },
   {
    "id": "radar0",
    "seccion": "radar",
+   "titulo": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "medio": "GitHub",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/dac8a19845f6158a064c19b90b320aa7bed6a6b7295528697aa53c959afd0f2f/wrong-nebula/sculta",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "GitHub",
+     "titulo": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "nivel": "C"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "resumen": "Repositorio de código abierto (GPL-3.0) con 32752 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "con_modelo": false
+  },
+  {
+   "id": "radar1",
+   "seccion": "radar",
    "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/65cf52381214632d98798b4c8ebbbee98949f17c4d5d3259184217724c8af722/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/ebd0338ed57f56d635d6dadd068c3aa654fff51fb2bb842490890d75a642745b/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -345,32 +662,55 @@
      "nivel": "C"
     }
    ],
-   "destacada": true,
+   "destacada": false,
    "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "resumen": "Repositorio nuevo con 32336 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "resumen": "Repositorio de código abierto (MIT) con 32368 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "con_modelo": false
   },
   {
-   "id": "radar1",
+   "id": "radar2",
    "seccion": "radar",
-   "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
-   "url": "https://github.com/saadkamal/opensky",
+   "titulo": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "url": "https://github.com/Koimsurai/Arke",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://repository-images.githubusercontent.com/1496974666/73d97837-78f7-4812-9005-3281a970087e",
+   "img": "https://opengraph.githubassets.com/ebd0338ed57f56d635d6dadd068c3aa654fff51fb2bb842490890d75a642745b/Koimsurai/Arke",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
      "medio": "GitHub",
-     "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
-     "url": "https://github.com/saadkamal/opensky",
+     "titulo": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+     "url": "https://github.com/Koimsurai/Arke",
      "nivel": "C"
     }
    ],
    "destacada": false,
-   "titulo_es": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
-   "resumen": "Repositorio nuevo con 5964 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "titulo_es": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "resumen": "Repositorio de código abierto (AGPL-3.0) con 18950 estrellas, tema windows. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+   "con_modelo": false
+  },
+  {
+   "id": "radar3",
+   "seccion": "radar",
+   "titulo": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "medio": "Show HN",
+   "nivel": "C",
+   "img": "https://wisdomtable.ai/og-image-v2.png",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Show HN",
+     "titulo": "Show HN: I'm 80 and built a wisdom playground with AI",
+     "url": "https://wisdomtable.ai/",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "resumen": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by …",
    "con_modelo": false
   }
  ]
