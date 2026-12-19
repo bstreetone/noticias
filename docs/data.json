@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:52:35.940233+00:00",
+ "generado": "2026-12-19T12:54:29.464504+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 21,
@@ -47,7 +47,7 @@
   "80 Level": 10,
   "CG Channel": 10,
   "fxguide": 2,
-  "Abduzeedo": 15,
+  "Abduzeedo": 0,
   "Awwwards": 1,
   "Creative Bloq": 25,
   "Product Hunt": 3,
@@ -62,7 +62,8 @@
   "Google News · Canarias política": 25,
   "Google News · Canarias actualidad": 25,
   "Google News · inmigración": 25,
-  "Google News · política": 25
+  "Google News · política": 25,
+  "SuperRare": 8
  },
  "noticias": [
   {
@@ -90,31 +91,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo bidireccional en tiempo real",
-   "resumen": "La compañía ha integrado capacidades de vídeo full-duplex tanto en ChatGPT como en su API. El sistema permite procesar las imágenes compartidas mientras escucha y responde a los usuarios sin interrupciones.",
-   "con_modelo": true
-  },
-  {
-   "id": "ia3",
-   "seccion": "ia",
-   "titulo": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/fb7968f29663b654a95e6eaef928ead3a5faf4e70730cf917e3c8255aad456bd/anthropics/rattle",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Anthropic's Rattle Language",
-     "url": "https://github.com/anthropics/rattle",
-     "nivel": "C"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Anthropic publica el repositorio de su lenguaje de programación Rattle",
-   "resumen": "Anthropic ha liberado el código de su nuevo desarrollo denominado Rattle en GitHub. El proyecto ha generado debate técnico entre la comunidad de desarrolladores de software e inteligencia artificial.",
+   "titulo_es": "OpenAI presenta GPT-Live-1.2 con interacción por vídeo y voz en tiempo real",
+   "resumen": "La nueva versión incorpora capacidades de vídeo dúplex completo a ChatGPT y a su API. El sistema puede procesar lo que el usuario muestra en pantalla mientras escucha y responde simultáneamente en tiempo real.",
    "con_modelo": true
   },
   {
@@ -142,12 +120,35 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Anthropic amplía sus medidas de seguridad en la investigación con IA",
-   "resumen": "La empresa tecnológica ha anunciado una extensión en sus protocolos internos de protección. Las nuevas directrices buscan reforzar el control y la supervisión durante el desarrollo de sus modelos avanzados.",
+   "titulo_es": "Anthropic amplía las medidas de seguridad en sus investigaciones de inteligencia artificial",
+   "resumen": "La compañía tecnológica Anthropic ha anunciado una ampliación en sus protocolos de protección interna. Las salvaguardas están orientadas a supervisar los procesos de desarrollo e investigación en modelos de IA.",
    "con_modelo": true
   },
   {
-   "id": "mundo4",
+   "id": "ia3",
+   "seccion": "ia",
+   "titulo": "Anthropic's Rattle Language",
+   "url": "https://github.com/anthropics/rattle",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/095d6eae25678eb5c8e71b4900651c58ca4e91f98fab2bef1a904484df87a2f0/anthropics/rattle",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hacker News",
+     "titulo": "Anthropic's Rattle Language",
+     "url": "https://github.com/anthropics/rattle",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Anthropic publica el repositorio de su lenguaje de programación Rattle",
+   "resumen": "La empresa de inteligencia artificial ha compartido en GitHub el código correspondiente a Rattle. El lanzamiento se acompaña del repositorio oficial para la comunidad de desarrolladores.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo3",
    "seccion": "mundo",
    "titulo": "Trump administration moves to deport 4,400 Somali refugees",
    "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
@@ -171,12 +172,12 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "EE. UU. inicia la deportación de 4.400 refugiados somalíes sin residencia",
-   "resumen": "El Gobierno estadounidense ha puesto en marcha un plan para expulsar a ciudadanos somalíes que llegaron como refugiados y carecen de tarjeta de residencia. Diversas organizaciones denuncian que muchos de los afectados llevaban meses esperando la tramitación de sus documentos oficiales.",
+   "titulo_es": "EE. UU. inicia la deportación de 4.400 refugiados somalíes sin tarjeta de residencia",
+   "resumen": "El Gobierno estadounidense ha comenzado a tramitar la expulsión de refugiados procedentes de Somalia que aún no han obtenido la residencia permanente. Diversos colectivos señalan que los expedientes de regularización llevaban meses retenidos por las autoridades federales.",
    "con_modelo": true
   },
   {
-   "id": "mundo1",
+   "id": "mundo0",
    "seccion": "mundo",
    "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
    "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
@@ -200,12 +201,12 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Trump plantea reunirse con Kim Jong-un y amenaza con retirar tropas de Corea del Sur",
-   "resumen": "Durante un encuentro con el presidente surcoreano, Donald Trump afirmó que prevé mantener un diálogo con el líder norcoreano el próximo año. Asimismo, advirtió con retirar el contingente militar estadounidense si Seúl no asume mayores costes económicos.",
+   "titulo_es": "Trump plantea una reunión con Kim Jong Un y presiona a Corea del Sur por los costes militares",
+   "resumen": "Durante un encuentro con el presidente surcoreano, Donald Trump declaró su intención de reunirse con el líder de Corea del Norte el próximo año. Asimismo, amenazó con retirar las tropas estadounidenses de Corea del Sur si no se llega a un acuerdo económico sobre su financiación.",
    "con_modelo": true
   },
   {
-   "id": "mundo2",
+   "id": "mundo1",
    "seccion": "mundo",
    "titulo": "India news: Watchdog proposes social media curbs for children",
    "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
@@ -229,35 +230,41 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "La India propone restringir el acceso de menores a las redes sociales",
-   "resumen": "Un organismo regulador indio ha presentado directrices para limitar la presencia de menores en plataformas digitales. La medida podría obligar a las empresas tecnológicas a rediseñar el funcionamiento de sus aplicaciones en el país.",
+   "titulo_es": "India propone limitar el acceso y rediseñar las redes sociales para menores",
+   "resumen": "El organismo regulador indio ha planteado una serie de directrices para regular el uso de plataformas sociales entre menores de edad. De aprobarse, las empresas deberán modificar la forma en que los niños y adolescentes acceden a sus servicios en el país.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana6",
+   "seccion": "espana",
+   "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+   "medio": "Google News · inmigración",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Google News · inmigración",
+     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+     "nivel": "B"
+    },
+    {
+     "medio": "Google News · política",
+     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "España prepara modificaciones en su política migratoria ante el marco de la Unión Europea",
+   "resumen": "El Ejecutivo español evalúa cambios normativos en materia de control y gestión de la inmigración. Estas decisiones podrían alterar la posición estratégica y los compromisos del país frente a las directrices comunitarias.",
    "con_modelo": true
   },
   {
    "id": "espana5",
-   "seccion": "espana",
-   "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
-     "nivel": "A"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "Gambia intercepta a 113 migrantes que navegaban rumbo a Canarias",
-   "resumen": "Las autoridades de Gambia han localizado y detenido una embarcación con más de un centenar de personas a bordo. El grupo pretendía cubrir la ruta marítima del Atlántico hacia las islas españolas.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana4",
    "seccion": "espana",
    "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
    "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
@@ -281,37 +288,37 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "La Fiscalía Europea investiga a Vox por presunto desvío de fondos comunitarios",
-   "resumen": "El órgano judicial europeo ha abierto diligencias para determinar si el partido desvió asignaciones del Parlamento Europeo a gastos de su estructura interna. Las pesquisas preliminares se extenderán durante al menos tres meses.",
+   "titulo_es": "La Fiscalía Europea investiga a Vox por presunta malversación de fondos comunitarios",
+   "resumen": "El organismo judicial europeo ha abierto diligencias para esclarecer si el partido desvió asignaciones del Parlamento Europeo hacia gastos de la organización nacional. La fase inicial de las pesquisas se extenderá durante al menos tres meses.",
    "con_modelo": true
   },
   {
-   "id": "espana1",
+   "id": "espana3",
    "seccion": "espana",
-   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
-   "medio": "El Mundo",
+   "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+   "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+   "medio": "El País",
    "nivel": "B",
-   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "img": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4",
    "fiab": "confirmada",
-   "alarma": 1,
+   "alarma": 0,
    "versiones": [
     {
-     "medio": "El Mundo",
-     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+     "medio": "El País",
+     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
      "nivel": "B"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
-     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
+     "medio": "Google News · inmigración",
+     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV05wZjBzY25LS082eXZaVFJQYkhyNk9IaGxfbHdHcUVzYnVaNGxFOHlyUWhkdGoydVRseXV0NHhXeWFJandaU1VUSkZYampJMURJdVBEdnMzZkNkY3ZqSERIczZQV2k4Y3JQRG1FN2o4THpSRHpJQVdaN3NlUnQzY0VNNS1TZGF5UGkzUkxmX0h6b1YyVWZnNXRMNnByM2E3bkE1cU5QaDBVWll5cFpCcHFNdDk2aUZIbGJKQjRFTE5zTlNWbUpmV2JCUdIB3wFBVV95cUxNZ1BuQ0RiR2NmQ3pnRDRYMDItdVBrb0t2dUJZbkhhWS1vcWw4RXoxSkVwWUVVdmd6RjhnemNmTkFDeGV5TVdhMFZ6aTZ3dWJ5RjdRdC1CeTRHeWZzSVpaZktTX3NhVHpZLTdyRXFNZXZuT2pwVTRtdVZ6SHJkczdPczI2eFBZcUJhbDliWjNnRUhxZ3lobVRLbDJiTTZUNW9qSFdUNjc5YWdBcjRIa1RUa1BIRHZmeDBLQlRTZ3JyenJZTEtYN0FROWUzcTdRbzNZdkNEU2RVNlozWU9JcWE0?oc=5",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Un investigador de Google DeepMind dimite alertando del descontrol competitivo en IA",
-   "resumen": "Neel Nanda ha dejado su puesto directivo en la división de inteligencia artificial de Google. El especialista ha expresado su preocupación por el ritmo de lanzamiento de modelos cuyo funcionamiento interno aún no se comprende con precisión.",
+   "titulo_es": "Divergencias entre PP y Vox sobre las medidas pactadas en materia migratoria",
+   "resumen": "Ambas formaciones políticas afrontan desacuerdos en torno a la interpretación de términos incluidos en sus acuerdos de gobierno. Las discrepancias actuales se centran en el alcance de conceptos como la remigración propuesto por Vox.",
    "con_modelo": true
   },
   {
@@ -339,8 +346,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "El tranvía de Tenerife suspenderá sus servicios en horario de tarde por falta de personal",
-   "resumen": "Las líneas 1 y 2 del tranvía tinerfeño volverán a interrumpirse durante las tardes del fin de semana ante la escasez de trabajadores. Para mitigar los cortes, la empresa TITSA habilitará hasta 300 trayectos adicionales en sus líneas de guagua 014 y 015.",
+   "titulo_es": "Interrupciones en el servicio del tranvía de Tenerife por falta de personal",
+   "resumen": "Las líneas 1 y 2 del tranvía de Tenerife sufrirán cortes durante las tardes de este fin de semana debido a la escasez de plantilla. Para mitigar el impacto, la compañía TITSA reforzará las líneas de guaguas 014 y 015 con hasta 300 viajes adicionales.",
    "con_modelo": true
   },
   {
@@ -368,8 +375,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Cortan un tramo de la Circunvalación de Las Palmas en dirección a Arucas",
-   "resumen": "Las autoridades han establecido el cierre temporal al tráfico en un sector de la vía insular. La medida afecta a los conductores que transitan desde la capital grancanaria hacia el municipio norteño.",
+   "titulo_es": "Cierre al tráfico en un tramo de la Circunvalación de Las Palmas en dirección a Arucas",
+   "resumen": "Las autoridades han establecido el corte temporal de circulación en un sector de la vía que conecta la capital grancanaria con el municipio de Arucas. La medida afecta a la movilidad habitual en la zona norte de la isla.",
    "con_modelo": true
   },
   {
@@ -397,37 +404,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Santa Cruz de Tenerife activa su dispositivo invernal para personas sin hogar",
-   "resumen": "El consistorio municipal ha puesto en marcha los protocolos de acogida y atención social ante la bajada de las temperaturas en la temporada de invierno. El plan busca ofrecer asistencia directa a quienes viven en las calles de la capital.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias8",
-   "seccion": "canarias",
-   "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-   "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
-   "medio": "Canarias Ahora",
-   "nivel": "B",
-   "img": "https://static.eldiario.es/clip/4fe91b26-e7eb-4dd2-8eb6-b2bb6b758d43_16-9-discover-aspect-ratio_default_0_x1132y480.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Canarias Ahora",
-     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-     "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHlKaWN0S3R2NFNYTnRGRHZzQUV5OHp1Q3k5a3JwLUZZWXM3N1laSlhaZk9sS1ROd2NadkNHQkpFSXhiaHVSZFgwWUhiRFFoeXNadWsxV0R3OGdYUnd6LS1EdUFBSkdSSllqYWYzcFd0LWtyOWEyekZtZzh4dTJVekdGS3YtbEFvLXliWjNYSE82bEZCeExGTEsyOVV6UTdLOFBGVzFoRHcyaE12TXZDZExLRWRCRFNWYTZxNmVxZUNDckdsdFpVNHZ5bUFaRjk40gHWAUFVX3lxTE9TN1owRnZOd0h4aWp2cGtqb25mZHdvTm51dGNTYko2VVZpdEpMZXROY2hEaUZjVzN3ZDhHb09HblFLcjBjNjlGZmpaem1CSk9TVk1aOWM5VHlUYTRKdGpXeXdiMHJjZkhMcEoyaFgzNjk0UlJmUGVTTTd0NnBpbk1SSW83VkRIanFkVHNtYzJrOW80ZzV6NmtnRGJPUWRoQnhDQ19vbHduMW1lal96M3BWbHc0aHduWjI0ZjBJSTRmWnk4RHpEMHgwdWdrQzhoTTF3bXdkVVE?oc=5",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Cuatro parques de Las Palmas de Gran Canaria prohíben fumar y vapear",
-   "resumen": "El Ayuntamiento capitalino y la Asociación Española Contra el Cáncer han sumado cuatro espacios verdes a su red de áreas libres de humos. La iniciativa busca desincentivar el uso de cigarrillos convencionales y electrónicos, además de evitar la presencia de colillas en los jardines.",
+   "titulo_es": "Santa Cruz de Tenerife activa el dispositivo de atención invernal para personas sin hogar",
+   "resumen": "El municipio ha puesto en marcha los servicios municipales destinados a proteger y cobijar a las personas en situación de calle durante los meses de frío. La campaña incluye recursos de acogida y seguimiento social.",
    "con_modelo": true
   },
   {
@@ -455,8 +433,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Un animador de Ubisoft muestra sus pruebas de expresión en Maya para Rayman",
-   "resumen": "El animador Lucas Pico ha presentado un desglose técnico de expresiones faciales para el proyecto Rayman Legends Retold. La muestra detalla los métodos de deformación y posado utilizados directamente en el software Autodesk Maya.",
+   "titulo_es": "Un animador de Ubisoft muestra pruebas de expresividad facial en Maya para Rayman",
+   "resumen": "El animador Lucas Pico ha compartido material del flujo de trabajo gestual y corporal del personaje para el proyecto Rayman Legends Retold. La demostración expone los métodos técnicos de animación de personajes desarrollados con Autodesk Maya.",
    "con_modelo": true
   },
   {
@@ -478,35 +456,12 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Operorama explora la relación entre la atención humana y las creencias",
-   "resumen": "La plataforma CreativeApplications ha publicado un análisis sobre la pieza interactiva Operorama. La obra combina diseño visual y tecnología para examinar los mecanismos cognitivos que moldean la percepción del espectador.",
+   "titulo_es": "Operorama analiza la interacción entre la atención humana y los entornos visuales",
+   "resumen": "El proyecto documenta cómo los mecanismos de atención condicionan los sistemas de creencias a través de medios digitales. La obra combina artes visuales contemporáneas con aplicaciones tecnológicas interactivas.",
    "con_modelo": true
   },
   {
-   "id": "motion6",
-   "seccion": "motion",
-   "titulo": "Spellbook: Contract AI Brand Identity by AREA 17",
-   "url": "https://abduzeedo.com/spellbook-contract-ai-brand-identity-area-17/",
-   "medio": "Abduzeedo",
-   "nivel": "B",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_area-17-draws-history-contracts-spellbook-s-brand-identity.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Abduzeedo",
-     "titulo": "Spellbook: Contract AI Brand Identity by AREA 17",
-     "url": "https://abduzeedo.com/spellbook-contract-ai-brand-identity-area-17/",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "AREA 17 diseña la identidad visual de la plataforma Spellbook",
-   "resumen": "El estudio de diseño ha creado una imagen de marca que fusiona símbolos jurídicos históricos con tipografía Rotunda de Sharp Type. La herramienta comenzó como un complemento de Word enfocado en la redacción legal asistida por IA.",
-   "con_modelo": true
-  },
-  {
-   "id": "motion1",
+   "id": "motion2",
    "seccion": "motion",
    "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
    "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
@@ -524,8 +479,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "El estilo Frutiger Jolly traslada la estética gráfica Y2K a la Navidad",
-   "resumen": "Esta corriente visual adapta los elementos transparentes, texturas brillantes y colores hiperrealistas del estilo Frutiger Aero a temáticas festivas. La tendencia ha resurgido con fuerza en proyectos de diseño digital inspirados en los primeros años de los 2000.",
+   "titulo_es": "Frutiger Jolly rescata la estética nostálgica de la era digital del 2000",
+   "resumen": "Esta variante temática se deriva del estilo Frutiger Aero y recupera patrones visuales, texturas brillantes y colores propios de inicios de los años 2000. El diseño explora la influencia retro de aquella interfaz gráfica adaptada a motivos estacionales.",
    "con_modelo": true
   },
   {
@@ -547,31 +502,31 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Portan el motor de código abierto Godot Engine a la Nintendo Wii",
-   "resumen": "La comunidad de desarrolladores ha adaptado el motor libre bajo el proyecto WiiDot para que sea ejecutable en la clásica consola de Nintendo. La modificación permite compilar proyectos tridimensionales y bidimensionales aprovechando el hardware y los mandos Wiimote originales.",
+   "titulo_es": "WiiDot adapta el motor de código abierto Godot a la consola Nintendo Wii",
+   "resumen": "Un proyecto técnico ha logrado portar el motor de videojuegos Godot Engine al hardware clásico de Nintendo Wii. El desarrollo permite ejecutar creaciones de esta herramienta comunitaria aprovechando las funciones de la consola y sus mandos Wiimote.",
    "con_modelo": true
   },
   {
-   "id": "curiosa5",
+   "id": "curiosa8",
    "seccion": "curiosa",
-   "titulo": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
-   "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
-   "medio": "Hackaday",
+   "titulo": "TOP 10 installations of 2026",
+   "url": "https://www.designboom.com/art/top-10-installations-2026/",
+   "medio": "Designboom",
    "nivel": "B",
-   "img": "https://hackaday.com/wp-content/uploads/2026/12/magi.jpg",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r202.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Hackaday",
-     "titulo": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
-     "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
+     "medio": "Designboom",
+     "titulo": "TOP 10 installations of 2026",
+     "url": "https://www.designboom.com/art/top-10-installations-2026/",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Trilithon Magi: construyen un clúster de Raspberry Pi con forma de monumento megalítico",
-   "resumen": "Un proyecto técnico ha integrado un conjunto de placas de procesamiento emulando la arquitectura de los trilitos de Stonehenge. La estructura organiza el hardware de computación distribuida bajo una disposición física en piedra artificial.",
+   "titulo_es": "Seleccionadas las diez instalaciones artísticas internacionales más singulares de 2026",
+   "resumen": "La recopilación incluye piezas que intervienen entornos públicos y naturales, como una escultura de niebla en París o una reproducción monumental en el desierto de Nevada. Los proyectos combinan arquitectura efímera e impacto visual sobre paisajes urbanos y abiertos.",
    "con_modelo": true
   },
   {
@@ -593,8 +548,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "3XN proyecta en Nimes un centro de congresos partido por una calle histórica",
-   "resumen": "El estudio danés 3XN ha completado un edificio revestido de piedra caliza que se divide en dos volúmenes para preservar el trazado de una vía urbana preexistente. La solución arquitectónica integra la circulación de la ciudad francesa directamente a través de la infraestructura cultural.",
+   "titulo_es": "El estudio 3XN finaliza un centro de congresos dividido por una calle en Nîmes",
+   "resumen": "La firma danesa de arquitectura ha completado un edificio revestido de piedra caliza en el centro histórico de la ciudad francesa. La estructura destaca por estar bisecada directamente por un vial preexistente, integrando el trazado viario en el diseño global.",
    "con_modelo": true
   },
   {
@@ -616,8 +571,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Sculta: motor de modelado 3D ligero en Rust para agentes de IA",
-   "resumen": "Este repositorio libre de 1,2 MB ofrece modelado B-rep, interfaz por línea de comandos y un servidor MCP pensado como alternativa a Blender en modo sin interfaz gráfica. Es compatible con entornos automatizados para creadores que busquen generar geometría tridimensional de manera programática.",
+   "titulo_es": "Sculta: motor de modelado 3D en Rust para agentes y alternativa ligera a Blender",
+   "resumen": "Se trata de un motor de modelado B-rep de solo 1,2 MB programado íntegramente en Rust bajo licencia de código abierto GPL-3.0. Diseñado para integrarse con agentes de IA y servidores MCP, funciona de manera autónoma sin entorno gráfico.",
    "con_modelo": true
   },
   {
@@ -627,7 +582,7 @@
    "url": "https://github.com/Koimsurai/Arke",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/2900bfbfc76aa79f1d650565cfd6850c5f293e91e64a110cff318699626e8dfc/Koimsurai/Arke",
+   "img": "https://opengraph.githubassets.com/25b5bc8829f06d10052ee7dcf360091ec0339f628e901f3a6d1359732ee24e81/Koimsurai/Arke",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -639,8 +594,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Arke: un explorador de archivos rápido para Windows construido en Rust y GPUI",
-   "resumen": "Se trata de un gestor de archivos de código abierto optimizado para el sistema operativo Windows que minimiza los tiempos de carga en carpetas de gran volumen. El software prescinde de dependencias pesadas y utiliza aceleración gráfica para acelerar la navegación.",
+   "titulo_es": "Arke: un explorador de archivos acelerado para Windows desarrollado en Rust y GPUI",
+   "resumen": "Esta herramienta de código abierto bajo licencia AGPL-3.0 ofrece una interfaz de exploración de carpetas ágil y fluida para entornos Windows. Su arquitectura técnica aprovecha la biblioteca GPUI para minimizar los tiempos de carga en la gestión de ficheros.",
    "con_modelo": true
   },
   {
@@ -662,8 +617,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Chonk.cpp: ejecutor optimizado para correr Mistral local a 107 tokens por segundo",
-   "resumen": "El proyecto open source demuestra la ejecución de modelos como Mistral 5 Nano con 95.000 millones de parámetros en una tarjeta gráfica RTX 3090. La herramienta permite procesar inferencias a alta velocidad directamente en local sin depender de servicios en la nube.",
+   "titulo_es": "Chonk.cpp logra ejecutar modelos masivos a más de 100 tokens por segundo en una GPU local",
+   "resumen": "Un nuevo proyecto optimizado en C++ permite inferir modelos abiertos como Mistral 5 Nano (95B) a velocidades superiores a 107 tokens por segundo en una tarjeta gráfica Nvidia RTX 3090. El repositorio comparte las instrucciones de compilación y pruebas de rendimiento.",
    "con_modelo": true
   },
   {
@@ -685,8 +640,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Grad: entorno de código abierto para el post-entrenamiento de modelos pequeños",
-   "resumen": "Esta infraestructura facilita el entrenamiento de modelos de lenguaje ligeros utilizando registros anónimos de producción. La suite está orientada a desarrolladores que buscan mejorar la precisión de modelos compactos en tareas específicas de productividad.",
+   "titulo_es": "Grad: entorno abierto para el post-entrenamiento de modelos de lenguaje pequeños",
+   "resumen": "El proyecto proporciona un conjunto de herramientas de código abierto pensado para optimizar modelos de pesos abiertos a partir de trazas anonimizadas de uso real. Facilita la especialización de modelos compactos para ejecutar tareas concretas de producción de forma eficiente.",
    "con_modelo": true
   }
  ]
