@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:18:20.880956+00:00",
+ "generado": "2026-12-19T12:22:50.107353+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 22,
@@ -29,9 +29,9 @@
   "Colossal": 10,
   "Creative Applications": 1,
   "Art of the Title": 7,
-  "r/ClaudeAI": "FALLA HTTP Error 429: Too Many Requests",
+  "r/ClaudeAI": "FALLA HTTP Error 404: Not Found",
   "r/LocalLLaMA": "FALLA HTTP Error 429: Too Many Requests",
-  "r/comfyui": "FALLA HTTP Error 404: Not Found",
+  "r/comfyui": "FALLA HTTP Error 429: Too Many Requests",
   "r/Cinema4D": "FALLA HTTP Error 429: Too Many Requests",
   "r/MotionDesign": "FALLA HTTP Error 429: Too Many Requests"
  },
@@ -56,8 +56,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "Se ha publicado un artículo titulado 'Anna's Archive Torrent Swarm Triage' en la plataforma project-elyx.github.io. La entrada correspondiente en Hacker News ha recibido 1228 puntos y 333 comentarios.",
-   "titulo_es": "Triaje de enjambres de torrents en Anna's Archive",
+   "resumen": "Se ha publicado un artículo técnico sobre la gestión de torrents de Anna's Archive en la plataforma de Elyx. El tema ha acumulado más de 1200 puntos y más de 300 comentarios en Hacker News.",
+   "titulo_es": "Gestión del enjambre de torrents de Anna's Archive",
    "con_modelo": true
   },
   {
@@ -86,8 +86,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "La compañía Anthropic ha anunciado una ampliación en las salvaguardas aplicadas a su investigación en inteligencia artificial. La medida se centra en reforzar la seguridad en el desarrollo de sus modelos.",
-   "titulo_es": "Anthropic amplía sus salvaguardas para la investigación en IA",
+   "resumen": "La compañía Anthropic ha anunciado una ampliación en sus medidas de protección aplicadas a la investigación en inteligencia artificial. La información fue difundida de manera oficial por la propia empresa.",
+   "titulo_es": "Anthropic amplía sus medidas de seguridad en investigación de inteligencia artificial",
    "con_modelo": true
   },
   {
@@ -116,8 +116,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "OpenAI ha introducido GPT-Live-1.2 para ChatGPT y su API. El modelo incorpora funcionalidad de vídeo 'full-duplex', lo que permite procesar lo que el usuario comparte mientras escucha y responde en tiempo real.",
-   "titulo_es": "Presentación de GPT-Live-1.2 con vídeo 'full-duplex'",
+   "resumen": "GPT-Live-1.2 incorpora funciones de vídeo bidireccional a ChatGPT y a la interfaz de programación de OpenAI. El modelo tiene la capacidad de observar lo que el usuario comparte mientras escucha y contesta de forma simultánea.",
+   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo bidireccional en tiempo real",
    "con_modelo": true
   },
   {
@@ -152,8 +152,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "Luigi Mangione ha sido condenado a una pena de más de 35 años de prisión por la muerte de Brian Thompson. Thompson ejercía como consejero delegado de la compañía UnitedHealthcare.",
-   "titulo_es": "Luigi Mangione es condenado a más de 35 años de cárcel por el asesinato de Brian Thompson",
+   "resumen": "Luigi Mangione ha sido sentenciado a una pena superior a los 35 años de cárcel. La condena responde a su implicación en la muerte de Brian Thompson, responsable de la aseguradora UnitedHealthcare.",
+   "titulo_es": "Condenan a más de 35 años de prisión a Luigi Mangione por la muerte de Brian Thompson",
    "con_modelo": true
   },
   {
@@ -182,8 +182,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "El equipo de la película 'Dune' ha emitido una disculpa tras las declaraciones de su diseñador de vestuario. Cines en varias ciudades chinas han retirado las proyecciones anticipadas del filme.",
-   "titulo_es": "La productora de 'Dune' pide disculpas tras la cancelación de su estreno en China",
+   "resumen": "La producción de la película «Dune» ha emitido una disculpa tras declaraciones realizadas por su diseñador de vestuario. A raíz de lo sucedido, salas de cine en diversas ciudades chinas suspendieron los pases previos y el estreno oficial.",
+   "titulo_es": "El equipo de «Dune» se disculpa y China cancela los preestrenos de la película",
    "con_modelo": true
   },
   {
@@ -212,8 +212,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "Las autoridades chinas han cancelado el estreno y los pases previos de la película 'Dune: Parte Tres'. La medida responde a informaciones que relacionan la producción con el Dalai Lama.",
-   "titulo_es": "China cancela el estreno de 'Dune: Parte Tres' por presuntos vínculos con el Dalai Lama",
+   "resumen": "Las autoridades chinas han suspendido el estreno y las funciones anticipadas de «Dune: Parte Tres». La decisión responde a informaciones que vinculan la producción con la figura del Dalái Lama.",
+   "titulo_es": "China cancela el estreno de «Dune: Parte Tres» por un supuesto vínculo con el Dalái Lama",
    "con_modelo": true
   },
   {
@@ -254,8 +254,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "El entrenador José Mourinho ha declarado que no tratará la petición de salida realizada por el delantero Endrick. Mourinho afirmó que la puerta sobre el asunto está cerrada y descartó repercusiones en el vestuario.",
-   "titulo_es": "Mourinho se pronuncia sobre la situación de Endrick en el Real Madrid",
+   "resumen": "José Mourinho declaró que la puerta de salida para Endrick permanece cerrada tras la solicitud pública del jugador para abandonar el Real Madrid. El técnico portugués aseguró que esta situación no perjudicará la dinámica interna del vestuario. El delantero cuenta con veinte años y ha tenido escasa participación en los partidos recientes.",
+   "titulo_es": "José Mourinho descarta la salida de Endrick tras sus declaraciones públicas",
    "con_modelo": true
   },
   {
@@ -290,8 +290,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "Estados Unidos está organizando preparativos militares ante una eventual operación en Cuba, según informaron fuentes oficiales a la cadena CNN. Los objetivos y el calendario de la acción no han sido concretados.",
-   "titulo_es": "EE. UU. prepara una posible operación militar en Cuba, según fuentes citadas por CNN",
+   "resumen": "Altos mandos de las fuerzas armadas de Estados Unidos planifican una posible intervención militar en territorio cubano, de acuerdo con fuentes oficiales citadas por CNN. Por el momento, los fines específicos y el calendario de la operación no han sido fijados. El plan fue abordado recientemente en un encuentro encabezado por el jefe de gabinete Ricky Buria.",
+   "titulo_es": "Estados Unidos contempla preparativos militares para una posible operación en Cuba",
    "con_modelo": true
   },
   {
@@ -326,8 +326,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "La jueza Margaret Garnett ha condenado a Luigi Mangione a 35 años y cinco meses de prisión por disparar a Brian Thompson en Nueva York. La sentencia impone además cinco años de libertad supervisada al término de la pena.",
-   "titulo_es": "Sentenciado a 35 años de cárcel el autor del asesinato del CEO de UnitedHealthcare",
+   "resumen": "Una jueza federal de Manhattan impuso a Luigi Mangione una condena de 35 años y cinco meses de prisión por la muerte de Brian Thompson, además de cinco años de libertad vigilada. El hecho ocurrió en la entrada de un hotel donde la entidad médica celebraba un congreso. Mangione atacó a la víctima por la espalda y huyó del sitio en bicicleta.",
+   "titulo_es": "Luigi Mangione recibe una condena de más de 35 años por asesinar al director de UnitedHealthcare",
    "con_modelo": true
   },
   {
@@ -356,8 +356,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "El proyecto para la rehabilitación de 446 viviendas en la zona de Jinámar cuenta con una inversión superior a los cinco millones de euros. Los datos han sido difundidos por Radio Televisión Canaria.",
-   "titulo_es": "La rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
+   "resumen": "El plan destinado a la reforma y mantenimiento de 446 inmuebles en Jinámar cuenta con un presupuesto superior a los cinco millones de euros. Los detalles del proyecto fueron transmitidos por Radio Televisión Canaria.",
+   "titulo_es": "La rehabilitación de 446 viviendas en Jinámar requerirá más de cinco millones de euros",
    "con_modelo": true
   },
   {
@@ -380,8 +380,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "Radio Televisión Canaria ha informado sobre el cierre al tráfico de un tramo en la Circunvalación de Las Palmas. La restricción afecta al sentido hacia el municipio de Arucas.",
-   "titulo_es": "Cierre de un tramo de la Circunvalación de Las Palmas en dirección a Arucas",
+   "resumen": "Se ha decretado el corte de tráfico en una sección de la autovía de Circunvalación de Las Palmas orientada hacia el municipio de Arucas. La información fue reportada por el ente público Radio Televisión Canaria.",
+   "titulo_es": "Cierran un tramo de la Circunvalación de Las Palmas con dirección a Arucas",
    "con_modelo": true
   },
   {
@@ -404,8 +404,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "La artista Portia Munson ha expuesto la obra 'Her Chamber', cubierta por una estructura de vestidos de novia confeccionados con encaje y tul. La publicación Colossal ha recogido los detalles del montaje.",
-   "titulo_es": "Portia Munson presenta la instalación artística 'Her Chamber'",
+   "resumen": "La artista Portia Munson presenta la obra «Her Chamber», compuesta por una estructura cubierta con tejidos de vestidos de novia, encajes y tul. La descripción del proyecto fue compartida en la publicación sobre arte Colossal.",
+   "titulo_es": "Portia Munson exhibe la instalación «Her Chamber» elaborada con vestidos de novia",
    "con_modelo": true
   },
   {
@@ -428,8 +428,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "La plataforma CreativeApplications.Net ha presentado la obra 'Operorama – How attention shapes belief'. El trabajo analiza el papel de la atención en la formación de creencias.",
-   "titulo_es": "CreativeApplications.Net publica el proyecto 'Operorama – How attention shapes belief'",
+   "resumen": "La plataforma CreativeApplications.Net ha presentado la obra «Operorama». El proyecto explora los mecanismos mediante los cuales los focos de atención intervienen en la conformación de las creencias humanas.",
+   "titulo_es": "Publican «Operorama», un análisis interactivo sobre cómo la atención moldea las creencias",
    "con_modelo": true
   },
   {
@@ -437,10 +437,10 @@
    "seccion": "radar",
    "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "url": "https://github.com/walidboulanouar/freefall",
-   "extracto": "Repositorio nuevo con 32291 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "extracto": "Repositorio nuevo con 32300 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/a6f9af7c0271dab61b03360d1c1ce23ea958955444480c84366ff6b483e03dea/walidboulanouar/freefall",
+   "img": "https://opengraph.githubassets.com/9a464c9e9c73464b21ee4b012bc0039b5641b5a263125dd01712b451159d77bd/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -452,8 +452,8 @@
     }
    ],
    "destacada": true,
-   "resumen": "Se ha publicado el repositorio 'freefall', un agente de voz y pantalla de código abierto para macOS utilizable con diversos modelos. El proyecto ha registrado más de 32 000 estrellas en su primera semana.",
-   "titulo_es": "Lanzamiento de freefall, alternativa de código abierto a OpenAI Skydive",
+   "resumen": "Se ha publicado Freefall, una herramienta de código abierto diseñada para macOS que gestiona órdenes por voz e interactúa con la interfaz gráfica mediante diferentes modelos de inteligencia artificial. El repositorio ha acumulado más de 32.000 estrellas en su primera semana de disponibilidad.",
+   "titulo_es": "Freefall, agente de voz y pantalla de código abierto para macOS, supera las 32.000 estrellas",
    "con_modelo": true
   },
   {
@@ -461,7 +461,7 @@
    "seccion": "radar",
    "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
    "url": "https://github.com/saadkamal/opensky",
-   "extracto": "Repositorio nuevo con 5958 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "extracto": "Repositorio nuevo con 5960 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "medio": "GitHub",
    "nivel": "C",
    "img": "",
@@ -476,8 +476,8 @@
     }
    ],
    "destacada": false,
-   "resumen": "El repositorio 'opensky' ofrece una alternativa de código abierto para controlar el escritorio por voz o texto en macOS, Windows y Linux. Admite interacción mediante ChatGPT, Gemini Live u opciones locales como Ollama y Whisper.",
-   "titulo_es": "Presentan opensky, alternativa multiplataforma de código abierto a OpenAI Skydive",
+   "resumen": "El proyecto de código abierto Opensky permite interactuar con equipos bajo macOS, Windows y Linux mediante texto o voz utilizando ChatGPT, Gemini Live o modelos locales con Ollama y Whisper. El proyecto sumó casi 6.000 estrellas en su primera semana en línea.",
+   "titulo_es": "Opensky permite el control del escritorio por voz y texto en diversos sistemas operativos",
    "con_modelo": true
   }
  ]
