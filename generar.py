@@ -9,6 +9,7 @@ import html
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -279,7 +280,7 @@ def gemini(cands, cupos, perfil):
         cand = [m for m in fl if m == modelo] + est + ["gemini-flash-latest"]
     except Exception as e:
         print("No pude listar modelos:", str(e)[:100])
-    for m in cand[:3]:
+    for m in [x for x in cand[:4] for _ in (0, 1)]:  # cada modelo se prueba dos veces (503 = saturado, suele pasar en minutos)
         try:
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
@@ -290,6 +291,7 @@ def gemini(cands, cupos, perfil):
             return {str(x["id"]): x for x in arr}
         except Exception as e:
             print(f"Gemini {m} falló: {str(e)[:100]}")
+            time.sleep(20)
     return {}
 
 
