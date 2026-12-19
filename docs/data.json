@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-19T15:19:07.952249+00:00",
+ "generado": "2026-12-19T15:35:08.410256+00:00",
  "estado_fuentes": {
   "El País": 25,
-  "El Mundo": 20,
+  "El Mundo": 21,
   "ABC": 25,
   "elDiario.es": 25,
   "EFE": 25,
@@ -12,7 +12,7 @@
   "BBC": 23,
   "The Guardian": 25,
   "Al Jazeera": 25,
-  "DW": 24,
+  "DW": 23,
   "NYT": 25,
   "AP": 25,
   "Reuters": 25,
@@ -24,7 +24,7 @@
   "Google AI": 3,
   "Simon Willison": 9,
   "Ars Technica": 20,
-  "Hacker News": 14,
+  "Hacker News": 15,
   "Motionographer": 3,
   "Colossal": 10,
   "Creative Applications": 1,
@@ -38,11 +38,11 @@
   "80 Level": 10,
   "CG Channel": 10,
   "fxguide": 2,
-  "Abduzeedo": 15,
-  "Awwwards": "FALLA <urlopen error [Errno 101] Network is unreachable>",
+  "Abduzeedo": 0,
+  "Awwwards": 1,
   "Creative Bloq": 25,
   "Product Hunt": 3,
-  "gHacks": 20,
+  "gHacks": 18,
   "It's FOSS": 5,
   "Lifehacker": 15,
   "The Verge": 10,
@@ -63,19 +63,25 @@
   "Ucrania y Rusia": 25,
   "Oriente Medio": 19,
   "EE. UU. y China": 23,
-  "Unión Europea": 15,
+  "Unión Europea": 14,
   "El Confidencial": 10,
   "20minutos": 25,
   "La Vanguardia": 25,
-  "Europa Press": 25,
+  "Europa Press": 10,
   "Cinco Días": 25,
   "Gobierno y Congreso": 17,
-  "Economía España": "FALLA HTTP Error 429: Too Many Requests",
+  "Economía España": 25,
   "Blender Nation": 10,
   "Adafruit": 25,
   "XDA": 10,
   "How-To Geek": 10,
-  "Toolfarm": "FALLA HTTP Error 403: Forbidden"
+  "Toolfarm": "FALLA HTTP Error 403: Forbidden",
+  "La Vanguardia Política": 25,
+  "Europa Press Nacional": 10,
+  "Canarias cayucos y Salvamento": 16,
+  "Gobierno de Canarias": 7,
+  "Canarias vivienda y turismo": 3,
+  "Canarias avisos": 9
  },
  "noticias": [
   {
@@ -87,7 +93,7 @@
    "nivel": "A",
    "img": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
    "fiab": "una sola fuente",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "OpenAI",
@@ -101,13 +107,13 @@
      "titulo": "GPT‑Live‑1.2 with full-duplex video",
      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
      "nivel": "C",
-     "resumen": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 458 # Comments: 204"
+     "resumen": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 459 # Comments: 204"
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "GPT-Live-1.2 añade vídeo bidireccional en tiempo real a ChatGPT",
-   "resumen": "OpenAI ha lanzado GPT-Live-1.2 con soporte para vídeo en tiempo real tanto en ChatGPT como en su API. El sistema puede procesar la imagen compartida mientras escucha y responde al usuario simultáneamente.",
+   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo interactivo en tiempo real",
+   "resumen": "La compañía ha lanzado GPT-Live-1.2 para ChatGPT y su API, incorporando vídeo bidireccional en tiempo real. La herramienta permite procesar lo que enfoca la cámara mientras escucha y responde simultáneamente sin cortes.",
    "con_modelo": true
   },
   {
@@ -133,13 +139,13 @@
      "titulo": "Expanding our safeguards on AI research",
      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
      "nivel": "C",
-     "resumen": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 618 # Comments: 646"
+     "resumen": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 620 # Comments: 650"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Anthropic refuerza sus medidas de seguridad en la investigación de IA",
-   "resumen": "La empresa Anthropic ha anunciado una ampliación de las salvaguardas aplicadas a sus investigaciones sobre inteligencia artificial. La medida busca aumentar la protección y el control en el desarrollo de sus modelos.",
+   "titulo_es": "Anthropic amplía sus salvaguardas de seguridad en investigación de IA",
+   "resumen": "Anthropic ha anunciado una actualización en sus protocolos internos de protección para el desarrollo de inteligencia artificial. Las nuevas medidas buscan reforzar los controles en la experimentación con modelos avanzados.",
    "con_modelo": true
   },
   {
@@ -149,7 +155,7 @@
    "url": "https://github.com/anthropics/rattle",
    "medio": "Hacker News",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/a7c54e4d9ec5f85439c653d94682dcc16c62b0a87db03d2116592429d46db6bd/anthropics/rattle",
+   "img": "https://opengraph.githubassets.com/46bd2124209666059641f53719db4d729a5603705cf2068390cd2a69c206c93b/anthropics/rattle",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -158,38 +164,63 @@
      "titulo": "Anthropic's Rattle Language",
      "url": "https://github.com/anthropics/rattle",
      "nivel": "C",
-     "resumen": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 734 # Comments: 407"
+     "resumen": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 738 # Comments: 408"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Anthropic publica el repositorio de su lenguaje de programación Rattle",
-   "resumen": "Anthropic ha presentado Rattle, un nuevo lenguaje de programación cuyo código ha sido publicado de forma abierta en GitHub. El proyecto busca aportar nuevas herramientas para el desarrollo de software.",
+   "titulo_es": "Anthropic publica el repositorio de su nuevo lenguaje Rattle",
+   "resumen": "Anthropic ha compartido en GitHub el código correspondiente a su lenguaje de desarrollo Rattle. El proyecto ha generado debate técnico inmediato entre la comunidad de programadores.",
    "con_modelo": true
   },
   {
-   "id": "ia7",
+   "id": "ia8",
    "seccion": "ia",
-   "titulo": "Of course AI can’t make GTA VI",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "medio": "The Verge",
-   "nivel": "B",
+   "titulo": "Agents Forum New York",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RbTB1Qzd2Y2F5T1F2UTdRXzEwOGlnZ09ET3FYR3A4YV95ekJpa3A0elFWYTZHWjFFRkhFWFM2MU5hcGdmZ2UzLTV1cTcwTzhZQndUekJSSzlxRlgzVUE?oc=5",
+   "medio": "Anthropic",
+   "nivel": "A",
    "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "The Verge",
-     "titulo": "Of course AI can’t make GTA VI",
-     "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-     "nivel": "B",
-     "resumen": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled wi"
+     "medio": "Anthropic",
+     "titulo": "Agents Forum New York",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RbTB1Qzd2Y2F5T1F2UTdRXzEwOGlnZ09ET3FYR3A4YV95ekJpa3A0elFWYTZHWjFFRkhFWFM2MU5hcGdmZ2UzLTV1cTcwTzhZQndUekJSSzlxRlgzVUE?oc=5",
+     "nivel": "A",
+     "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El debate sobre los límites de la IA en la creación de videojuegos como GTA VI",
-   "resumen": "El desarrollo de Grand Theft Auto VI pone de relieve el peso del trabajo humano directo frente a las herramientas automatizadas. Los análisis destacan las limitaciones actuales de la IA generativa para suplir la producción creativa compleja.",
+   "titulo_es": "Anthropic reúne a desarrolladores en el Agents Forum de Nueva York",
+   "resumen": "La compañía celebra un encuentro técnico centrado en la creación e integración de agentes autónomos de IA. La jornada analiza casos de uso y metodologías de implementación directa en flujos de trabajo.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia0",
+   "seccion": "ia",
+   "titulo": "Anna's Archive Torrent Swarm Triage",
+   "url": "https://project-elyx.github.io/ATor/",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hacker News",
+     "titulo": "Anna's Archive Torrent Swarm Triage",
+     "url": "https://project-elyx.github.io/ATor/",
+     "nivel": "C",
+     "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1329 # Comments: 350"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Anna's Archive organiza el tráfico de descarga para sus repositorios",
+   "resumen": "El proyecto ha publicado una herramienta de triaje para optimizar la red de distribución de sus archivos masivos mediante enjambres de torrents. La solución prioriza la disponibilidad de datos ante la alta demanda comunitaria.",
    "con_modelo": true
   },
   {
@@ -213,33 +244,47 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Balance del año en IA: avances técnicos e incremento del rechazo social",
-   "resumen": "Un análisis del año examina la evolución de las capacidades técnicas de la IA junto con el aumento del escrutinio y rechazo social. El informe aborda el impacto de estos avances y cómo se informa sobre ellos.",
+   "titulo_es": "El sector tecnológico analiza el incremento del rechazo social a la IA",
+   "resumen": "Informes de cierre de año documentan cómo el avance técnico de los modelos coincide con una creciente oposición pública y profesional. Las principales críticas se centran en el impacto laboral y la gestión de derechos autorales.",
    "con_modelo": true
   },
   {
-   "id": "ia0",
-   "seccion": "ia",
-   "titulo": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "medio": "Hacker News",
-   "nivel": "C",
+   "id": "mundo1",
+   "seccion": "mundo",
+   "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
    "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
+   "fiab": "confirmada",
+   "alarma": 2,
    "versiones": [
     {
-     "medio": "Hacker News",
-     "titulo": "Anna's Archive Torrent Swarm Triage",
-     "url": "https://project-elyx.github.io/ATor/",
-     "nivel": "C",
-     "resumen": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1320 # Comments: 350"
+     "medio": "DW",
+     "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+     "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs."
+    },
+    {
+     "medio": "AP",
+     "titulo": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "Trump to meet North Korean leader Kim Jong-un 'sometime next year'",
+     "url": "https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year",
+     "nivel": "B",
+     "resumen": "Trump had predicted a meeting with Kim several times in 2026, but none have occurred. Their last face-to-face encounter came in 2019, during Trump's first term in the White House."
     }
    ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Anna's Archive publica una herramienta para gestionar enjambres de torrents",
-   "resumen": "El proyecto Anna's Archive ha presentado Torrent Swarm Triage. La utilidad está orientada a clasificar y optimizar la distribución de grandes volúmenes de datos en redes P2P.",
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "Trump planea reunirse con Kim Jong Un y amenaza con retirar tropas de Corea del Sur",
+   "resumen": "El presidente de Estados Unidos afirmó que prevé mantener un encuentro con el mandatario norcoreano durante el próximo año. Al mismo tiempo, condicionó la permanencia de las tropas estadounidenses desplegadas en Corea del Sur a la consecución de un nuevo acuerdo económico y defensivo entre ambos países.",
    "con_modelo": true
   },
   {
@@ -268,42 +313,10 @@
      "resumen": "The attack comes a month after a Ukrainian strike brought down a section of the bridge."
     }
    ],
-   "destacada": true,
-   "denso": false,
-   "titulo_es": "Ucrania ataca el puente ruso hacia Crimea",
-   "resumen": "El Ministerio de Transporte de Rusia informó de la suspensión temporal del servicio ferroviario tras un ataque ucraniano en el puente de Crimea. Por el momento se desconoce el alcance total de los daños provocados en la infraestructura.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo5",
-   "seccion": "mundo",
-   "titulo": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-   "medio": "Reuters",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "Reuters",
-     "titulo": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-     "nivel": "B",
-     "resumen": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and freedom of navigation in the Black Sea.\""
-    }
-   ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Rumanía acusa a Rusia de ataques con drones contra barcos en el mar Negro",
-   "resumen": "El presidente rumano responsabilizó a Rusia por el impacto de ataques con drones contra buques de carga en aguas del mar Negro. Crece la preocupación en el continente europeo ante incidentes híbridos en zonas pertenecientes o próximas a países de la OTAN.",
+   "titulo_es": "Ucrania ataca el puente ruso de Crimea e interrumpe el tráfico ferroviario",
+   "resumen": "El Ministerio de Transporte de Rusia confirmó la suspensión temporal del servicio de trenes tras el impacto ucraniano contra la estructura que conecta con Crimea. Las autoridades rusas no han detallado por ahora el alcance de los daños provocados sobre la infraestructura.",
    "con_modelo": true
   },
   {
@@ -334,207 +347,40 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "EE. UU. impulsa la venta de armas a Israel por cerca de 7.000 millones de dólares",
-   "resumen": "La administración estadounidense ha puesto en marcha un nuevo paquete de suministro armamentístico a Israel valorado en casi 7.000 millones de dólares. La operación ha generado críticas en sectores del Congreso por la entrega masiva de munición y equipos militares.",
+   "titulo_es": "Estados Unidos tramita la venta de armamento a Israel por casi 7.000 millones de dólares",
+   "resumen": "La Administración de Donald Trump ha dado luz verde al avance de un paquete militar millonario destinado a Israel. La operación ha recibido críticas en el Senado estadounidense por la entrega de decenas de miles de proyectiles adicionales en pleno conflicto regional.",
    "con_modelo": true
   },
   {
-   "id": "mundo4",
+   "id": "mundo5",
    "seccion": "mundo",
-   "titulo": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-   "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-   "medio": "Euronews",
-   "nivel": "B",
-   "img": "https://images.euronews.com/articles/stories/10/04/17/51/696x392_cmsv2_d28c902b-4a07-5f5a-8b5f-bf9c3a76a4f7-10041751.jpg",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "The Guardian",
-     "titulo": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-     "nivel": "B",
-     "resumen": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduc"
-    },
-    {
-     "medio": "Al Jazeera",
-     "titulo": "Trump threatens to pull US troops from South Korea over trade deficit",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-     "nivel": "B",
-     "resumen": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
-     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
-     "nivel": "B",
-     "resumen": "South Korean officials played down the possibility of an imminent withdrawal after the US and South Korean presidents agreed to continue talks on trade and security, including nuclear-powered submarines."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Trump amenaza con retirar las tropas estadounidenses de Corea del Sur",
-   "resumen": "El presidente Donald Trump condicionó la presencia militar de EE. UU. en territorio surcoreano a un acuerdo sobre costes de defensa y comercio. Representantes de Seúl restaron dramatismo a una salida inmediata mientras mantienen conversaciones bilaterales sobre seguridad y submarinos nucleares.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo13",
-   "seccion": "mundo",
-   "titulo": "French parliament passes 2027 budget as no-confidence measures fail",
-   "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-   "medio": "France 24",
-   "nivel": "B",
-   "img": "https://s.france24.com/media/display/4329a20c-fb91-11f1-9905-b345180e84f4/w:1024/p:16x9/EN-20261219-080402-080618-CS.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "France 24",
-     "titulo": "French parliament passes 2027 budget as no-confidence measures fail",
-     "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-     "nivel": "B",
-     "resumen": "France's parliament late Friday completed passage of the 2027 state budget, after four no-confidence motions from the far left failed to garner enough support. The minority government had used a special provision in the constitution to force through the budget"
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "France passes 2027 budget after no-confidence motions fail",
-     "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
-     "nivel": "B",
-     "resumen": "In a statement, Lecornu said the latest budget had been passed \"in some of the most difficult conditions the Fifth Republic has ever known.\""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "El Parlamento francés aprueba los presupuestos tras el fracaso de cuatro mociones de censura",
-   "resumen": "La Asamblea Nacional de Francia completó la aprobación de los presupuestos estatales mediante un mecanismo constitucional especial. Cuatro mociones de censura presentadas por la oposición no lograron los apoyos suficientes para derribar al Gobierno en minoría.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo16",
-   "seccion": "mundo",
-   "titulo": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-   "medio": "NYT",
-   "nivel": "B",
-   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "NYT",
-     "titulo": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-     "nivel": "B",
-     "resumen": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success."
-    },
-    {
-     "medio": "Politico Europe",
-     "titulo": "German states approve step toward possible ban of far-right AfD",
-     "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-     "nivel": "B",
-     "resumen": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Los estados alemanes votan explorar la ilegalización de la formación ultraderechista AfD",
-   "resumen": "Los estados federados de Alemania acordaron estudiar una posible solicitud para prohibir al partido Alternativa para Alemania. La medida surge tras el sostenido avance electoral de la formación, aunque aún no está determinado el resultado del procedimiento legal.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo14",
-   "seccion": "mundo",
-   "titulo": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-   "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-   "medio": "France 24",
-   "nivel": "B",
-   "img": "https://s.france24.com/media/display/d42c3f5c-fb97-11f1-9bbc-216aed18483f/w:1024/p:16x9/capture-ee478869.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
-    },
-    {
-     "medio": "France 24",
-     "titulo": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-     "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
-     "nivel": "B",
-     "resumen": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Japón renueva su estrategia de seguridad nacional y aumenta el gasto en defensa",
-   "resumen": "El Gobierno japonés aprobó una reforma profunda de su doctrina de seguridad acompañada de fuertes incrementos presupuestarios militares. El Ejecutivo justificó las decisiones por una profunda sensación de crisis ante el contexto geopolítico regional.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo8",
-   "seccion": "mundo",
-   "titulo": "Trump administration moves to deport 4,400 Somali refugees",
-   "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-   "medio": "DW",
+   "titulo": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+   "medio": "Reuters",
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
    "alarma": 2,
    "versiones": [
-    {
-     "medio": "DW",
-     "titulo": "Trump administration moves to deport 4,400 Somali refugees",
-     "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\""
-    },
     {
      "medio": "Reuters",
-     "titulo": "Rubio lays groundwork to deport Somali refugees from US",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+     "titulo": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
      "nivel": "A",
      "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "EE. UU. inicia los trámites para deportar a más de 4.000 refugiados somalíes",
-   "resumen": "Las autoridades estadounidenses preparan la expulsión de ciudadanos somalíes que llegaron como refugiados y carecen aún de permiso de residencia permanente. Colectivos de apoyo señalan que los afectados llevaban meses a la espera de resoluciones denegadas o bloqueadas.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo12",
-   "seccion": "mundo",
-   "titulo": "Trump calls Taiwan-made chips 'made in China'",
-   "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-   "medio": "DW",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "DW",
-     "titulo": "Trump calls Taiwan-made chips 'made in China'",
-     "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\""
     },
     {
-     "medio": "EE. UU. y China",
-     "titulo": "Trump sostiene que chips \"se fabrican en Taiwán. Para ser exactos, se fabrican en China\"",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmFlWTlDdkhBdkJPQ0VEckVlbmliM19YZmNneTFNaWMyS3Z2NVFmQThlWkJsWEFXT0wxanltVkxtMmpmNTZrc3RoaVZsUTlzcldKU0dTaHVqdk1hLUZ6UmtQT1ZBNXl6MHRKRTVXeENDMDVXQzRYRDhyQmM5LTRaMGQ4VmY0WVhnSWVoaGRQR0FhNGxzNy1mTFBEd2F4bXpCWjdzT1k2cHp1V0M0Z21zRUJCX3Z4d9IBygFBVV95cUxPWmdsM2NwbjBMTGZXdU0wV1FfWG1vMkdQTkVONUw4dkRyQXppTHZnT2x3ZEpQSHkwTC1SdWhiUTlyZEpBcThUREM4TUF0bW8yaG54cnhYZW50QTBpWlBJTURybW83cVhBTzVlYUkwWlZYVURfQ0dOa3pEaHZsWkJKdlNtQ0RpLWF1X3dmVHduNU9ET0NUbjZhMnV5eU9MN2hkOE8zMm4teFVQeTZYUjhXVkRxdTFuSkVkUmNMQXF5aEhSSm1CZUdYTkxn?oc=5",
+     "medio": "Euronews",
+     "titulo": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
      "nivel": "B",
-     "resumen": ""
+     "resumen": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and freedom of navigation in the Black Sea.\""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Trump califica los semiconductores fabricados en Taiwán como de producción china",
-   "resumen": "El mandatario estadounidense generó sorpresa en el ámbito internacional al referirse a los microchips manufacturados en Taiwán como productos de China. Esta declaración supone un distanciamiento respecto a la postura habitual de Washington hacia la isla.",
+   "titulo_es": "Rumanía responsabiliza a Rusia de ataques con drones contra barcos en el mar Negro",
+   "resumen": "El presidente rumano ha denunciado que las fuerzas rusas están detrás de los impactos con aeronaves no tripuladas que alcanzaron a tres buques de carga en aguas de la región. El incidente incrementa la preocupación europea ante posibles acciones híbridas de Moscú en las inmediaciones de territorio de la OTAN.",
    "con_modelo": true
   },
   {
@@ -565,33 +411,40 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Mueren al menos 19 personas al chocar una patera contra las rocas en Lampedusa",
-   "resumen": "La cifra de fallecidos se elevó a 19 tras el naufragio de una embarcación con migrantes que colisionó contra una zona de rocas en la isla italiana. La Cruz Roja Italiana confirmó la atención a los supervivientes y alertó sobre la gravedad del suceso.",
+   "titulo_es": "Al menos 19 migrantes muertos tras colisionar una barca frente a Lampedusa",
+   "resumen": "El balance de víctimas mortales aumentó a 19 personas después de que la embarcación en la que viajaban impactara contra las rocas cerca de la isla italiana. La Cruz Roja Italiana confirmó la tragedia durante las tareas de rescate de los supervivientes.",
    "con_modelo": true
   },
   {
-   "id": "mundo19",
+   "id": "mundo13",
    "seccion": "mundo",
-   "titulo": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-   "medio": "Reuters",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 2,
+   "titulo": "French parliament passes 2027 budget as no-confidence measures fail",
+   "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+   "medio": "France 24",
+   "nivel": "B",
+   "img": "https://s.france24.com/media/display/4329a20c-fb91-11f1-9905-b345180e84f4/w:1024/p:16x9/EN-20261219-080402-080618-CS.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
    "versiones": [
     {
-     "medio": "Reuters",
-     "titulo": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-     "nivel": "A",
-     "resumen": ""
+     "medio": "France 24",
+     "titulo": "French parliament passes 2027 budget as no-confidence measures fail",
+     "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
+     "nivel": "B",
+     "resumen": "France's parliament late Friday completed passage of the 2027 state budget, after four no-confidence motions from the far left failed to garner enough support. The minority government had used a special provision in the constitution to force through the budget"
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "France passes 2027 budget after no-confidence motions fail",
+     "url": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+     "nivel": "B",
+     "resumen": "In a statement, Lecornu said the latest budget had been passed \"in some of the most difficult conditions the Fifth Republic has ever known.\""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Los rebeldes hutíes aseguran haber atacado centrales eléctricas en Arabia Saudí",
-   "resumen": "El grupo yemení anunció el lanzamiento de proyectiles contra infraestructuras eléctricas situadas en la región saudí de Jazan. El ataque vuelve a situar en alerta los suministros energéticos y la seguridad fronteriza en la península arábiga.",
+   "titulo_es": "El Parlamento francés saca adelante el presupuesto de 2027 tras caer cuatro censuras",
+   "resumen": "La Asamblea Nacional de Francia concluyó la tramitación de las cuentas públicas mediante un mecanismo constitucional especial del Ejecutivo en minoría. Las cuatro mociones de no confianza presentadas por la izquierda no alcanzaron los apoyos suficientes para prosperar.",
    "con_modelo": true
   },
   {
@@ -627,6 +480,13 @@
      "resumen": ""
     },
     {
+     "medio": "Reuters",
+     "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
      "medio": "France 24",
      "titulo": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
      "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
@@ -643,15 +503,200 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Condenado a 35 años de cárcel el autor del asesinato del directivo de UnitedHealthcare",
-   "resumen": "Un tribunal estadounidense sentenció a Luigi Mangione a más de 35 años de prisión por acechar y matar a tiros a Brian Thompson, máximo responsable de la aseguradora de salud. El crimen generó un amplio impacto corporativo y social a nivel nacional.",
+   "titulo_es": "Condenan a más de 35 años de cárcel al autor del asesinato del CEO de UnitedHealthcare",
+   "resumen": "Un tribunal sentenció este viernes a Luigi Mangione a una pena superior a los 35 años de prisión tras declararlo culpable de acechar y matar a Brian Thompson. El crimen del directivo de la mayor aseguradora médica estadounidense generó una amplia conmoción corporativa y social.",
    "con_modelo": true
   },
   {
-   "id": "espana18",
+   "id": "mundo14",
+   "seccion": "mundo",
+   "titulo": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+   "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+   "medio": "France 24",
+   "nivel": "B",
+   "img": "https://s.france24.com/media/display/d42c3f5c-fb97-11f1-9bbc-216aed18483f/w:1024/p:16x9/capture-ee478869.jpg",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "nivel": "A",
+     "resumen": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
+    },
+    {
+     "medio": "France 24",
+     "titulo": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+     "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+     "nivel": "B",
+     "resumen": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Japón actualiza su estrategia militar y aprueba un fuerte aumento de su presupuesto",
+   "resumen": "El Gobierno japonés ha revisado su doctrina de seguridad nacional con un incremento notable del gasto en defensa ante la percepción oficial de una crisis profunda en la región. Las autoridades justificaron el rearme por la necesidad de reforzar su capacidad de disuasión inmediata.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo8",
+   "seccion": "mundo",
+   "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+   "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+     "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\""
+    },
+    {
+     "medio": "Reuters",
+     "titulo": "Rubio lays groundwork to deport Somali refugees from US",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "La Administración Trump inicia el proceso para expulsar a 4.400 refugiados somalíes",
+   "resumen": "El Departamento de Estado prepara la repatriación forzosa de ciudadanos de Somalia llegados como refugiados que no cuentan todavía con tarjeta de residencia definitiva. La medida se fundamenta en consideraciones de seguridad nacional, mientras diversas organizaciones denuncian demoras burocráticas previas.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo16",
+   "seccion": "mundo",
+   "titulo": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+   "medio": "NYT",
+   "nivel": "B",
+   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18germany-afd-ltfk/18germany-afd-ltfk-mediumSquareAt3X.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "NYT",
+     "titulo": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+     "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+     "nivel": "B",
+     "resumen": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success."
+    },
+    {
+     "medio": "Politico Europe",
+     "titulo": "German states approve step toward possible ban of far-right AfD",
+     "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "nivel": "B",
+     "resumen": "The move has been hotly debated, and even some of the Alternative for Germany’s opponents fear efforts to ban the far-right party could backfire."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Los estados federados alemanes respaldan evaluar la ilegalización de AfD",
+   "resumen": "Los gobiernos regionales de Alemania acordaron explorar las vías jurídicas para una eventual prohibición del partido ultraderechista Alternativa para Alemania. La iniciativa se produce tras los avances electorales cosechados por la formación en recientes comicios.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo12",
+   "seccion": "mundo",
+   "titulo": "Trump calls Taiwan-made chips 'made in China'",
+   "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Trump calls Taiwan-made chips 'made in China'",
+     "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\""
+    },
+    {
+     "medio": "EE. UU. y China",
+     "titulo": "Trump sostiene que chips \"se fabrican en Taiwán. Para ser exactos, se fabrican en China\"",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZmFlWTlDdkhBdkJPQ0VEckVlbmliM19YZmNneTFNaWMyS3Z2NVFmQThlWkJsWEFXT0wxanltVkxtMmpmNTZrc3RoaVZsUTlzcldKU0dTaHVqdk1hLUZ6UmtQT1ZBNXl6MHRKRTVXeENDMDVXQzRYRDhyQmM5LTRaMGQ4VmY0WVhnSWVoaGRQR0FhNGxzNy1mTFBEd2F4bXpCWjdzT1k2cHp1V0M0Z21zRUJCX3Z4d9IBygFBVV95cUxPWmdsM2NwbjBMTGZXdU0wV1FfWG1vMkdQTkVONUw4dkRyQXppTHZnT2x3ZEpQSHkwTC1SdWhiUTlyZEpBcThUREM4TUF0bW8yaG54cnhYZW50QTBpWlBJTURybW83cVhBTzVlYUkwWlZYVURfQ0dOa3pEaHZsWkJKdlNtQ0RpLWF1X3dmVHduNU9ET0NUbjZhMnV5eU9MN2hkOE8zMm4teFVQeTZYUjhXVkRxdTFuSkVkUmNMQXF5aEhSSm1CZUdYTkxn?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Trump califica de fabricados en China los chips procedentes de Taiwán",
+   "resumen": "El presidente de Estados Unidos se refirió a los semiconductores taiwaneses como producción de la República Popular China durante unas declaraciones públicas. Sus palabras suponen un desvío respecto a la postura diplomática tradicional de Washington en respaldo a Taipéi.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo29",
+   "seccion": "mundo",
+   "titulo": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+   "medio": "The Guardian",
+   "nivel": "B",
+   "img": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=cfe019f7308809dbb2f2a1f9cc76051e",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "The Guardian",
+     "titulo": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+     "nivel": "B",
+     "resumen": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, "
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "El exjefe del ejército ucraniano dimite como embajador en Londres tras liderar sondeos",
+   "resumen": "Valerii Zaluzhnyi renunció a su puesto diplomático en el Reino Unido poco después de ser situado como el principal rival político de Volodímir Zelenski en encuestas de opinión. Su marcha abre interrogantes en el escenario institucional ucraniano.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana26",
    "seccion": "espana",
-   "titulo": "PP y Vox ultiman la toma del Congreso: control a grupos parlamentarios y una batalla por la Mesa",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZXEyaFFaa2VZS2s2QzQ5dkpGdVZXNWtSY1RyYnZ1Yzd1Sl8wYXFhOHQ1eWJ1bVpHSFRYc3U3c1NQR3AzZnZIRXQzYmxMMEFDeGhFeVg4dUJ0NlJMM3JOZUZhRVAtUHpMTGlhdng0ZmFibkdjaUVDQ1dneEZfZ29NbUFxLWc2Vm1rTzJiblFwcnc3a015M2tDdlNKS1hBX0kwSzZDMUpIdjQ1LUVLUmNYcy13MVNJV3RGdHVzNjM3V1pTWGVWUW5pcldqVzY?oc=5",
+   "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+   "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+   "medio": "El País",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/X4TGNYP3WZDHRNRHD3ZNWXPBXI.jpg?auth=171febd981ed1437b70d5c948049bd3b3af8381c2d70180c34816d4d343ddefb",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El País",
+     "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+     "nivel": "B",
+     "resumen": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox"
+    },
+    {
+     "medio": "Cinco Días",
+     "titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+     "nivel": "B",
+     "resumen": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox"
+    }
+   ],
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "El Gobierno tramitará por decreto ley las prórrogas de los blindajes económicos",
+   "resumen": "El Consejo de Ministros en funciones tiene previsto aprobar el lunes un paquete de medidas urgentes que integrará las moratorias contables y el escudo frente a adquisiciones extranjeras en empresas estratégicas. La norma deberá someterse con posterioridad al debate de convalidación en el nuevo Congreso.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana24",
+   "seccion": "espana",
+   "titulo": "PP y Vox negocian la Mesa del Congreso y el pacto antes del 23-D",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHlTa3pyaGgwdzExUGJRSGdsQUJ4YnJCQ1JaSmgydUhRS3R6QWFfdkQzYVlaa2ZkUERrM011UUhoZUxNZG9EUEs1TllvcnBiVG9Vd3FyVlV3QkVXVHc2cnIxWThpVjZ3dHdmVmk1UlhMNVVqbl9lV05lTjAtaWxYRVRyRVZqdjJLR0ZMbmgwYWZsWlllQnBTV1hXMjBWcmlHaVAtSTk1ZlN1aUMxZnVFRkZURmowYzVfVzc0UGZ2aHJzT0pwZU90WHpTSllnY3l2aVJCTU0wMVA3T0p10gHiAUFVX3lxTE9GdGdiY3o5ckwtY0hpN3FpOEpRSHcxWHpVQ2ZfUi1pdHdnMXhNQWVkbzJpcjdCXzd4WEVpdTZNTlFCUEgyZFFTRnRGNmlvZkdxdHFST2dENzZhNTRmZ1lSSFVfaFFqZTNuVzlOeTFHbFdINHNnZUJKZm0zWjR3cDBMeTVSVl83WXFuNVBpU21SYkl2VXZvVlZscTZJTF9SWFc4ZWYtRHRkeUpVNTFwcnVoOXFNUnZQNkhKNWwtLXFfWC1hZHU0VU0xb016Z1hnR0oyTmFTOHVTbUw4Y3dURXllVlE?oc=5",
    "medio": "Google News · política",
    "nivel": "B",
    "img": "",
@@ -660,27 +705,59 @@
    "versiones": [
     {
      "medio": "Google News · política",
-     "titulo": "PP y Vox ultiman la toma del Congreso: control a grupos parlamentarios y una batalla por la Mesa",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZXEyaFFaa2VZS2s2QzQ5dkpGdVZXNWtSY1RyYnZ1Yzd1Sl8wYXFhOHQ1eWJ1bVpHSFRYc3U3c1NQR3AzZnZIRXQzYmxMMEFDeGhFeVg4dUJ0NlJMM3JOZUZhRVAtUHpMTGlhdng0ZmFibkdjaUVDQ1dneEZfZ29NbUFxLWc2Vm1rTzJiblFwcnc3a015M2tDdlNKS1hBX0kwSzZDMUpIdjQ1LUVLUmNYcy13MVNJV3RGdHVzNjM3V1pTWGVWUW5pcldqVzY?oc=5",
+     "titulo": "PP y Vox negocian la Mesa del Congreso y el pacto antes del 23-D",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHlTa3pyaGgwdzExUGJRSGdsQUJ4YnJCQ1JaSmgydUhRS3R6QWFfdkQzYVlaa2ZkUERrM011UUhoZUxNZG9EUEs1TllvcnBiVG9Vd3FyVlV3QkVXVHc2cnIxWThpVjZ3dHdmVmk1UlhMNVVqbl9lV05lTjAtaWxYRVRyRVZqdjJLR0ZMbmgwYWZsWlllQnBTV1hXMjBWcmlHaVAtSTk1ZlN1aUMxZnVFRkZURmowYzVfVzc0UGZ2aHJzT0pwZU90WHpTSllnY3l2aVJCTU0wMVA3T0p10gHiAUFVX3lxTE9GdGdiY3o5ckwtY0hpN3FpOEpRSHcxWHpVQ2ZfUi1pdHdnMXhNQWVkbzJpcjdCXzd4WEVpdTZNTlFCUEgyZFFTRnRGNmlvZkdxdHFST2dENzZhNTRmZ1lSSFVfaFFqZTNuVzlOeTFHbFdINHNnZUJKZm0zWjR3cDBMeTVSVl83WXFuNVBpU21SYkl2VXZvVlZscTZJTF9SWFc4ZWYtRHRkeUpVNTFwcnVoOXFNUnZQNkhKNWwtLXFfWC1hZHU0VU0xb016Z1hnR0oyTmFTOHVTbUw4Y3dURXllVlE?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
      "medio": "Gobierno y Congreso",
-     "titulo": "PP y Vox ultiman la toma del Congreso: control a grupos parlamentarios y una batalla por la Mesa",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZXEyaFFaa2VZS2s2QzQ5dkpGdVZXNWtSY1RyYnZ1Yzd1Sl8wYXFhOHQ1eWJ1bVpHSFRYc3U3c1NQR3AzZnZIRXQzYmxMMEFDeGhFeVg4dUJ0NlJMM3JOZUZhRVAtUHpMTGlhdng0ZmFibkdjaUVDQ1dneEZfZ29NbUFxLWc2Vm1rTzJiblFwcnc3a015M2tDdlNKS1hBX0kwSzZDMUpIdjQ1LUVLUmNYcy13MVNJV3RGdHVzNjM3V1pTWGVWUW5pcldqVzY?oc=5",
+     "titulo": "PP y Vox negocian la Mesa del Congreso y el pacto antes del 23-D",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMHlTa3pyaGgwdzExUGJRSGdsQUJ4YnJCQ1JaSmgydUhRS3R6QWFfdkQzYVlaa2ZkUERrM011UUhoZUxNZG9EUEs1TllvcnBiVG9Vd3FyVlV3QkVXVHc2cnIxWThpVjZ3dHdmVmk1UlhMNVVqbl9lV05lTjAtaWxYRVRyRVZqdjJLR0ZMbmgwYWZsWlllQnBTV1hXMjBWcmlHaVAtSTk1ZlN1aUMxZnVFRkZURmowYzVfVzc0UGZ2aHJzT0pwZU90WHpTSllnY3l2aVJCTU0wMVA3T0p10gHiAUFVX3lxTE9GdGdiY3o5ckwtY0hpN3FpOEpRSHcxWHpVQ2ZfUi1pdHdnMXhNQWVkbzJpcjdCXzd4WEVpdTZNTlFCUEgyZFFTRnRGNmlvZkdxdHFST2dENzZhNTRmZ1lSSFVfaFFqZTNuVzlOeTFHbFdINHNnZUJKZm0zWjR3cDBMeTVSVl83WXFuNVBpU21SYkl2VXZvVlZscTZJTF9SWFc4ZWYtRHRkeUpVNTFwcnVoOXFNUnZQNkhKNWwtLXFfWC1hZHU0VU0xb016Z1hnR0oyTmFTOHVTbUw4Y3dURXllVlE?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
-   "destacada": true,
+   "destacada": false,
    "denso": false,
-   "titulo_es": "PP y Vox negocian la configuración de la Mesa del Congreso y el control parlamentario",
-   "resumen": "Ambas formaciones políticas ultiman los términos del reparto de puestos en el órgano de gobierno de la Cámara Baja. Las conversaciones abarcan el funcionamiento de las comisiones y la gestión de la actividad de los distintos grupos parlamentarios.",
+   "titulo_es": "PP y Vox negocian la configuración de la Mesa del Congreso previa a su apertura",
+   "resumen": "Ambas formaciones intensifican los contactos para cerrar un acuerdo sobre el reparto de puestos en el órgano de gobierno de la Cámara Baja antes de la sesión de apertura. La negociación resulta clave para determinar el control de la tramitación de iniciativas parlamentarias en la nueva legislatura.",
    "con_modelo": true
   },
   {
-   "id": "espana27",
+   "id": "espana9",
+   "seccion": "espana",
+   "titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+   "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+   "medio": "Europa Press",
+   "nivel": "A",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261219125955_120.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Europa Press",
+     "titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+     "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+     "nivel": "A",
+     "resumen": "La sesión constitutiva del nuevo Congreso surgido de las elecciones generales del pasado 29 de noviembre estará dirigida el próximo miércoles por una Mesa de Edad presidida por el diputado de Vox por Castellón Alberto Asarta, general retirado de 75 años de eda"
+    },
+    {
+     "medio": "Europa Press Nacional",
+     "titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+     "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+     "nivel": "A",
+     "resumen": "La sesión constitutiva del nuevo Congreso surgido de las elecciones generales del pasado 29 de noviembre estará dirigida el próximo miércoles por una Mesa de Edad presidida por el diputado de Vox por Castellón Alberto Asarta, general retirado de 75 años de eda"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Un diputado de Vox encabezará la Mesa de Edad del Congreso en la sesión constitutiva",
+   "resumen": "La sesión que dará inicio a la legislatura estará presidida por el parlamentario de mayor edad de la Cámara, perteneciente a Vox, asistido por los dos diputados más jóvenes, representantes de PSOE y Vox. Este órgano provisional conducirá la votación de la Mesa definitiva del Congreso.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana29",
    "seccion": "espana",
    "titulo": "La Moncloa entrega al PP y Vox la documentación del traspaso con una excepción: el CNI",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYXU0ZVYyc3lZWkxzWjhPUWlEc0I4RWtIcmduekVRVlVpdnpmYU94QUVmWXlQUjZvM043R0UxOEZOZmw0MlR1R3FyNzdFaXZ6NmtkeHBoVFJvQlVBMVBIREZqMGNYR0o1NUpMOHhUc295RFU1SmZRZFdqNXNtOE83ODBCYVBlNmxxNThzODNzNU5YRmtfdmpra29lTjl3SWFnVGtqZ0xZeThfYU9TYzZVbnFDT3JiN0lfSGVBNNIBwgFBVV95cUxPRk5fbFp4MWZQcVdxQ2NxUnV1dFhrVkx1V213MDdCTDcxSWFuTEVmQVBUc3RqejV2R3NqMG1UUzlyVWM1WkNqTWtrSEZmZmxDcnpCQ09wMDA3VWpPOExicmk0djktc2JPVXpfYUlGODVFNzI5RDJ6bXU5RXB6NzFqdnVGck5jaDgwY1N4VHAzSmpSY00zNE9qQTQ5R3lnRmxlUVJ6S2ZqMTBibDVEZ04wYWxGVy1GTmU2V3F2UGQzWUhWQQ?oc=5",
@@ -706,180 +783,77 @@
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "Moncloa facilita la documentación de traspaso de poderes excluyendo al CNI",
-   "resumen": "El Ejecutivo en funciones comenzó a entregar los informes y expedientes ministeriales a los representantes de PP y Vox. La documentación relativa a los servicios de inteligencia y seguridad nacional ha quedado reservada fuera del protocolo general.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana1",
-   "seccion": "espana",
-   "titulo": "Así funciona la Fiscalía Europea que investiga a Vox - EFE",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jbFh0NW9QV0FIS0NNVjR5SGJ3SWxMam5pNGFMT2RjVHZKbG1NVkQyU2dzWU50LVRCQzZJSEt3aDZ5NG9vWlhqSGNlMUd5WVlaX3BxYVF5aG9vLUZwRXFjX0tFYnlkd0kyZFIxckhNY0xwQXRIcXdheGJB?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "Así funciona la Fiscalía Europea que investiga a Vox - EFE",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jbFh0NW9QV0FIS0NNVjR5SGJ3SWxMam5pNGFMT2RjVHZKbG1NVkQyU2dzWU50LVRCQzZJSEt3aDZ5NG9vWlhqSGNlMUd5WVlaX3BxYVF5aG9vLUZwRXFjX0tFYnlkd0kyZFIxckhNY0xwQXRIcXdheGJB?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Google News · política",
-     "titulo": "La Fiscalía Europea investiga a un nuevo diputado de Vox por Cádiz y a dos exasesoras por los contratos europeos",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWo5dlFsSjcxZ0w1OVVnd1Bhb2c2WDNVNVQtaUtucGtiY0NORm5LSlJfd0F4cU9wcjZyT2hxZnZXS2RZNU1mYWE4djdjamYzZ2ZHTFdqMUl5NFBMQjhwTkp6R2RsNS1QbDQyUUV6clkwYXhyVjV5MnZISElEUTNuR28yaHpXdFItcXFoUmZ2V0JKMWYtM2dvM0Q5cFpXam9NZWYzeDM5ZFNFMnJPRVlZbTdPdzg2UWFubFZrelpvX2cyVkVWWkJpSWEzdGt4YWIzSVdjU3htd2FNejljSzZpaU00UlB5VXZoMG5uZUI1d0tqWFdkeVRJ0gH8AUFVX3lxTE1QTUIzNFpobVNIMzJBaS1OS1FqTXZRN01tOEZFSF9QVzZVejdma1BlRWRINi1tNkpkSFpxSW9wZjJ3c0liS2dCZXZhZDhQMURMcXlyS3Z4VktiaHJ2dTBMZnM0c1N1eFpYbHk2RnBFbm01NU1panlpZ3E0V0g0cFp4cUVCSllpSkhNV25NRHg4RlVYYlg0Y1lPa0puVnFJSzdveEJQSkxTckVFX1dTSHJhbzVNMXlKRW5QOUlHM05mdmtBMVRGZ01wRW5xdGYxbHhkbVdQbVZXd190dG1pSTdlS2ppX0lmQ0pVSGNWdDdCZFNibG81ekZMM3hNbw?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "Gobierno y Congreso",
-     "titulo": "Fiscalía Europea amplía la investigación sobre Vox a nuevo diputado por Cádiz",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcGZGZHh2dl9mcjF2aTc1Yk03RjFMbzh2ZUl5N1BvZVhueXc5M2IwdFF0N1ExZ0MxWlpFVFVNVTBMMERoTnhHdWpicnZhQzBvbWJwUUxSbG1TaHhtNml4d2pWc0xzUDlPV29xNXd6dTlxRl83azFmVlp6b3VhcmJxcHI0LXl5ZExqeWV2R3psMTMxRXY1emhKMTZHLUdIeDBfOThVRUFiSEpLYW91dDV5VmVhZTZ5TXk0cmljMVp4N2JUUlMxakhkOVNFTUpzUlB2bEJzYdIB2gFBVV95cUxNcUQxUGR3WHJkbEkyUUR2QUZ0VEZMOU5GMklsVmhWRHVoUFEyMkFJQ09mMFFoUzkxVl9fSWUwdndyVGxIa3JVY005bFdHVjhobkpTNldFaVhVRDhSZHlSbmFpOGtrQmNDTHZ4WE83VklRMVRJV0NrSVhQZVZYLVFrYndiRlJteldDUGZwR3VhaDdvTVIxaV9wMG5NNzNrSWFoZjExc3dib2w5blhvN01TaDhVTU11c1UtU1R5YUdVblRBVUswNmxXM19UQUVyNW9Pbm5HTDVIZGl5dw?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "La Fiscalía Europea investiga la gestión de fondos comunitarios vinculados a Vox",
-   "resumen": "El órgano judicial de la Unión Europea abrió diligencias para esclarecer si existió un desvío irregular de partidas económicas asignadas al grupo parlamentario. El procedimiento de comprobación documental se prolongará durante los próximos meses.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana6",
-   "seccion": "espana",
-   "titulo": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Google News · inmigración",
-     "titulo": "El Gobierno prorrogará el lunes la moratoria contable y estudiará el escudo social - EFE",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd3AxdW9lRVprQTJsRmtOUjllSDlBanlTeGFRVG1jV2lXZzc3SVpENmt1aEhmYXdaazA5SXRTa1NnQWNQUWdjNGVyZGhmeFlPMXFSckI2Z2hhV19kM3d4ZjhaNXBha0NDRDNrX1lmN2E4dXNnakFMdVhEZzQ5d09yWm5qZXdnTkxrY1lBcS1SSjZmNDVtVVJ5WjBkV0ltQQ?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
    "denso": true,
-   "titulo_es": "El Gobierno prorroga la moratoria contable y evalúa el mantenimiento del escudo social",
-   "resumen": "El Consejo de Ministros tramitará la continuidad de las medidas de flexibilización contable para empresas en dificultades. Asimismo, el gabinete analiza la vigencia de los decretos extraordinarios destinados a la protección económica y energética de los hogares vulnerables.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana12",
-   "seccion": "espana",
-   "titulo": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\"",
-   "url": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
-   "medio": "elDiario.es",
-   "nivel": "B",
-   "img": "https://static.eldiario.es/clip/024bb0e0-ca8b-45be-a2e8-5828e9debfa2_16-9-discover-aspect-ratio_default_0_x989y258.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "elDiario.es",
-     "titulo": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\"",
-     "url": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
-     "nivel": "B",
-     "resumen": "El president de la Generalitat advierte de que, en caso contrario, su Ejecutivo actuará con firmeza para defender las instituciones de autogobierno Hemeroteca - Las pruebas de Educación en Catalunya constatan las dificultades en comprensión lectora del alumnad"
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSktoWFltYzhZNHFJUjFlSjN4TkktRTJWNDA0dl9acGZIMnFZOWVlSDZHQmpyUGdvZkgzYzAzR01aR2Ztb2hYUWRQMnZyQWxtU24xRDZYTUFzNnRQZ1MwYm12VVhFbWdJaFdlZG5LSzYwU2Q1UlpyYVU3Y1BjNlVtTzR4X0pDeTg5ZzJfYndIQUpSSEpvbDVOM0dZbm1TRnViWEoyRERETGh0ZTRaNGNyWmhWTkRrTjczNlhPNlp5Z9IBxAFBVV95cUxQRFgzdXFydmw0NVlsRGZUTlpOZmZuZTl2SURLTHl6NHRBTHFtN3BkZWhwQ1RLV05tX29WcmNmd1p1Y1FPSDhoVnhyLWxXdV9vaXRVQy1FOEFHVEZ4cVBoZFJzeVo2NVhGZlF0OUFlZ3JhZnp0azVscHNPTVFoY2lKVkEzbWh3eHlMZmh1elRja29GZ29kVk9BYk1ONDFrRWV5QVFTd045ZllHQUdNUVpiNTdBdlRxX0VrVmtrWDl6VDZMQTFx?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Salvador Illa supedita la colaboración institucional al respeto al autogobierno catalán",
-   "resumen": "El presidente de la Generalitat afirmó que mantendrá una vía de trabajo con el próximo Gobierno central siempre que se reconozcan las competencias autonómicas. Advirtió de que, de vulnerarse dicho marco, defenderá las instituciones catalanas con firmeza.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana24",
-   "seccion": "espana",
-   "titulo": "Junts, tras la renuncia de Puigdemont a ser diputado del Parlament: ¿Y ahora qué?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHl6Y0daVC1MVmZjTENOTlptU0Y4eG5BOXJ4bFpOM3RzakV4MHJhakx0MVkzX0Q3NDdoQVZkX0pEZGxucHR3NVNyYV9rZ1AtTk55b1dRQUh0UlJSaGppdGdrRWNBVUlMaVluNXJ2bzhzQTN3R2xaa0dpWFMtU2pWRlBJd3ZickQtX0YzblZrNzFKMFRMclBnWFpSQ205czVn0gGmAUFVX3lxTE9oZ1RnVXdnNHQyVEllWjZJektMQWlSYjFvQW1sc29ZWE9HUUJ4X2ZuNkhJT3ozR19IdHh1aFd2M2lZSThIQnYwWnFtRW1qWGpaeF9EUURIOEtFQnJwU2R3c1JYSGhlMDZ6T2lRZmNiNzdKY3BrSmVSeWFnMEItaXJ5WTFNQWF3azl5UGNRSjdaWmE1ekg1ck1KYmJ1aDFqTE50eDFSLVE?oc=5",
-   "medio": "La Vanguardia",
-   "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Google News · política",
-     "titulo": "A3 Noticias 1 (18-12-26) Carles Puigdemont renuncia a su escaño en el Parlament de Cataluña",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOUdGZHhWckxaVjByMzVzVWs4YWZxV2NrbXBnYWlweDJKeXBpdHhQa2RONUY2UEtTUGlyN0JSMjRTMTZXdUMycEhmcklRYnBQTDMzcUdqNjZSU053c2tTekRZVTNXdUoyRy0tN1dMbklkaFVyS0xzUzc5ZXdJZXFrUnA4b09MeGZabWpkUzBtNkMxMmVkYldpZmMyWW1aZmNKOEJ1Ni13WEhVaW95TDFtaXRNZjV3cXA2UjdPZW5xNVhqWnVjWHZDZVBPcUxpZWNFTTUyMGtJM21uc0M1M2dpTGMyQ0tZNEVLajlVRUFQenpOaXdJRlZvXy1VMml2R1VBWVE?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "La Vanguardia",
-     "titulo": "Junts, tras la renuncia de Puigdemont a ser diputado del Parlament: ¿Y ahora qué?",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHl6Y0daVC1MVmZjTENOTlptU0Y4eG5BOXJ4bFpOM3RzakV4MHJhakx0MVkzX0Q3NDdoQVZkX0pEZGxucHR3NVNyYV9rZ1AtTk55b1dRQUh0UlJSaGppdGdrRWNBVUlMaVluNXJ2bzhzQTN3R2xaa0dpWFMtU2pWRlBJd3ZickQtX0YzblZrNzFKMFRMclBnWFpSQ205czVn0gGmAUFVX3lxTE9oZ1RnVXdnNHQyVEllWjZJektMQWlSYjFvQW1sc29ZWE9HUUJ4X2ZuNkhJT3ozR19IdHh1aFd2M2lZSThIQnYwWnFtRW1qWGpaeF9EUURIOEtFQnJwU2R3c1JYSGhlMDZ6T2lRZmNiNzdKY3BrSmVSeWFnMEItaXJ5WTFNQWF3azl5UGNRSjdaWmE1ekg1ck1KYmJ1aDFqTE50eDFSLVE?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Junts reorganiza su estrategia tras renunciar Carles Puigdemont al acta de diputado",
-   "resumen": "La formación independentista evalúa su hoja de ruta parlamentaria tras confirmarse la renuncia del expresidente a su escaño en el Parlament de Cataluña. La decisión altera los equilibrios internos del partido de cara a las próximas dinámicas de la cámara autonómica.",
+   "titulo_es": "Moncloa traslada la información del traspaso a PP y Vox con la salvedad del CNI",
+   "resumen": "El Ejecutivo en funciones ha comenzado la entrega de los informes de gestión de los distintos ministerios a los equipos entrantes. Los expedientes y materiales relativos a los servicios de inteligencia han quedado excluidos de este intercambio preliminar.",
    "con_modelo": true
   },
   {
    "id": "espana28",
    "seccion": "espana",
-   "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
-   "medio": "Google News · inmigración",
+   "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+   "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+   "medio": "ABC",
    "nivel": "B",
-   "img": "",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "Google News · inmigración",
-     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+     "medio": "El Mundo",
+     "titulo": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
      "nivel": "B",
-     "resumen": ""
+     "resumen": "Alfonso Carreto, elegido diputado por Cádiz para la nueva legislatura y ex asesor del partido en Europa, es una de las personas cuya contratación se estudia Leer"
     },
     {
-     "medio": "Google News · política",
-     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
+     "medio": "ABC",
+     "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+     "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
      "nivel": "B",
-     "resumen": ""
+     "resumen": "El procedimiento que acaba de iniciar la Fiscalía Europea para despejar si Vox pudo desviar fondos comunitarios destinados a la actividad del grupo en el Parlamento Europeo a otros menesteres relacionados con el partido, lo que implicaría haber incurrido en de"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "España prepara un replanteamiento de su modelo migratorio en sintonía con la UE",
-   "resumen": "Los análisis ministeriales apuntan a una revisión de los cauces de entrada y permisos de trabajo para alinearse con los nuevos pactos comunitarios. Las medidas buscan redefinir el posicionamiento exterior del país y los controles en frontera.",
+   "titulo_es": "La Fiscalía Europea mantendrá bajo investigación las cuentas de Vox al menos tres meses",
+   "resumen": "El órgano comunitario prosigue con las pesquisas para determinar si el partido desvió subvenciones del Parlamento Europeo a actividades internas en España. El procedimiento se prolongará para revisar la trazabilidad de los fondos asignados a su delegación de Estrasburgo.",
    "con_modelo": true
   },
   {
-   "id": "espana11",
+   "id": "espana27",
+   "seccion": "espana",
+   "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
+   "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+   "medio": "El País",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/6X3TQQOARJEOZKXB3AVNRRUGKU.jpg?auth=b0820c9d98cf0bcfcf3a9fd403fa35893d38838ebf738e892054bf06b712ada5",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El País",
+     "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
+     "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+     "nivel": "B",
+     "resumen": "Un estudio de UGT revela que arrendar un piso de 60 metros cuadrados supera ampliamente el esfuerzo máximo recomendado y puede consumir toda la nómina en algunas ciudades"
+    },
+    {
+     "medio": "Cinco Días",
+     "titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
+     "url": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+     "nivel": "B",
+     "resumen": "Un estudio de UGT revela que arrendar un piso de 60 metros cuadrados supera ampliamente el esfuerzo máximo recomendado y puede consumir toda la nómina en algunas ciudades"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "El pago del alquiler supera el 40% del sueldo en nueve de cada diez convenios colectivos",
+   "resumen": "Un informe de UGT alerta de que arrendar una vivienda media de 60 metros cuadrados desborda holgadamente los límites recomendados de esfuerzo financiero sobre las nóminas. En diversas capitales, la renta mensual llega a absorber la totalidad del sueldo base pactado.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana2",
    "seccion": "espana",
    "titulo": "Llegan a El Hierro dos cayucos con 296 inmigrantes, entre ellos 31 menores",
    "url": "https://www.20minutos.es/canarias/llegan-hierro-dos-cayucos-con-296-inmigrantes-entre-ellos-31-menores_7075703_0.html",
@@ -902,31 +876,38 @@
      "url": "https://www.20minutos.es/canarias/llegan-hierro-dos-cayucos-con-296-inmigrantes-entre-ellos-31-menores_7075703_0.html",
      "nivel": "B",
      "resumen": "Las embarcaciones partieron de Gambia y Senegal y navegaron entre seis y ocho días. Los sanitarios atendieron a dos embarazadas y a otros dos migrantes con lesiones."
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Llegan a El Hierro dos cayucos con 296 migrantes, entre ellos 31 menores y dos embarazadas",
+     "url": "https://www.lavanguardia.com/vida/20261219/11712837/llegan-hierro-dos-cayucos-295-migrantes-bordo.html",
+     "nivel": "B",
+     "resumen": "Las embarcaciones fueron localizadas a siete y treces millas de la costa y habían partido de Gambia y Senegal"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Cerca de 300 personas llegan a El Hierro a bordo de dos cayucos",
-   "resumen": "Dos embarcaciones procedentes de Gambia y Senegal arribaron a las costas de El Hierro con 296 personas a bordo, incluyendo a 31 menores. Los servicios sanitarios tuvieron que atender a dos mujeres gestantes y a varios ocupantes con lesiones.",
+   "titulo_es": "Llegan a El Hierro dos cayucos con 296 personas procedentes de Senegal y Gambia",
+   "resumen": "Las embarcaciones alcanzaron puerto tras jornadas de travesía en alta mar con 31 menores a bordo. Los servicios sanitarios prestaron asistencia a su llegada a dos mujeres embarazadas y a dos ocupantes con lesiones de consideración.",
    "con_modelo": true
   },
   {
-   "id": "espana8",
+   "id": "espana10",
    "seccion": "espana",
    "titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQemNMQ3M1M3hUNGt2OS1HMkl2UGhpVFBSN05XRlNjM0xmd3VRWWdKLVlaQjU2TS1YY2d2MUt0YXBUN0NtSTZuSlI0QmRCeVdCbDhJMU5LSmNQYnJIZ1NEc191bUpGMC1sSV9DczA5MEc4bXNtZlVxcTVpU1N4cmJnYlNvejdOZmd2Q2NYV2hEaWhtWlNVM1lhNEZRMnk4aC13U01pUnhxdGFHOWFoYjgtcS1qTnBzZWViajB4NF9xUWNEVFZNaTBUYkpMbDI1WWVwS0dzMEhQSHhJVG41dlhESkk3amU1VTVfWUthZnNEd0xSR0NEUUdaWmdWeU52d1RB?oc=5",
+   "url": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
    "medio": "Europa Press",
    "nivel": "A",
-   "img": "",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261219124426_120.jpg",
    "fiab": "confirmada",
    "alarma": 2,
    "versiones": [
     {
      "medio": "Europa Press",
      "titulo": "Sánchez pide prudencia por el temporal marítimo ante el aviso rojo en Galicia, Asturias, Cantabria y Euskadi",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQemNMQ3M1M3hUNGt2OS1HMkl2UGhpVFBSN05XRlNjM0xmd3VRWWdKLVlaQjU2TS1YY2d2MUt0YXBUN0NtSTZuSlI0QmRCeVdCbDhJMU5LSmNQYnJIZ1NEc191bUpGMC1sSV9DczA5MEc4bXNtZlVxcTVpU1N4cmJnYlNvejdOZmd2Q2NYV2hEaWhtWlNVM1lhNEZRMnk4aC13U01pUnhxdGFHOWFoYjgtcS1qTnBzZWViajB4NF9xUWNEVFZNaTBUYkpMbDI1WWVwS0dzMEhQSHhJVG41dlhESkk3amU1VTVfWUthZnNEd0xSR0NEUUdaWmdWeU52d1RB?oc=5",
+     "url": "https://www.europapress.es/sociedad/medio-ambiente-00647/noticia-sanchez-pide-prudencia-temporal-maritimo-aviso-rojo-galicia-asturias-cantabria-euskadi-20261219124426.html",
      "nivel": "A",
-     "resumen": ""
+     "resumen": "El presidente del Gobierno en funciones, Pedro Sánchez, ha pedido este sábado prudencia ante los avisos rojos por el temporal marítimo que afecta a Galicia, Asturias, Cantabria y Euskadi."
     },
     {
      "medio": "elDiario.es",
@@ -938,30 +919,115 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Aviso rojo por fuerte temporal marítimo en el litoral cantábrico y Galicia",
-   "resumen": "Las autoridades meteorológicas activaron la alerta de nivel máximo por oleaje extremo y viento en las costas del norte peninsular. Desde el Gobierno central se ha solicitado extremar la precaución en zonas portuarias y paseos marítimos.",
+   "titulo_es": "Aviso rojo por temporal marítimo con olas de 12 metros en la cornisa cantábrica",
+   "resumen": "La borrasca Diane ha provocado alertas de nivel máximo en las costas de Galicia, Asturias, Cantabria y el País Vasco debido a rachas muy fuertes de viento y mar combinada. Desde el Ejecutivo se ha pedido a la población extremar la precaución en zonas próximas al litoral.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana3",
+   "seccion": "espana",
+   "titulo": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\"",
+   "url": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
+   "medio": "elDiario.es",
+   "nivel": "B",
+   "img": "https://static.eldiario.es/clip/024bb0e0-ca8b-45be-a2e8-5828e9debfa2_16-9-discover-aspect-ratio_default_0_x989y258.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "elDiario.es",
+     "titulo": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si \"respeta a Catalunya\"",
+     "url": "https://www.eldiario.es/catalunya/illa-muestra-dispuesto-colaborar-futuro-gobierno-feijoo-si-respeta-catalunya_1_13748590.html",
+     "nivel": "B",
+     "resumen": "El president de la Generalitat advierte de que, en caso contrario, su Ejecutivo actuará con firmeza para defender las instituciones de autogobierno Hemeroteca - Las pruebas de Educación en Catalunya constatan las dificultades en comprensión lectora del alumnad"
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
+     "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+     "nivel": "B",
+     "resumen": "El president de la Generalitat advierte a su vez que, si no se da esa condición, actuará “con firmeza para defender el autogobierno”"
+    },
+    {
+     "medio": "La Vanguardia Política",
+     "titulo": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
+     "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+     "nivel": "B",
+     "resumen": "El president de la Generalitat advierte a su vez que, si no se da esa condición, actuará “con firmeza para defender el autogobierno”"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Illa supedita la colaboración de la Generalitat con Feijóo al respeto al autogobierno",
+   "resumen": "El president catalán ha manifestado su disposición a trabajar institucionalmente con el nuevo Gobierno central si se garantiza la autonomía de las instituciones catalanas. De no ser así, advirtió de que su gabinete responderá con firmeza defensiva.",
    "con_modelo": true
   },
   {
    "id": "espana5",
    "seccion": "espana",
+   "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y Presupuestos",
+   "url": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html",
+   "medio": "20minutos",
+   "nivel": "B",
+   "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/14/6b201bd66b5702-29801048.jpeg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Europa Press",
+     "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y PGE",
+     "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
+     "nivel": "A",
+     "resumen": "Los mandatarios autonómicos ya han ido desgranando sus peticiones al próximo Gobierno central que previsiblemente dirigirá el líder del PP, Alberto Núñez Feijóo, con una lista de deseos en la que destacan la reforma de la financiación autonómica, la aprobación"
+    },
+    {
+     "medio": "Europa Press Nacional",
+     "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y PGE",
+     "url": "https://www.europapress.es/nacional/noticia-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-lista-deseos-reforma-financiacion-pge-20261219111651.html",
+     "nivel": "A",
+     "resumen": "Los mandatarios autonómicos ya han ido desgranando sus peticiones al próximo Gobierno central que previsiblemente dirigirá el líder del PP, Alberto Núñez Feijóo, con una lista de deseos en la que destacan la reforma de la financiación autonómica, la aprobación"
+    },
+    {
+     "medio": "20minutos",
+     "titulo": "Los presidentes autonómicos ya ponen deberes a Feijóo y conforman su 'lista de deseos': reforma de la financiación y Presupuestos",
+     "url": "https://www.20minutos.es/nacional/los-presidentes-autonomicos-ya-ponen-deberes-feijoo-conforman-su-lista-deseos-reforma-financiacion-pge_7075651_0.html",
+     "nivel": "B",
+     "resumen": "Los líderes prometen la misma \"firmeza\" que con Pedro Sánchez y también apuntan a las infraestructuras."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Los presidentes autonómicos exigen a Feijóo reformar el modelo de financiación",
+   "resumen": "Los dirigentes regionales han trasladado a la dirección del Partido Popular sus demandas prioritarias para la legislatura entrante, centradas en el reparto de recursos y las inversiones estatales en infraestructuras. Reclaman el compromiso de abordar de inmediato un nuevo marco fiscal.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana1",
+   "seccion": "espana",
    "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVNZemlLZDRTc0JvWXpDODFQYlhYWEctcW9ZWGVTTkY0ZFBWNjE3Z25pTFE3Y3lSWDY2OGdwY2xPUEktLWZuNWY2VllpR2dERjNObXpJLXJzWUhtUVFMeV9iRUxseF9vM1FJTmoxcVp4blBEejZRTDNXajFJOGh4dm1BbDctQkdLa1JaNlg2YVljbHdDeG05NTItUVVYSUhBTU5LbzkxSllFZXV3a240WVhwb2Z3RHpPX2wwblpGckZiWTFuSW1RVk5NajIxZ0p4X2ExQTRaRlcyb0dUSExRRGt0ZGhPNzZXTmc?oc=5",
+   "url": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
    "medio": "Europa Press",
    "nivel": "A",
-   "img": "",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261219141336_120.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
      "medio": "Europa Press",
      "titulo": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOVNZemlLZDRTc0JvWXpDODFQYlhYWEctcW9ZWGVTTkY0ZFBWNjE3Z25pTFE3Y3lSWDY2OGdwY2xPUEktLWZuNWY2VllpR2dERjNObXpJLXJzWUhtUVFMeV9iRUxseF9vM1FJTmoxcVp4blBEejZRTDNXajFJOGh4dm1BbDctQkdLa1JaNlg2YVljbHdDeG05NTItUVVYSUhBTU5LbzkxSllFZXV3a240WVhwb2Z3RHpPX2wwblpGckZiWTFuSW1RVk5NajIxZ0p4X2ExQTRaRlcyb0dUSExRRGt0ZGhPNzZXTmc?oc=5",
+     "url": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
      "nivel": "A",
-     "resumen": ""
+     "resumen": "La compañía de transporte y paquetería GLS Spain ha sufrido un ciberataque que ha provocado la extracción de datos personales de algunos de sus proveedores y destinatarios de envíos, entre ellos nombres y apellidos, direcciones postales, correos electrónicos y"
     },
     {
      "medio": "El País",
+     "titulo": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+     "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+     "nivel": "B",
+     "resumen": "La empresa de logística ha comunicado la brecha a Protección de Datos y pide a sus clientes que desconfíen de mensajes que soliciten dinero o datos personales"
+    },
+    {
+     "medio": "Cinco Días",
      "titulo": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
      "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
      "nivel": "B",
@@ -970,12 +1036,12 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Un ciberataque a la compañía de mensajería GLS compromete datos de usuarios",
-   "resumen": "La empresa de logística reconoció una brecha de seguridad informática que expuso información de carácter personal de clientes y proveedores. Los equipos técnicos trabajan en determinar el alcance de la intrusión e implementar medidas de contención.",
+   "titulo_es": "Un ciberataque a la compañía GLS expone datos personales de clientes y proveedores",
+   "resumen": "La empresa de transporte urgente GLS Spain notificó un incidente de seguridad que conllevó la extracción ilícita de información privada de usuarios y colaboradores. Entre los datos comprometidos se encuentran nombres, direcciones de envío y detalles de expedición.",
    "con_modelo": true
   },
   {
-   "id": "espana2",
+   "id": "espana0",
    "seccion": "espana",
    "titulo": "El papa León XIV recibe en audiencia privada en el Vaticano a Juan Carlos I",
    "url": "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html",
@@ -1005,48 +1071,119 @@
      "url": "https://www.20minutos.es/internacional/papa-leon-xiv-recibe-audiencia-privada-vaticano-juan-carlos-i_7075708_0.html",
      "nivel": "B",
      "resumen": "La reunión, de la que no se han difundido imágenes, ha sido la primera de Juan Carlos I con un papa tras su abdicación en 2014."
+    },
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Juan Carlos I se reúne con León XIV en una audiencia privada en el Vaticano",
+     "url": "https://www.lavanguardia.com/gente/20261219/11712764/juan-carlos-i-reune-leon-xiv-audiencia-privada-vaticano.html",
+     "nivel": "B",
+     "resumen": "La visita del rey emérito a Roma coincide con el debate sobre su posible regreso a España"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El rey emérito Juan Carlos I mantiene una audiencia privada en el Vaticano",
-   "resumen": "El papa recibió al monarca emérito en un encuentro privado en la Santa Sede sin cobertura gráfica oficial. Supone la primera cita de este tipo entre Juan Carlos I y la máxima autoridad papal desde su abdicación.",
+   "titulo_es": "El papa recibe en audiencia privada a Juan Carlos I en el Vaticano",
+   "resumen": "El pontífice mantuvo una reunión reservada con el rey emérito, de la que no se han difundido fotografías oficiales. Constituye el primer encuentro privado de Juan Carlos I con un papa desde su abdicación en 2014.",
    "con_modelo": true
   },
   {
-   "id": "espana15",
-   "seccion": "espana",
-   "titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-   "url": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
-   "medio": "20minutos",
+   "id": "canarias4",
+   "seccion": "canarias",
+   "titulo": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTd3VzBlaWNiMzJfT1FsNXo0dFp0eFRFWlZpQlZqRHNNTlBKRmtPMjVwemQ5RFhsUUpkcnR4WFhxZ09UeFpEU2V5Z2N3STV3SW5Yb2xxVVpubjYyMlE4Q2hRbXlLaWtScEJON1BHYS1NX0d6aFdPNzFYVXZrc0o2WmJPa0w2NlVTT2NxRVVYLUFxMmRES3E3VzZyYXUwNE5oRWlpY2ZjUQ?oc=5",
+   "medio": "Google News · Canarias política",
    "nivel": "B",
-   "img": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22aff5e12161-98430193.jpeg",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "Europa Press",
-     "titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV1ZkaWp5ZzBpZmMzNG8xbXJrdi1KYnBsOTlxYWt0b3hWdWU1M3Y3ZXdzNkUtYjRlNDZrNE4tbzVnVkF3Njh4bUJLRUtjeHUxd3JwQXItdVRId3BqVzZ0Z3drLURHc3hnblhwREN5c0FVWVI0ZWVJRkk5UllySHpvcnBVM2dpRmVrQ1FTTmExQVJraFp0RVIxLUlBd1NHbG5hcWdIdFRhN29GS2tpNkpkTm5VZFkxSWM3a1JpSjU1QWt4enFYUFlqbndrTUo1cjhDRFpLTnVKTVlGcUFSY1Fra3hzQ3I3N1NqcFhqQ0FjMC1rZw?oc=5",
+     "medio": "Google News · Canarias política",
+     "titulo": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTd3VzBlaWNiMzJfT1FsNXo0dFp0eFRFWlZpQlZqRHNNTlBKRmtPMjVwemQ5RFhsUUpkcnR4WFhxZ09UeFpEU2V5Z2N3STV3SW5Yb2xxVVpubjYyMlE4Q2hRbXlLaWtScEJON1BHYS1NX0d6aFdPNzFYVXZrc0o2WmJPa0w2NlVTT2NxRVVYLUFxMmRES3E3VzZyYXUwNE5oRWlpY2ZjUQ?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    },
+    {
+     "medio": "Gobierno de Canarias",
+     "titulo": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTd3VzBlaWNiMzJfT1FsNXo0dFp0eFRFWlZpQlZqRHNNTlBKRmtPMjVwemQ5RFhsUUpkcnR4WFhxZ09UeFpEU2V5Z2N3STV3SW5Yb2xxVVpubjYyMlE4Q2hRbXlLaWtScEJON1BHYS1NX0d6aFdPNzFYVXZrc0o2WmJPa0w2NlVTT2NxRVVYLUFxMmRES3E3VzZyYXUwNE5oRWlpY2ZjUQ?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "ASG pide a Clavijo aclarar la defensa de los fondos europeos para Canarias",
+   "resumen": "Agrupación Socialista Gomera ha interpelado al presidente autonómico sobre la posición del Gobierno estatal en la Unión Europea. La formación reclama asegurar el mantenimiento de las partidas específicas para las Regiones Ultraperiféricas.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias2",
+   "seccion": "canarias",
+   "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
      "nivel": "A",
      "resumen": ""
     },
     {
-     "medio": "20minutos",
-     "titulo": "Los desafíos del futuro Gobierno en defensa más allá del 5%: ciberseguridad y una Directiva de Seguridad Nacional",
-     "url": "https://www.20minutos.es/nacional/los-desafios-futuro-gobierno-defensa-mas-alla-5-ciberseguridad-una-directiva-seguridad-nacional_7075669_0.html",
+     "medio": "Google News · Canarias actualidad",
+     "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
      "nivel": "B",
-     "resumen": "Desde el Real Instituto Elcano plantean revisar las distintas estrategias en la materia y ahondar en la disuasión para la defensa de Ceuta."
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Gran Canaria refuerza el control y vigilancia ambiental en Maspalomas",
+   "resumen": "El Cabildo insular ha desplegado nuevas medidas para proteger el espacio natural de las Dunas de Maspalomas. La iniciativa busca frenar el deterioro del ecosistema dunar mediante mayor presencia inspectora.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias3",
+   "seccion": "canarias",
+   "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "Diario de Avisos",
+     "titulo": "Santa Cruz habilita 20 plazas adicionales para personas sin hogar ante la llegada del invierno",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-plazas-personas-sin-hogar-invierno/",
+     "nivel": "B",
+     "resumen": "El dispositivo de invierno permanecerá activo hasta marzo y elevará a 136 las plazas del Centro Municipal de Acogida"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Expertos en defensa señalan la ciberseguridad y Ceuta como retos para el próximo Ejecutivo",
-   "resumen": "Un informe de análisis estratégico plantea actualizar las directivas de seguridad nacional para reforzar la protección de Ceuta e infraestructuras clave. El documento insiste en atender las amenazas cibernéticas más allá de las metas de gasto presupuestario.",
+   "titulo_es": "Santa Cruz de Tenerife activa el plan invernal para personas sin hogar",
+   "resumen": "El consistorio tinerfeño ha puesto en marcha los protocolos de acogida y atención básica ante la bajada de temperaturas. El dispositivo incluye refuerzo de plazas de pernocta y seguimiento social en la calle.",
    "con_modelo": true
   },
   {
-   "id": "canarias0",
+   "id": "canarias1",
    "seccion": "canarias",
    "titulo": "Fallece un matrimonio en un accidente de tráfico en Tijarafe",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGc1LXJLNHU2N0I4NzdEdEl0NmRIeXNrT2NaZXV4NElvLVoxYjFKS1Z6ZkM3SVJ2aFFjbWZvUUpCUkQwRnlOd3d6SGZGdnBXNlUwckhGOEJuUG5iZW1IR2x2WVpJZEczVjBtMWhhNG4xYl9TaWxZUDMxN0owc2JnUjF6UUNlM3ZwcmZIUFZ4am9LcEFqMmxZNzE3WGU5eVNHUkVrVzBFUFpTRjA?oc=5",
@@ -1079,209 +1216,70 @@
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "Fallece un matrimonio en un accidente de tráfico en Tijarafe",
-   "resumen": "Un accidente de circulación registrado en el municipio de Tijarafe se ha cobrado la vida de dos personas, un matrimonio. Los servicios de emergencia acudieron al lugar de la colisión.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias14",
-   "seccion": "canarias",
-   "titulo": "La Guardia Civil precinta casi 500 jamones y paletas en plena campaña de Navidad",
-   "url": "https://diariodeavisos.elespanol.com/2026/12/guardia-civil-jamones-paletas-navidad/",
-   "medio": "Diario de Avisos",
-   "nivel": "B",
-   "img": "https://cdn.diariodeavisos.com/wp-content/uploads/2026/12/EuropaPress_8042132_imagen_300_jamones_189_paletas_precintadas_falta_trazabilidad.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "Diario de Avisos",
-     "titulo": "La Guardia Civil precinta casi 500 jamones y paletas en plena campaña de Navidad",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/guardia-civil-jamones-paletas-navidad/",
-     "nivel": "B",
-     "resumen": "Los informes sanitarios han determinado que los productos suponían un grave riesgo para la salud pública y la operación se ha saldado con tres detenidos"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Precintados 500 jamones en Canarias por riesgo para la salud pública",
-   "resumen": "La Guardia Civil ha precintado casi 500 jamones y paletas durante la campaña navideña tras detectar riesgos sanitarios graves. La operación policial se ha saldado con tres personas detenidas.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias15",
-   "seccion": "canarias",
-   "titulo": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTd3VzBlaWNiMzJfT1FsNXo0dFp0eFRFWlZpQlZqRHNNTlBKRmtPMjVwemQ5RFhsUUpkcnR4WFhxZ09UeFpEU2V5Z2N3STV3SW5Yb2xxVVpubjYyMlE4Q2hRbXlLaWtScEJON1BHYS1NX0d6aFdPNzFYVXZrc0o2WmJPa0w2NlVTT2NxRVVYLUFxMmRES3E3VzZyYXUwNE5oRWlpY2ZjUQ?oc=5",
-   "medio": "Google News · Canarias política",
-   "nivel": "B",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Google News · Canarias política",
-     "titulo": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTd3VzBlaWNiMzJfT1FsNXo0dFp0eFRFWlZpQlZqRHNNTlBKRmtPMjVwemQ5RFhsUUpkcnR4WFhxZ09UeFpEU2V5Z2N3STV3SW5Yb2xxVVpubjYyMlE4Q2hRbXlLaWtScEJON1BHYS1NX0d6aFdPNzFYVXZrc0o2WmJPa0w2NlVTT2NxRVVYLUFxMmRES3E3VzZyYXUwNE5oRWlpY2ZjUQ?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
    "denso": true,
-   "titulo_es": "ASG pide a Clavijo garantizar la defensa de los fondos RUP en Bruselas",
-   "resumen": "Agrupación Socialista Gomera ha interpelado al presidente canario sobre las gestiones del Gobierno de España para defender las partidas RUP. La formación busca asegurar que la UE mantenga el trato especial a las regiones ultraperiféricas.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias2",
-   "seccion": "canarias",
-   "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "RTVC",
-     "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "El Cabildo de Gran Canaria refuerza las medidas de vigilancia en las Dunas de Maspalomas",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDZUcVFfSnkxYURva0ozWlV6ejQ4NEwyUmotYWRXZDlaU3gtUUJMS3FSVl9GSjhvRjVIZWgwUE0yN0l5TW5jWEJhUFdBRGlncXozWlllYzRDN0tlRkVhckZlM2ZKMmpXM0JpTWI4YmNPRWU3dWR6ZUxlUnZJcGY3bHFQcWhvZjNvZVhtNzQ0RnlLNFNCa2ZxU0gzVkc4NUYydWVwTg?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Gran Canaria refuerza la vigilancia ambiental en las Dunas de Maspalomas",
-   "resumen": "El Cabildo de Gran Canaria ha incrementado los controles y medidas de supervisión en la reserva natural especial. La actuación persigue proteger este espacio protegido ante el impacto de visitantes.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias12",
-   "seccion": "canarias",
-   "titulo": "SPAR reparte 110.000 kilos de semillas para salvar la papa local en Gran Canaria",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbkp0dnQ3RXdMSkViUFlEUzRjOFRma2hUUGFWWllmTkc5OGMwNkVVTlJNcTZwZWdJSUZJNlE0bWVwQ1N1VEU5dzhfNzhDSzA1ckhVa2tFXzZlWVA3YTk2TlI0Y2I2SGlESWppS21GX1F4RTFQWGJ2MVoxaw?oc=5",
-   "medio": "Google News · Canarias actualidad",
-   "nivel": "B",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "SPAR reparte 110.000 kilos de semillas para salvar la papa local en Gran Canaria",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkbkp0dnQ3RXdMSkViUFlEUzRjOFRma2hUUGFWWllmTkc5OGMwNkVVTlJNcTZwZWdJSUZJNlE0bWVwQ1N1VEU5dzhfNzhDSzA1ckhVa2tFXzZlWVA3YTk2TlI0Y2I2SGlESWppS21GX1F4RTFQWGJ2MVoxaw?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Reparten 110.000 kilos de semillas para proteger la papa local en Gran Canaria",
-   "resumen": "La cadena SPAR ha distribuido 110 toneladas de semillas entre los agricultores de Gran Canaria. El objetivo de la iniciativa es impulsar la producción y continuidad de la papa cultivada en la isla.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias4",
-   "seccion": "canarias",
-   "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "RTVC",
-     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Cierre de un tramo de la Circunvalación de Las Palmas sentido Arucas",
-   "resumen": "Las autoridades han procedido al cierre temporal de un tramo de la autovía de circunvalación de Las Palmas de Gran Canaria en dirección a Arucas. La medida afecta al tránsito habitual de vehículos.",
+   "titulo_es": "Mueren dos personas en un accidente de tráfico en Tijarafe",
+   "resumen": "Un matrimonio ha perdido la vida tras registrarse una colisión en las vías del municipio de Tijarafe, en La Palma. Las asistencias sanitarias se trasladaron hasta la zona sin poder evitar el fallecimiento de ambos ocupantes.",
    "con_modelo": true
   },
   {
    "id": "canarias9",
    "seccion": "canarias",
-   "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-   "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
-   "medio": "Canarias Ahora",
+   "titulo": "Localizada en buen estado la menor de 13 años desaparecida desde el 12 de diciembre en Tenerife",
+   "url": "https://diariodeavisos.elespanol.com/2026/12/localizada-menor-desaparecida-tenerife/",
+   "medio": "Diario de Avisos",
    "nivel": "B",
-   "img": "https://static.eldiario.es/clip/4fe91b26-e7eb-4dd2-8eb6-b2bb6b758d43_16-9-discover-aspect-ratio_default_0_x1132y480.jpg",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "Canarias Ahora",
-     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-     "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
-     "nivel": "B",
-     "resumen": "El proyecto del Ayuntamiento y la Asociación Española Contra el Cáncer pretende desincentivar el uso del tabaco, los vapers y los cigarilllos electrónicos en los parques, así como el depósito de las colillas en los jardines por sus componentes tóxicos para la "
+     "medio": "RTVC",
+     "titulo": "Localizada en buen estado la menor de 13 años desaparecida desde el 12 de diciembre en Tenerife",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU5UN2tCZ0lNMENnUzZWYWtXSXlUeEtlMFRqOVZqOTFURWxZYWNneENkNC1qX0JoX2pZUnFOOVJTMWd6NE8zQl9KeExHMldtVnRiMk9qU2FRYXlzYWtWd3EzMjhPbnJoWXA5a3ZGbGNIbnNKVWU2YTZ2dzN1czNoZHM5OVQwQlFSVXVOZGZhQTVTa3N1RDY0VFV5Vmx1M1JnS2NzekZFcmd6YVdUN29jVg?oc=5",
+     "nivel": "A",
+     "resumen": ""
     },
     {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHlKaWN0S3R2NFNYTnRGRHZzQUV5OHp1Q3k5a3JwLUZZWXM3N1laSlhaZk9sS1ROd2NadkNHQkpFSXhiaHVSZFgwWUhiRFFoeXNadWsxV0R3OGdYUnd6LS1EdUFBSkdSSllqYWYzcFd0LWtyOWEyekZtZzh4dTJVekdGS3YtbEFvLXliWjNYSE82bEZCeExGTEsyOVV6UTdLOFBGVzFoRHcyaE12TXZDZExLRWRCRFNWYTZxNmVxZUNDckdsdFpVNHZ5bUFaRjk40gHWAUFVX3lxTE9TN1owRnZOd0h4aWp2cGtqb25mZHdvTm51dGNTYko2VVZpdEpMZXROY2hEaUZjVzN3ZDhHb09HblFLcjBjNjlGZmpaem1CSk9TVk1aOWM5VHlUYTRKdGpXeXdiMHJjZkhMcEoyaFgzNjk0UlJmUGVTTTd0NnBpbk1SSW83VkRIanFkVHNtYzJrOW80ZzV6NmtnRGJPUWRoQnhDQ19vbHduMW1lal96M3BWbHc0aHduWjI0ZjBJSTRmWnk4RHpEMHgwdWdrQzhoTTF3bXdkVVE?oc=5",
+     "medio": "Diario de Avisos",
+     "titulo": "Localizada en buen estado la menor de 13 años desaparecida desde el 12 de diciembre en Tenerife",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/localizada-menor-desaparecida-tenerife/",
      "nivel": "B",
-     "resumen": ""
+     "resumen": "La Guardia Civil solicitó colaboración ciudadana para encontrar a la joven, desaparecida en Arona"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Las Palmas de Gran Canaria declara cuatro nuevos parques libres de humo",
-   "resumen": "El Ayuntamiento capitalino y la AECC han delimitado cuatro espacios infantiles y parques donde se prohíbe fumar y vapear. La iniciativa busca desincentivar el tabaco y evitar la acumulación de colillas.",
+   "titulo_es": "Localizan en buen estado a la menor de 13 años desaparecida en Arona",
+   "resumen": "La Guardia Civil ha dado con el paradero de la adolescente tras varios días de búsqueda en el sur de Tenerife. La menor se encuentra en buen estado de salud tras haber sido reportada como desaparecida el 12 de diciembre.",
    "con_modelo": true
   },
   {
-   "id": "motion14",
+   "id": "motion13",
    "seccion": "motion",
-   "titulo": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
-   "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
-   "medio": "Codrops",
+   "titulo": "1984 London | Humanity in War",
+   "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
+   "medio": "Motionographer",
    "nivel": "B",
-   "img": "https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-cover-framed.jpg",
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/1984-london-icrc-humanity-in-war-16.jpg?fit=700%2C391&quality=89&ssl=1",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Codrops",
-     "titulo": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
-     "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+     "medio": "Motionographer",
+     "titulo": "1984 London | Humanity in War",
+     "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/",
      "nivel": "B",
-     "resumen": "Turning a studio website into a single WebGL world, where every page is a place you travel to."
+     "resumen": "For the International Committee of the Red Cross, 1984 London follows a single 3D ribbon through eighty years of war footage."
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "Crean un sitio web interactivo concebido como un único mundo 3D en WebGL",
-   "resumen": "El estudio Emotion Agency ha diseñado su web corporativa como un entorno tridimensional continuo programado en WebGL. Cada página del sitio funciona como una localización a la que el usuario se desplaza.",
+   "titulo_es": "1984 London guía una cinta 3D por ocho décadas de metraje histórico",
+   "resumen": "El estudio ha desarrollado una pieza visual para Cruz Roja que hila ochenta años de archivos de guerra mediante un trazo 3D continuo. La cinta sirve como elemento vertebrador que atraviesa composiciones y formatos de distintas épocas.",
    "con_modelo": true
   },
   {
-   "id": "motion15",
+   "id": "motion12",
    "seccion": "motion",
    "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
    "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
@@ -1301,12 +1299,37 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Volvox Labs expone sus proyectos de arte robotizado y LED en OFFF Barcelona",
-   "resumen": "Durante el congreso OFFF Barcelona, el estudio Volvox Labs mostró sus trabajos de integración entre robótica, pantallas LED y pintura física. La presentación abordó cómo la tecnología moldea la superficie de representación visual.",
+   "titulo_es": "Volvox Labs expone en OFFF Barcelona sus instalaciones de robótica y luz",
+   "resumen": "El estudio neoyorquino ha presentado los entresijos técnicos de sus sistemas interactivos, que combinan pantallas LED con brazos robóticos capaces de dibujar sobre superficies físicas. La charla desglosa la integración entre hardware y visuales en directo.",
    "con_modelo": true
   },
   {
-   "id": "motion13",
+   "id": "motion11",
+   "seccion": "motion",
+   "titulo": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
+   "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+   "medio": "Codrops",
+   "nivel": "B",
+   "img": "https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-cover-framed.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Codrops",
+     "titulo": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
+     "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+     "nivel": "B",
+     "resumen": "Turning a studio website into a single WebGL world, where every page is a place you travel to."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Emotion Agency transforma su identidad web en un entorno continuo WebGL",
+   "resumen": "El equipo ha estructurado la navegación de su nuevo sitio corporativo dentro de un único mundo tridimensional renderizado en tiempo real. Cada sección del portal se experimenta mediante transiciones y desplazamientos espaciales.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion10",
    "seccion": "motion",
    "titulo": "2D-Inspired 3D Take On Lilith From Netflix's Steps",
    "url": "https://80.lv/articles/2d-inspired-3d-take-on-lilith-from-netflix-s-steps/",
@@ -1326,8 +1349,8 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Recrean en 3D un personaje con estética 2D de la serie 'Steps' de Netflix",
-   "resumen": "El artista Mani Salguero ha adaptado a tres dimensiones la ilustración original de Lilith creada por Anastasiia Platoshyna. El trabajo traslada el estilo de dibujo bidimensional a modelos y sombreados 3D.",
+   "titulo_es": "Mani Salguero traslada a tres dimensiones el diseño conceptual de Lilith",
+   "resumen": "El artista 3D ha recreado el personaje original de Anastasiia Platoshyna manteniendo la estética estilizada del arte conceptual en dos dimensiones. El proyecto documenta el tratamiento de texturas y contornos para simular el trazo manual.",
    "con_modelo": true
   },
   {
@@ -1358,12 +1381,12 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Prueba de animación facial para 'Rayman Legends Retold' desarrollada en Maya",
-   "resumen": "Un animador de Ubisoft ha compartido las pruebas de expresión facial del personaje Rayman realizadas en Autodesk Maya. El test muestra la configuración y rig del rostro en movimiento.",
+   "titulo_es": "El animador Lucas Pico muestra pruebas de expresión para Rayman en Maya",
+   "resumen": "Un profesional de Ubisoft ha compartido el rig y las pruebas de gestualidad facial desarrolladas para el proyecto de animación Rayman Legends Retold. El desglose permite observar el flujo de deformación y timing aplicado al modelo.",
    "con_modelo": true
   },
   {
-   "id": "motion11",
+   "id": "motion8",
    "seccion": "motion",
    "titulo": "Operorama – How attention shapes belief",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlY5SGJSOEJEZ0pqMF82RGZtWDhaM1F5LXdKZHZhSVRhTFJtcld5YmZjVEZnTmo0M3Jrd0Y4UXVOWHJpT2NjOEhMcVQtYm5NcWdnOS1aczdEdTZ2dnlnQUp0djMzdkxHbV9DUFZzaTNoMF95T3pCZUpCekV0ak9rOVZxckc4UkdfcWVz?oc=5",
@@ -1383,62 +1406,37 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Operorama explora mediante arte interactivo cómo la atención condiciona las creencias",
-   "resumen": "El proyecto Operorama analiza el impacto del foco de atención visual en la percepción del espectador. La pieza utiliza programación creativa para examinar el comportamiento del usuario ante los estímulos.",
+   "titulo_es": "Operorama explora la captura de atención mediante instalaciones interactivas",
+   "resumen": "El proyecto artístico expuesto en CreativeApplications investiga cómo los estímulos visuales coordinados alteran la percepción y las creencias del espectador. La pieza combina gráficos generativos y dinámicas de interacción.",
    "con_modelo": true
   },
   {
-   "id": "motion1",
+   "id": "motion14",
    "seccion": "motion",
-   "titulo": "Typography: Arillatype Forges Magmæ Industrial Typeface",
-   "url": "https://abduzeedo.com/typography-arillatype-forges-magmae-industrial-typeface/",
-   "medio": "Abduzeedo",
+   "titulo": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
+   "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
+   "medio": "Motionographer",
    "nivel": "B",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_industrial-typeface-forged-earth-s-core-visuelle.jpg",
+   "img": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/pentera-big-game-ad-challenge.jpg?fit=700%2C366&quality=89&ssl=1",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Abduzeedo",
-     "titulo": "Typography: Arillatype Forges Magmæ Industrial Typeface",
-     "url": "https://abduzeedo.com/typography-arillatype-forges-magmae-industrial-typeface/",
+     "medio": "Motionographer",
+     "titulo": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
+     "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
      "nivel": "B",
-     "resumen": "Spanish foundry Arillatype built Magmæ, an 18-style industrial typography family contrasting rounded outer curves with squared counters. Málaga-based foundry Arillatype built Magmæ around a single geo..."
+     "resumen": "The cybersecurity company plans to air the winning 30-second AI-generated ad on Big Game Sunday, February 14. Entries close December 30."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Arillatype crea Magmæ, una familia tipográfica de corte industrial",
-   "resumen": "La fundición malagueña Arillatype ha presentado Magmæ, una fuente compuesta por 18 estilos. Su diseño combina contornos exteriores redondeados con espacios interiores de formas cuadradas.",
+   "titulo_es": "Pentera abre convocatoria para emitir un anuncio generado por IA en la final",
+   "resumen": "La compañía de ciberseguridad ha lanzado un concurso dirigido a realizadores que utilicen herramientas de IA generativa para crear su spot de 30 segundos. El ganador será emitido en directo durante la gran cita deportiva de febrero.",
    "con_modelo": true
   },
   {
-   "id": "motion7",
-   "seccion": "motion",
-   "titulo": "March Foods Branding Takes Its Cue from the Line",
-   "url": "https://abduzeedo.com/march-foods-branding/",
-   "medio": "Abduzeedo",
-   "nivel": "B",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/march-foods-hero.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Abduzeedo",
-     "titulo": "March Foods Branding Takes Its Cue from the Line",
-     "url": "https://abduzeedo.com/march-foods-branding/",
-     "nivel": "B",
-     "resumen": "Colorido Studios turns reconfigurable production lines into March Foods branding, with a looping mark, clear icons, and lime-green illustrations. March Foods makes and packs food for other brands. Its..."
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Colorido Studios proyecta la identidad de March Foods basada en cadenas de montaje",
-   "resumen": "El estudio Colorido Studios ha desarrollado el diseño de marca para March Foods inspirándose en sus líneas de envasado. El trabajo incluye símbolos circulares e ilustraciones en tonos verde lima.",
-   "con_modelo": true
-  },
-  {
-   "id": "motion4",
+   "id": "motion3",
    "seccion": "motion",
    "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
    "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
@@ -1458,8 +1456,8 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Frutiger Jolly rescata la estética visual Y2K con motivos festivos",
-   "resumen": "La tendencia de diseño Frutiger Jolly reinterpreta la corriente estética del inicio de los años 2000. El estilo recupera gráficos brillantes y elementos visuales nostálgicos adaptados a la época navideña.",
+   "titulo_es": "Análisis del auge estético de Frutiger Jolly como variante gráfica festiva",
+   "resumen": "Diseñadores examinan la reaparición de los códigos visuales de la era Y2K adaptados a la época navideña, caracterizados por transparencias, brillos sintéticos y elementos hiperrealistas. La corriente recupera texturas de los sistemas operativos de principios de siglo.",
    "con_modelo": true
   },
   {
@@ -1469,7 +1467,7 @@
    "url": "https://github.com/ersinkoc/phonebox",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/1545b53e79f9ec0fb8c0a26d0fde2c9e91e338602041e1c317d9c39f9b9419d6/ersinkoc/phonebox",
+   "img": "https://opengraph.githubassets.com/a2b476df17cf7c7c3fc914002ffb1168b7e77778f548647df285bb7c96ee1589/ersinkoc/phonebox",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1478,42 +1476,17 @@
      "titulo": "ersinkoc/phonebox: Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC sta",
      "url": "https://github.com/ersinkoc/phonebox",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 18332 estrellas, tema android. Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart "
+     "resumen": "Repositorio de código abierto (MIT) con 18338 estrellas, tema android. Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart "
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "Phonebox transforma teléfonos Android antiguos en paneles de control para PC",
-   "resumen": "El proyecto de código abierto Phonebox permite reutilizar un smartphone Android como superficie táctil para Windows, Linux y macOS. El sistema incluye más de 160 widgets y 35 plantillas de control.",
+   "titulo_es": "Phonebox convierte móviles Android antiguos en paneles de control para PC",
+   "resumen": "Este repositorio de código abierto permite reutilizar smartphones como pantallas táctiles de macros y monitorización en Windows, macOS y Linux. Incluye más de 160 widgets personalizables y 35 plantillas listas para usar.",
    "con_modelo": true
   },
   {
-   "id": "curiosa8",
-   "seccion": "curiosa",
-   "titulo": "My old Android phone runs a full Linux desktop now, and it's the cheapest thin client I own",
-   "url": "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/",
-   "medio": "XDA",
-   "nivel": "B",
-   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/podroid-desktop-environment-1-1.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "XDA",
-     "titulo": "My old Android phone runs a full Linux desktop now, and it's the cheapest thin client I own",
-     "url": "https://www.xda-developers.com/my-old-android-phone-runs-a-full-linux-desktop-now/",
-     "nivel": "B",
-     "resumen": "Even a cheap dinosaur phone can handle Linux desktop environments"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Convierten un smartphone Android antiguo en un cliente ligero con escritorio Linux",
-   "resumen": "Un proyecto demuestra cómo instalar un entorno de escritorio Linux completo en teléfonos Android en desuso. La configuración permite emplear el dispositivo como un terminal de trabajo de bajo coste.",
-   "con_modelo": true
-  },
-  {
-   "id": "curiosa3",
+   "id": "curiosa6",
    "seccion": "curiosa",
    "titulo": "5 Home Assistant automations that made my house smarter without adding a single device",
    "url": "https://www.xda-developers.com/5-home-assistant-automations-that-made-my-house-smarter-without-adding-a-single-device/",
@@ -1533,8 +1506,33 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Cinco automatizaciones de Home Assistant sin añadir sensores físicos extra",
-   "resumen": "Una recopilación muestra cómo programar reglas lógicas complejas en Home Assistant aprovechando datos existentes. Las integraciones permiten automatizar el hogar sin comprar nuevos dispositivos.",
+   "titulo_es": "Cinco automatizaciones de Home Assistant sin necesidad de nuevo hardware",
+   "resumen": "Una guía detalla configuraciones para optimizar el hogar inteligente aprovechando únicamente datos de red, dispositivos existentes y condiciones lógicas. Permite ejecutar rutinas complejas sin adquirir sensores adicionales.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa7",
+   "seccion": "curiosa",
+   "titulo": "I found a way to use Bambuddy without ditching Bambu's cloud and it changed everything for me",
+   "url": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
+   "medio": "How-To Geek",
+   "nivel": "B",
+   "img": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/layerpal-developer-mode-warning-closeup.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "How-To Geek",
+     "titulo": "I found a way to use Bambuddy without ditching Bambu's cloud and it changed everything for me",
+     "url": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
+     "nivel": "B",
+     "resumen": "A low-risk way to test Bambuddy before giving up Bambu Handy."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Bambuddy permite gestionar impresoras 3D Bambu conservando la nube",
+   "resumen": "Un método de integración facilita la prueba de herramientas locales para el control de impresión 3D sin desvincular la aplicación oficial del fabricante. El proceso evita perder la supervisión remota mientras se audita el tráfico de red.",
    "con_modelo": true
   },
   {
@@ -1553,17 +1551,42 @@
      "titulo": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40",
      "url": "https://github.com/INK-Q/agy-fast",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 5986 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
+     "resumen": "Repositorio de código abierto (MIT) con 5987 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Agy-fast: plugin para acelerar peticiones MCP y recortar el uso de tokens",
-   "resumen": "El plugin de código abierto agy-fast acelera las operaciones de protocolos MCP en herramientas de IA. El complemento reduce las interacciones, el consumo de cuota de tokens y el tráfico de subida.",
+   "titulo_es": "Agy-fast optimiza el consumo de tokens y peticiones en entornos MCP",
+   "resumen": "Se ha publicado un plugin acelerador de código abierto diseñado para Google Antigravity y entornos de terminal o IDE. Su arquitectura reduce un 34% los turnos de conversación de los modelos y hasta un 31% la cuota de tokens empleada.",
    "con_modelo": true
   },
   {
-   "id": "curiosa10",
+   "id": "curiosa3",
+   "seccion": "curiosa",
+   "titulo": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
+   "url": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+   "medio": "XDA",
+   "nivel": "B",
+   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/amd-ryzen-ai-halo-running-ergo.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "XDA",
+     "titulo": "Running Amazon's 1.1-trillion-parameter model at home made my SSD work hard, but it wasn't the bottleneck",
+     "url": "https://www.xda-developers.com/running-amazon-1-point-1-trillion-parameter-model-at-home/",
+     "nivel": "B",
+     "resumen": "I'm surprised it ran but I was even more surprised at what was going on"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Prueban la ejecución local de un modelo de 1,1 billones de parámetros con SSD",
+   "resumen": "Un experimento documenta la viabilidad de cargar y correr un modelo masivo en hardware doméstico apoyándose en almacenamiento NVMe intensivo. El análisis explica la gestión de memoria y por qué el disco no fue el único factor limitante.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa11",
    "seccion": "curiosa",
    "titulo": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
    "url": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
@@ -1584,32 +1607,7 @@
    "destacada": false,
    "denso": false,
    "titulo_es": "WiiDot traslada el motor de videojuegos Godot a la consola Nintendo Wii",
-   "resumen": "Un proyecto independiente ha conseguido portar el motor gráfico de código abierto Godot a la plataforma Nintendo Wii. La adaptación permite ejecutar juegos desarrollados en Godot directamente en la consola.",
-   "con_modelo": true
-  },
-  {
-   "id": "curiosa4",
-   "seccion": "curiosa",
-   "titulo": "I found a way to use Bambuddy without ditching Bambu's cloud and it changed everything for me",
-   "url": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
-   "medio": "How-To Geek",
-   "nivel": "B",
-   "img": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/layerpal-developer-mode-warning-closeup.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "How-To Geek",
-     "titulo": "I found a way to use Bambuddy without ditching Bambu's cloud and it changed everything for me",
-     "url": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
-     "nivel": "B",
-     "resumen": "A low-risk way to test Bambuddy before giving up Bambu Handy."
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Bambuddy integra la gestión de impresoras 3D sin renunciar a la nube oficial",
-   "resumen": "Se ha publicado un método para emplear el software Bambuddy sin necesidad de desconectar la impresora del servicio Bambu Handy. El procedimiento permite probar la herramienta manteniendo la conectividad oficial.",
+   "resumen": "Un proyecto de ingeniería inversa ha adaptado el motor de desarrollo abierto para compilar y ejecutar escenas directamente sobre la arquitectura de la consola clásica. El port aprovecha los mandos originales y las capacidades de procesamiento de la máquina.",
    "con_modelo": true
   },
   {
@@ -1619,7 +1617,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/d9a105c36b266d154050b3f26ce960c17de8844fe7d156d6185c37efea5d1088/wrong-nebula/sculta",
+   "img": "https://opengraph.githubassets.com/a9c7370067873641f7efed527e6e70a5781d6f0128072ce2ac8bea4e97cf3c27/wrong-nebula/sculta",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1628,13 +1626,13 @@
      "titulo": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
      "url": "https://github.com/wrong-nebula/sculta",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (GPL-3.0) con 32867 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+     "resumen": "Repositorio de código abierto (GPL-3.0) con 32878 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "Sculta: motor de modelado 3D de 1,2 MB en Rust enfocado a agentes de IA",
-   "resumen": "Sculta es un motor de modelado tridimensional ligero programado en Rust como alternativa a Blender en modo sin interfaz. Soporta modelado B-rep, consola de comandos y servidor MCP.",
+   "titulo_es": "Sculta: motor ligero de modelado 3D en Rust para agentes y automatización",
+   "resumen": "Esta librería de código abierto de solo 1,2 MB ofrece modelado B-rep, interfaz de línea de comandos y servidor MCP sin necesidad de ejecutar Blender en segundo plano. Está diseñada específicamente para que agentes de código generen y modifiquen mallas de forma programática.",
    "con_modelo": true
   },
   {
@@ -1644,7 +1642,7 @@
    "url": "https://github.com/Koimsurai/Arke",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/71cdc89daf8048d42ccc0fc3ff7a826d24c7cc1d2263d67dc35813fcbcabc643/Koimsurai/Arke",
+   "img": "https://opengraph.githubassets.com/b53e5fe60a45790239af75c05975b382e15a5a2f2df6eb1a1f9ecb3edf4e7c45/Koimsurai/Arke",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1653,13 +1651,13 @@
      "titulo": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
      "url": "https://github.com/Koimsurai/Arke",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (AGPL-3.0) con 19295 estrellas, tema windows. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."
+     "resumen": "Repositorio de código abierto (AGPL-3.0) con 19332 estrellas, tema windows. A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Arke: explorador de archivos rápido para Windows desarrollado en Rust",
-   "resumen": "Arke propone un gestor de archivos de código abierto diseñado para Windows utilizando Rust y la interfaz GPUI. Su estructura está optimizada para eliminar tiempos de espera al navegar por el sistema.",
+   "titulo_es": "Arke: explorador de archivos rápido para Windows escrito en Rust y GPUI",
+   "resumen": "Se trata de un gestor de archivos alternativo y de código abierto enfocado en responder al instante y prescindir de cargas diferidas. Su interfaz gráfica acelerada por GPU reduce notablemente los tiempos de espera al recorrer carpetas extensas.",
    "con_modelo": true
   },
   {
@@ -1683,33 +1681,33 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Chonk.cpp logra ejecutar modelos de 95B a 107 tokens por segundo en una RTX 3090",
-   "resumen": "La herramienta chonk.cpp optimiza la ejecución local de modelos de lenguaje de gran tamaño sobre GPUs de consumo. El sistema alcanza velocidades elevadas de procesamiento en tarjetas gráficas Nvidia individuales.",
+   "titulo_es": "Chonk.cpp logra más de 100 tokens por segundo con Mistral en una RTX 3090",
+   "resumen": "Un nuevo entorno de inferencia optimizado para hardware de consumo ha demostrado velocidades de 107,9 tokens/s corriendo Mistral 5 Nano (95B) en una única tarjeta Nvidia. El código optimiza el consumo de VRAM y el manejo de memoria en local.",
    "con_modelo": true
   },
   {
-   "id": "radar1",
+   "id": "radar6",
    "seccion": "radar",
-   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "medio": "GitHub",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/b2d4fc17b8cbc82cdc0e329351f7e8cb7458fde0a559311c7d4121b2e4270167/walidboulanouar/freefall",
-   "fiab": "rumor",
+   "titulo": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU",
+   "url": "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
+   "medio": "gHacks",
+   "nivel": "B",
+   "img": "https://www.ghacks.net/wp-content/uploads/2026/12/mistral-5-nano-flash-open-weight-parameters-scaled.webp",
+   "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "GitHub",
-     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 32796 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+     "medio": "gHacks",
+     "titulo": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU",
+     "url": "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
+     "nivel": "B",
+     "resumen": "Mistral AI has released previews of Mistral 5 Nano and Flash, two open-weight models built with NVIDIA. Thank you for being a Ghacks reader. The post Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU appeared first o"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Freefall: agente de voz y pantalla de código abierto como alternativa a OpenAI Skydive",
-   "resumen": "Freefall ofrece una herramienta abierta para macOS que interactúa con la pantalla mediante comandos de voz. El proyecto funciona con cualquier modelo de lenguaje para ejecutar acciones directas.",
+   "titulo_es": "Mistral lanza Mistral 5 Nano y Flash con pesos abiertos para desarrollo",
+   "resumen": "La compañía francesa ha liberado versiones previas de sus nuevos modelos de código abierto creados en colaboración con Nvidia. La versión Nano destaca por su capacidad de operar en un único acelerador GPU corporativo o de gama alta.",
    "con_modelo": true
   },
   {
@@ -1733,8 +1731,8 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Perplexity presenta un agente de código que alterna modelos según la tarea",
-   "resumen": "Perplexity ha lanzado un agente orientado a tareas de ingeniería capaz de cambiar de modelo de lenguaje en mitad del trabajo. La herramienta selecciona la IA más eficiente según la complejidad del código.",
+   "titulo_es": "Perplexity for Engineering: agente de programación con cambio dinámico de modelo",
+   "resumen": "La plataforma ha estrenado una herramienta para desarrolladores capaz de alternar entre distintos modelos de lenguaje según la complejidad del fragmento de código. Esto optimiza el consumo de recursos y la precisión sintáctica durante la tarea.",
    "con_modelo": true
   },
   {
@@ -1758,58 +1756,58 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "HeyGen lanza Identity Vault para proteger la imagen personal frente a avatares de IA",
-   "resumen": "HeyGen ha introducido la función Identity Vault con el fin de prevenir la creación no autorizada de avatares digitales. La herramienta busca salvaguardar la apariencia física y los derechos de imagen.",
+   "titulo_es": "HeyGen Identity Vault: protección de identidad frente a avatares no autorizados",
+   "resumen": "El servicio incorpora un sistema diseñado para registrar y salvaguardar los rasgos físicos de los usuarios evitando clonaciones visuales sin permiso. La herramienta actúa como cortafuegos preventivo ante la suplantación digital.",
    "con_modelo": true
   },
   {
-   "id": "radar7",
+   "id": "radar5",
    "seccion": "radar",
-   "titulo": "Windows 11 KB5135566 Error 0x800f081f: Microsoft Now Repairs Failed Installs Automatically",
-   "url": "https://www.ghacks.net/2026/12/19/kb5135566-error-0x800f081f-fix/",
-   "medio": "gHacks",
-   "nivel": "B",
-   "img": "https://www.ghacks.net/wp-content/uploads/2026/12/windows-11-kb5135566-error-0x800f081f-reinstall-now-scaled.webp",
-   "fiab": "una sola fuente",
+   "titulo": "Show HN: Grad – open-source post-training stack for developers",
+   "url": "https://github.com/gradiated/grad",
+   "medio": "Show HN",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/3a5c311ada9c4011cbeaaf51b4fde9d55b5f07a542460a193811ca7f26422095/Gradiated/grad",
+   "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "gHacks",
-     "titulo": "Windows 11 KB5135566 Error 0x800f081f: Microsoft Now Repairs Failed Installs Automatically",
-     "url": "https://www.ghacks.net/2026/12/19/kb5135566-error-0x800f081f-fix/",
-     "nivel": "B",
-     "resumen": "Some Windows 11 PCs keep failing to install the December 2026 security update. Thank you for being a Ghacks reader. The post Windows 11 KB5135566 Error 0x800f081f: Microsoft Now Repairs Failed Installs Automatically appeared first on gHacks ."
+     "medio": "Show HN",
+     "titulo": "Show HN: Grad – open-source post-training stack for developers",
+     "url": "https://github.com/gradiated/grad",
+     "nivel": "C",
+     "resumen": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Microsoft automatiza la reparación de errores de actualización en Windows 11",
-   "resumen": "Tras detectarse fallos en la instalación del parche KB5135566 en Windows 11, Microsoft ha activado una solución automatizada. El sistema repara las instalaciones fallidas sin intervención del usuario.",
+   "titulo_es": "Grad: entorno de código abierto para el post-entrenamiento de modelos",
+   "resumen": "Un grupo de desarrolladores ha liberado un stack modular que permite afinar modelos de pesos abiertos a partir de trazas de uso anónimas. El sistema busca mejorar el rendimiento en tareas cerradas superando a alternativas propietarias.",
    "con_modelo": true
   },
   {
-   "id": "radar14",
+   "id": "radar1",
    "seccion": "radar",
-   "titulo": "Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027",
-   "url": "https://www.ghacks.net/2026/12/18/memory-prices-micron-dram-supply-2027/",
-   "medio": "gHacks",
-   "nivel": "B",
-   "img": "https://www.ghacks.net/wp-content/uploads/2026/12/memory-prices-micron-dram-supply-2027.webp",
-   "fiab": "una sola fuente",
+   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "medio": "GitHub",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/56d57772109e8f90006dcdb5b6f8f3351731b34ad52aec47712ee7e2f93439c0/walidboulanouar/freefall",
+   "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "gHacks",
-     "titulo": "Memory Prices Rose Again as Micron Warns DRAM Supply Will Be Tighter in 2027",
-     "url": "https://www.ghacks.net/2026/12/18/memory-prices-micron-dram-supply-2027/",
-     "nivel": "B",
-     "resumen": "Memory prices rose again in Micron's latest quarter, and the company now expects DRAM supply to be tighter in 2027 than it was in 2026. DRAM prices went… Thank you for being a Ghacks reader. The post Memory Prices Rose Again as Micron Warns DRAM Supply Will Be"
+     "medio": "GitHub",
+     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "nivel": "C",
+     "resumen": "Repositorio de código abierto (MIT) con 32833 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Aumentan los precios de la memoria DRAM ante la escasez de suministro prevista",
-   "resumen": "Micron ha alertado de que la oferta de memoria DRAM continuará reduciéndose en los próximos ejercicios. Los costes en el mercado de semiconductores han experimentado nuevos incrementos.",
+   "titulo_es": "Freefall: agente interactivo de voz y pantalla de código abierto",
+   "resumen": "Se ha publicado una alternativa abierta para el control visual de interfaces mediante comandos orales compatible con cualquier modelo de IA. La herramienta procesa el contenido visible en el monitor y traduce las instrucciones en clics y acciones directas.",
    "con_modelo": true
   }
  ]
