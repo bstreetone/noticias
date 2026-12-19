@@ -442,7 +442,7 @@ def tarjeta(e, num):
 {alarma_chip}{modelo}</div>
 <h3><a href="{esc(e["url"])}" target="_blank" rel="noopener">{esc(e["titulo_es"])}</a></h3>
 <p>{esc(e["resumen"])}</p>{ver}
-<button class="chip btn" data-copiar="{copiar}">Copiar para revisar con Claude</button></div></article>'''
+<button class="chip btn" data-copiar="{copiar}" title="Copiar para revisar con Claude" aria-label="Copiar para revisar con Claude"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M10 3l1.9 5.1L17 10l-5.1 1.9L10 17l-1.9-5.1L3 10l5.1-1.9z"/><circle cx="18.5" cy="17.5" r="2"/></svg></button></div></article>'''
 
 
 def pagina(datos, cfg):
@@ -539,7 +539,7 @@ document.addEventListener('click',e=>{
   a.textContent=v.dataset.t;a.href=v.dataset.u;c.querySelector('.cuerpo>p').textContent=v.dataset.r;
   v.parentNode.querySelectorAll('.vm').forEach(x=>x.classList.toggle('on',x===v));return}
  const b=e.target.closest('[data-copiar]');
- if(b){navigator.clipboard.writeText(b.dataset.copiar);const t=b.textContent;b.textContent='Copiado ✓';setTimeout(()=>b.textContent=t,1500)}
+ if(b){navigator.clipboard.writeText(b.dataset.copiar);const t=b.innerHTML;b.textContent='Copiado ✓';setTimeout(()=>b.innerHTML=t,1500)}
  const f=e.target.closest('[data-f]');
  if(f){document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===f));
   document.querySelectorAll('section[data-sec]').forEach(s=>s.hidden=f.dataset.f!=='todas'&&s.dataset.sec!==f.dataset.f);scrollTo({top:0})}
