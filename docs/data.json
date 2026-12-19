@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T12:50:32.856956+00:00",
+ "generado": "2026-12-19T12:52:35.940233+00:00",
  "estado_fuentes": {
   "El País": 25,
   "El Mundo": 21,
@@ -90,8 +90,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "OpenAI lanza GPT-Live-1.2 con interacción de vídeo en tiempo real",
-   "resumen": "La compañía ha presentado GPT-Live-1.2 tanto en ChatGPT como en su API. Este modelo integra vídeo bidireccional en tiempo real, permitiendo observar imágenes simultáneamente mientras escucha y responde al usuario.",
+   "titulo_es": "OpenAI presenta GPT-Live-1.2 con vídeo bidireccional en tiempo real",
+   "resumen": "La compañía ha integrado capacidades de vídeo full-duplex tanto en ChatGPT como en su API. El sistema permite procesar las imágenes compartidas mientras escucha y responde a los usuarios sin interrupciones.",
    "con_modelo": true
   },
   {
@@ -101,7 +101,7 @@
    "url": "https://github.com/anthropics/rattle",
    "medio": "Hacker News",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/8d59c36c7dbd46e92f2e2c1abd936c8d8b7a9b9d3d68eca451fc9eb47a3e3017/anthropics/rattle",
+   "img": "https://opengraph.githubassets.com/fb7968f29663b654a95e6eaef928ead3a5faf4e70730cf917e3c8255aad456bd/anthropics/rattle",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -113,66 +113,37 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Anthropic publica el repositorio de su lenguaje Rattle",
-   "resumen": "La empresa de inteligencia artificial ha compartido en GitHub el código fuente de Rattle. El proyecto ha acumulado cientos de comentarios y valoraciones técnicas en foros de desarrollo.",
+   "titulo_es": "Anthropic publica el repositorio de su lenguaje de programación Rattle",
+   "resumen": "Anthropic ha liberado el código de su nuevo desarrollo denominado Rattle en GitHub. El proyecto ha generado debate técnico entre la comunidad de desarrolladores de software e inteligencia artificial.",
    "con_modelo": true
   },
   {
-   "id": "ia0",
+   "id": "ia1",
    "seccion": "ia",
-   "titulo": "Anna's Archive Torrent Swarm Triage",
-   "url": "https://project-elyx.github.io/ATor/",
-   "medio": "Hacker News",
-   "nivel": "C",
+   "titulo": "Expanding our safeguards on AI research",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+   "medio": "Anthropic",
+   "nivel": "A",
    "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
+   "fiab": "una sola fuente",
+   "alarma": 1,
    "versiones": [
     {
+     "medio": "Anthropic",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+     "nivel": "A"
+    },
+    {
      "medio": "Hacker News",
-     "titulo": "Anna's Archive Torrent Swarm Triage",
-     "url": "https://project-elyx.github.io/ATor/",
+     "titulo": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
      "nivel": "C"
     }
    ],
    "destacada": false,
-   "titulo_es": "Herramienta de triaje distribuido para el archivo masivo de Anna's Archive",
-   "resumen": "Se ha publicado el proyecto ATor enfocado en coordinar enjambres de torrents para Anna's Archive. La iniciativa busca gestionar y preservar los datos bibliográficos a gran escala.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo0",
-   "seccion": "mundo",
-   "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-   "medio": "AP",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "nivel": "A"
-    },
-    {
-     "medio": "DW",
-     "titulo": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-     "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A"
-    },
-    {
-     "medio": "AP",
-     "titulo": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-     "nivel": "A"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "Condenan a más de 35 años de cárcel a Luigi Mangione",
-   "resumen": "La justicia estadounidense ha dictado una pena superior a los 35 años de prisión para Luigi Mangione. El acusado fue procesado por el homicidio de Brian Thompson, responsable de la aseguradora UnitedHealthcare.",
+   "titulo_es": "Anthropic amplía sus medidas de seguridad en la investigación con IA",
+   "resumen": "La empresa tecnológica ha anunciado una extensión en sus protocolos internos de protección. Las nuevas directrices buscan reforzar el control y la supervisión durante el desarrollo de sus modelos avanzados.",
    "con_modelo": true
   },
   {
@@ -199,9 +170,9 @@
      "nivel": "A"
     }
    ],
-   "destacada": false,
-   "titulo_es": "Estados Unidos inicia la expulsión de 4.400 refugiados somalíes sin residencia",
-   "resumen": "La administración estadounidense ha iniciado el proceso de deportación de ciudadanos de Somalia que llegaron como refugiados y carecen de tarjeta de residencia. Diversas organizaciones señalan retrasos federales en la resolución de sus expedientes.",
+   "destacada": true,
+   "titulo_es": "EE. UU. inicia la deportación de 4.400 refugiados somalíes sin residencia",
+   "resumen": "El Gobierno estadounidense ha puesto en marcha un plan para expulsar a ciudadanos somalíes que llegaron como refugiados y carecen de tarjeta de residencia. Diversas organizaciones denuncian que muchos de los afectados llevaban meses esperando la tramitación de sus documentos oficiales.",
    "con_modelo": true
   },
   {
@@ -229,70 +200,64 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Trump planea negociar con Kim Jong Un y presiona a Corea del Sur por costes de tropas",
-   "resumen": "El presidente de Estados Unidos comunicó su intención de reunirse con el líder de Corea del Norte durante el próximo año. Asimismo, condicionó la continuidad de las tropas estadounidenses desplegadas a un acuerdo sobre gastos comerciales y de defensa.",
+   "titulo_es": "Trump plantea reunirse con Kim Jong-un y amenaza con retirar tropas de Corea del Sur",
+   "resumen": "Durante un encuentro con el presidente surcoreano, Donald Trump afirmó que prevé mantener un diálogo con el líder norcoreano el próximo año. Asimismo, advirtió con retirar el contingente militar estadounidense si Seúl no asume mayores costes económicos.",
    "con_modelo": true
   },
   {
-   "id": "espana6",
-   "seccion": "espana",
-   "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
-   "medio": "Google News · inmigración",
-   "nivel": "B",
+   "id": "mundo2",
+   "seccion": "mundo",
+   "titulo": "India news: Watchdog proposes social media curbs for children",
+   "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
    "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Google News · inmigración",
-     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
-     "nivel": "B"
+     "medio": "DW",
+     "titulo": "India news: Watchdog proposes social media curbs for children",
+     "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
     },
     {
-     "medio": "Google News · política",
-     "titulo": "España se prepara para un giro migratorio que puede cambiar su posición en la Unión Europea",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmFBeU4xVGM5ZjI5UzQ1THU1eVVRNzlZanNxaGxzM3lyMHotRUZuNWljdnZmRUxoVU5GWExzRTR0aWo3TDVGT3ZBQjZxRk9adjFjUDRiRmdtRVBnbEJNdXBaRmZrbVJWcjQ5R043czJNMlU1SURvcElFMEVxSWRmcVFJUmFQdjl3elZienFTTFI4WVMxNEg3VnVTS19LbVNSaFNjYzZmalpUNUlBQXRfTlU0TWFXdjdkcTN1X1RlVEpLalgzWmh1U0xONlnSAdIBQVVfeXFMTU1fR2NoaDBhOFUyQTN2b0lHUFRvOTRIdmYyTEUxcEZYWU5DWFFrNEcyRE0zT0FWLThYN1FBc1FEVXdud2lPQW11d1RUelk0c1dWcjAyY1ZiM2N1eFpoZ29iZlpTN0lGWFhSSTJ1TjFzOU4wUGhjek13U21HQUplY1Mtb0luSzdnOFFpeGdaeWFZVmhSelRXZ0FmajFWaV9kdDNQai1vWUlnLU1adFpJWThPdUNJMWxxcm5aNWZHcDRTRlJFY0ZoS2RCOFNER2l5cnBR?oc=5",
-     "nivel": "B"
-    }
-   ],
-   "destacada": true,
-   "titulo_es": "España prepara cambios en su marco migratorio",
-   "resumen": "El país evalúa modificaciones en su legislación sobre inmigración que podrían transformar su estrategia común frente a la Unión Europea. La propuesta redefine las posiciones mantenidas hasta la fecha en los acuerdos continentales.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana3",
-   "seccion": "espana",
-   "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-   "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
-   "medio": "El País",
-   "nivel": "B",
-   "img": "https://imagenes.elpais.com/resizer/v2/BIHPRXG76VFQZITBN2EO7TNBR4.jpg?auth=e148499bb435716db5400bee11cbd032d444722df9a5e380e0db4764f0ef8ae4",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "El País",
-     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
-     "nivel": "B"
-    },
-    {
-     "medio": "Google News · inmigración",
-     "titulo": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV05wZjBzY25LS082eXZaVFJQYkhyNk9IaGxfbHdHcUVzYnVaNGxFOHlyUWhkdGoydVRseXV0NHhXeWFJandaU1VUSkZYampJMURJdVBEdnMzZkNkY3ZqSERIczZQV2k4Y3JQRG1FN2o4THpSRHpJQVdaN3NlUnQzY0VNNS1TZGF5UGkzUkxmX0h6b1YyVWZnNXRMNnByM2E3bkE1cU5QaDBVWll5cFpCcHFNdDk2aUZIbGJKQjRFTE5zTlNWbUpmV2JCUdIB3wFBVV95cUxNZ1BuQ0RiR2NmQ3pnRDRYMDItdVBrb0t2dUJZbkhhWS1vcWw4RXoxSkVwWUVVdmd6RjhnemNmTkFDeGV5TVdhMFZ6aTZ3dWJ5RjdRdC1CeTRHeWZzSVpaZktTX3NhVHpZLTdyRXFNZXZuT2pwVTRtdVZ6SHJkczdPczI2eFBZcUJhbDliWjNnRUhxZ3lobVRLbDJiTTZUNW9qSFdUNjc5YWdBcjRIa1RUa1BIRHZmeDBLQlRTZ3JyenJZTEtYN0FROWUzcTdRbzNZdkNEU2RVNlozWU9JcWE0?oc=5",
-     "nivel": "B"
+     "medio": "Reuters",
+     "titulo": "India watchdog proposes social media curbs, not ban, for children",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+     "nivel": "A"
     }
    ],
    "destacada": false,
-   "titulo_es": "PP y Vox mantienen discrepancias sobre el término remigración en sus pactos",
-   "resumen": "Ambas formaciones políticas continúan consensuando medidas sobre inmigración, género y educación con interpretaciones diferentes de los acuerdos. Los partidos difieren sobre el alcance concreto de los conceptos vinculados a la expulsión y retorno de inmigrantes.",
+   "titulo_es": "La India propone restringir el acceso de menores a las redes sociales",
+   "resumen": "Un organismo regulador indio ha presentado directrices para limitar la presencia de menores en plataformas digitales. La medida podría obligar a las empresas tecnológicas a rediseñar el funcionamiento de sus aplicaciones en el país.",
    "con_modelo": true
   },
   {
    "id": "espana5",
+   "seccion": "espana",
+   "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
+   "medio": "EFE",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "EFE",
+     "titulo": "Gambia intercepta a 113 emigrantes que intentaban llegar a Canarias - EFE",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMUlZdnRaVnZHaFJfN1dHZTJpZFlOWGJXNGt3eFRMZHY0SUYya3ExeDJvLVhVRVotQ3BrWDNZVm9Ja01ONC1kek1IU2EtaWkxaGh1SkUwRURvc09aVHAtdDZZSFk4QzRvMUd5VkpjNHVHb0lYRlJnQ2VIakxNYmtOTg?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": true,
+   "titulo_es": "Gambia intercepta a 113 migrantes que navegaban rumbo a Canarias",
+   "resumen": "Las autoridades de Gambia han localizado y detenido una embarcación con más de un centenar de personas a bordo. El grupo pretendía cubrir la ruta marítima del Atlántico hacia las islas españolas.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana4",
    "seccion": "espana",
    "titulo": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
    "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
@@ -300,7 +265,7 @@
    "nivel": "B",
    "img": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/18/UDEFVox-RjGnI2vkhW9KucXANiQW44O-1200x840@diario_abc.jpg",
    "fiab": "confirmada",
-   "alarma": 1,
+   "alarma": 0,
    "versiones": [
     {
      "medio": "El Mundo",
@@ -316,8 +281,37 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "La Fiscalía Europea mantendrá abierta tres meses la investigación a Vox",
-   "resumen": "El órgano europeo investiga si se emplearon fondos asignados a la actividad del Parlamento Europeo para financiar gastos internos del partido. Las diligencias preliminares se extenderán durante al menos un trimestre.",
+   "titulo_es": "La Fiscalía Europea investiga a Vox por presunto desvío de fondos comunitarios",
+   "resumen": "El órgano judicial europeo ha abierto diligencias para determinar si el partido desvió asignaciones del Parlamento Europeo a gastos de su estructura interna. Las pesquisas preliminares se extenderán durante al menos tres meses.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana1",
+   "seccion": "espana",
+   "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+   "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+   "medio": "El Mundo",
+   "nivel": "B",
+   "img": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/19/17976772741914.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El Mundo",
+     "titulo": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
+     "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un \"Chernóbil\" de la inteligencia artificial",
+     "url": "https://www.eldiario.es/internacional/theguardian/dimite-jefe-ia-google-advertencias-riesgo-chernobil-inteligencia-artificial_1_13747829.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Un investigador de Google DeepMind dimite alertando del descontrol competitivo en IA",
+   "resumen": "Neel Nanda ha dejado su puesto directivo en la división de inteligencia artificial de Google. El especialista ha expresado su preocupación por el ritmo de lanzamiento de modelos cuyo funcionamiento interno aún no se comprende con precisión.",
    "con_modelo": true
   },
   {
@@ -345,8 +339,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "El tranvía de Tenerife suspende sus servicios por falta de personal este fin de semana",
-   "resumen": "La circulación de las líneas 1 y 2 del tranvía queda interrumpida en horario de tarde ante la escasez de trabajadores. La empresa de transportes TITSA añadirá hasta 300 viajes en líneas de guagua para cubrir la demanda.",
+   "titulo_es": "El tranvía de Tenerife suspenderá sus servicios en horario de tarde por falta de personal",
+   "resumen": "Las líneas 1 y 2 del tranvía tinerfeño volverán a interrumpirse durante las tardes del fin de semana ante la escasez de trabajadores. Para mitigar los cortes, la empresa TITSA habilitará hasta 300 trayectos adicionales en sus líneas de guagua 014 y 015.",
    "con_modelo": true
   },
   {
@@ -374,8 +368,66 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Cierre al tráfico en un tramo de la Circunvalación de Las Palmas hacia Arucas",
-   "resumen": "Las autoridades han establecido cortes de tráfico en la vía de circunvalación en dirección norte. La medida afecta la circulación regular hacia el municipio grancanario de Arucas.",
+   "titulo_es": "Cortan un tramo de la Circunvalación de Las Palmas en dirección a Arucas",
+   "resumen": "Las autoridades han establecido el cierre temporal al tráfico en un sector de la vía insular. La medida afecta a los conductores que transitan desde la capital grancanaria hacia el municipio norteño.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias0",
+   "seccion": "canarias",
+   "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Comienza la protección de las personas sin hogar en invierno en Santa Cruz de Tenerife",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl9TNWFMYVp0Mmkza1cwVlJKVUhMdnNEUktZbUhleU1mbzFRZHNqYkpOZ0pqbHRZdkpNNWNVSmo5dC0xUHlHZ1VabklJclBPZG9ob0VEX0pOcEk2QnFtN3Fra2N3aWUyaHJ1VFZXd204TVFfVlVYSzRIaERmZ1hXMHRMT1AwLVp3VTNWeHBBXzJTQndnRlNPYTgyLWRkcmQzdDZ5RFFB?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "Diario de Avisos",
+     "titulo": "Santa Cruz habilita 20 plazas adicionales para personas sin hogar ante la llegada del invierno",
+     "url": "https://diariodeavisos.elespanol.com/2026/12/santa-cruz-plazas-personas-sin-hogar-invierno/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Santa Cruz de Tenerife activa su dispositivo invernal para personas sin hogar",
+   "resumen": "El consistorio municipal ha puesto en marcha los protocolos de acogida y atención social ante la bajada de las temperaturas en la temporada de invierno. El plan busca ofrecer asistencia directa a quienes viven en las calles de la capital.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias8",
+   "seccion": "canarias",
+   "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
+   "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
+   "medio": "Canarias Ahora",
+   "nivel": "B",
+   "img": "https://static.eldiario.es/clip/4fe91b26-e7eb-4dd2-8eb6-b2bb6b758d43_16-9-discover-aspect-ratio_default_0_x1132y480.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Canarias Ahora",
+     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
+     "url": "https://www.eldiario.es/canariasahora/sociedad/cuatro-nuevos-parques-palmas-gran-canaria-declaran-libres-humos-colillas_1_13748302.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "Google News · Canarias actualidad",
+     "titulo": "Cuatro nuevos parques de Las Palmas de Gran Canaria se declaran libres de humos y colillas",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHlKaWN0S3R2NFNYTnRGRHZzQUV5OHp1Q3k5a3JwLUZZWXM3N1laSlhaZk9sS1ROd2NadkNHQkpFSXhiaHVSZFgwWUhiRFFoeXNadWsxV0R3OGdYUnd6LS1EdUFBSkdSSllqYWYzcFd0LWtyOWEyekZtZzh4dTJVekdGS3YtbEFvLXliWjNYSE82bEZCeExGTEsyOVV6UTdLOFBGVzFoRHcyaE12TXZDZExLRWRCRFNWYTZxNmVxZUNDckdsdFpVNHZ5bUFaRjk40gHWAUFVX3lxTE9TN1owRnZOd0h4aWp2cGtqb25mZHdvTm51dGNTYko2VVZpdEpMZXROY2hEaUZjVzN3ZDhHb09HblFLcjBjNjlGZmpaem1CSk9TVk1aOWM5VHlUYTRKdGpXeXdiMHJjZkhMcEoyaFgzNjk0UlJmUGVTTTd0NnBpbk1SSW83VkRIanFkVHNtYzJrOW80ZzV6NmtnRGJPUWRoQnhDQ19vbHduMW1lal96M3BWbHc0aHduWjI0ZjBJSTRmWnk4RHpEMHgwdWdrQzhoTTF3bXdkVVE?oc=5",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "Cuatro parques de Las Palmas de Gran Canaria prohíben fumar y vapear",
+   "resumen": "El Ayuntamiento capitalino y la Asociación Española Contra el Cáncer han sumado cuatro espacios verdes a su red de áreas libres de humos. La iniciativa busca desincentivar el uso de cigarrillos convencionales y electrónicos, además de evitar la presencia de colillas en los jardines.",
    "con_modelo": true
   },
   {
@@ -403,31 +455,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "El animador Lucas Pico muestra pruebas de expresiones faciales en Maya para Rayman",
-   "resumen": "Un animador de Ubisoft ha publicado pruebas técnicas de deformación y expresiones faciales realizadas para un proyecto de Rayman. El trabajo detalla el sistema de animación del personaje utilizando Autodesk Maya.",
-   "con_modelo": true
-  },
-  {
-   "id": "motion4",
-   "seccion": "motion",
-   "titulo": "March Foods Branding Takes Its Cue from the Line",
-   "url": "https://abduzeedo.com/march-foods-branding/",
-   "medio": "Abduzeedo",
-   "nivel": "B",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/march-foods-hero.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Abduzeedo",
-     "titulo": "March Foods Branding Takes Its Cue from the Line",
-     "url": "https://abduzeedo.com/march-foods-branding/",
-     "nivel": "B"
-    }
-   ],
-   "destacada": false,
-   "titulo_es": "Colorido Studios basa la identidad visual de March Foods en cadenas de producción",
-   "resumen": "El estudio ha diseñado la marca para un fabricante industrial empleando símbolos basados en trayectorias mecánicas. El sistema gráfico combina elementos en bucle, iconografía limpia e ilustraciones técnicas.",
+   "titulo_es": "Un animador de Ubisoft muestra sus pruebas de expresión en Maya para Rayman",
+   "resumen": "El animador Lucas Pico ha presentado un desglose técnico de expresiones faciales para el proyecto Rayman Legends Retold. La muestra detalla los métodos de deformación y posado utilizados directamente en el software Autodesk Maya.",
    "con_modelo": true
   },
   {
@@ -449,8 +478,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Operorama explora en un formato interactivo el impacto de la atención",
-   "resumen": "La plataforma CreativeApplications ha recogido el proyecto visual interactivo Operorama. La pieza examina visualmente los mecanismos por los que la concentración y el estímulo configuran los sistemas de creencias.",
+   "titulo_es": "Operorama explora la relación entre la atención humana y las creencias",
+   "resumen": "La plataforma CreativeApplications ha publicado un análisis sobre la pieza interactiva Operorama. La obra combina diseño visual y tecnología para examinar los mecanismos cognitivos que moldean la percepción del espectador.",
    "con_modelo": true
   },
   {
@@ -472,8 +501,31 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "AREA 17 diseña la identidad tipográfica y visual para Spellbook",
-   "resumen": "El estudio AREA 17 ha creado la marca para una herramienta jurídica combinando gráficos de doble diamante y tipografía de estilo rotunda. El desarrollo visual se inspira en la documentación contractual histórica.",
+   "titulo_es": "AREA 17 diseña la identidad visual de la plataforma Spellbook",
+   "resumen": "El estudio de diseño ha creado una imagen de marca que fusiona símbolos jurídicos históricos con tipografía Rotunda de Sharp Type. La herramienta comenzó como un complemento de Word enfocado en la redacción legal asistida por IA.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion1",
+   "seccion": "motion",
+   "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+   "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+   "medio": "Creative Bloq",
+   "nivel": "B",
+   "img": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Creative Bloq",
+     "titulo": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+     "url": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "titulo_es": "El estilo Frutiger Jolly traslada la estética gráfica Y2K a la Navidad",
+   "resumen": "Esta corriente visual adapta los elementos transparentes, texturas brillantes y colores hiperrealistas del estilo Frutiger Aero a temáticas festivas. La tendencia ha resurgido con fuerza en proyectos de diseño digital inspirados en los primeros años de los 2000.",
    "con_modelo": true
   },
   {
@@ -495,31 +547,31 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "WiiDot traslada el motor Godot Engine a la consola Nintendo Wii",
-   "resumen": "Un proyecto técnico ha logrado compilar y ejecutar el motor de videojuegos Godot en la consola Wii de Nintendo. La adaptación permite programar títulos de código abierto para el hardware original de la plataforma.",
+   "titulo_es": "Portan el motor de código abierto Godot Engine a la Nintendo Wii",
+   "resumen": "La comunidad de desarrolladores ha adaptado el motor libre bajo el proyecto WiiDot para que sea ejecutable en la clásica consola de Nintendo. La modificación permite compilar proyectos tridimensionales y bidimensionales aprovechando el hardware y los mandos Wiimote originales.",
    "con_modelo": true
   },
   {
-   "id": "curiosa3",
+   "id": "curiosa5",
    "seccion": "curiosa",
-   "titulo": "A Festive Ring Accelerator for the Holidays",
-   "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
+   "titulo": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
+   "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
    "medio": "Hackaday",
    "nivel": "B",
-   "img": "https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif",
+   "img": "https://hackaday.com/wp-content/uploads/2026/12/magi.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "Hackaday",
-     "titulo": "A Festive Ring Accelerator for the Holidays",
-     "url": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
+     "titulo": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
+     "url": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
      "nivel": "B"
     }
    ],
    "destacada": false,
-   "titulo_es": "Desarrollan un acelerador electromagnético circular doméstico para las fiestas",
-   "resumen": "Un experimento técnico muestra la construcción de un acelerador de partículas en anillo a pequeña escala utilizando electromagnetismo. El dispositivo acelera objetos metálicos en circuito cerrado a gran velocidad.",
+   "titulo_es": "Trilithon Magi: construyen un clúster de Raspberry Pi con forma de monumento megalítico",
+   "resumen": "Un proyecto técnico ha integrado un conjunto de placas de procesamiento emulando la arquitectura de los trilitos de Stonehenge. La estructura organiza el hardware de computación distribuida bajo una disposición física en piedra artificial.",
    "con_modelo": true
   },
   {
@@ -541,8 +593,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Un centro de congresos en Nîmes queda dividido visualmente por una calle histórica",
-   "resumen": "El estudio danés 3XN ha completado un edificio de piedra caliza en el centro histórico de la ciudad francesa. La volumetría de la obra se diseñó para aparentar una partición física provocada por la calzada existente.",
+   "titulo_es": "3XN proyecta en Nimes un centro de congresos partido por una calle histórica",
+   "resumen": "El estudio danés 3XN ha completado un edificio revestido de piedra caliza que se divide en dos volúmenes para preservar el trazado de una vía urbana preexistente. La solución arquitectónica integra la circulación de la ciudad francesa directamente a través de la infraestructura cultural.",
    "con_modelo": true
   },
   {
@@ -564,8 +616,8 @@
     }
    ],
    "destacada": true,
-   "titulo_es": "Sculta: motor de modelado 3D de 1,2 MB en Rust para agentes autónomos",
-   "resumen": "Sculta es un motor ligero de modelado B-rep de código abierto pensado como alternativa a instancias pesadas de Blender. Ofrece interfaz de línea de comandos y compatibilidad con el protocolo MCP para interactuar con agentes.",
+   "titulo_es": "Sculta: motor de modelado 3D ligero en Rust para agentes de IA",
+   "resumen": "Este repositorio libre de 1,2 MB ofrece modelado B-rep, interfaz por línea de comandos y un servidor MCP pensado como alternativa a Blender en modo sin interfaz gráfica. Es compatible con entornos automatizados para creadores que busquen generar geometría tridimensional de manera programática.",
    "con_modelo": true
   },
   {
@@ -575,7 +627,7 @@
    "url": "https://github.com/Koimsurai/Arke",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/309130c0216658393004ff0065843994b62ed936ac724cde7a272516c5f66d47/Koimsurai/Arke",
+   "img": "https://opengraph.githubassets.com/2900bfbfc76aa79f1d650565cfd6850c5f293e91e64a110cff318699626e8dfc/Koimsurai/Arke",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -587,8 +639,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Arke: explorador de archivos ligero para Windows escrito en Rust y GPUI",
-   "resumen": "Este gestor de archivos para Windows busca sustituir al explorador estándar priorizando la velocidad de respuesta. Su interfaz gráfica utiliza el framework acelerado GPUI.",
+   "titulo_es": "Arke: un explorador de archivos rápido para Windows construido en Rust y GPUI",
+   "resumen": "Se trata de un gestor de archivos de código abierto optimizado para el sistema operativo Windows que minimiza los tiempos de carga en carpetas de gran volumen. El software prescinde de dependencias pesadas y utiliza aceleración gráfica para acelerar la navegación.",
    "con_modelo": true
   },
   {
@@ -598,7 +650,7 @@
    "url": "https://github.com/V3sr/chonk.cpp",
    "medio": "Show HN",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/dcb5dea6af4f7f0642df38b835e86ff452b03ebefc9fd4135e0f8c8e64277012/V3sr/chonk.cpp",
+   "img": "https://opengraph.githubassets.com/68c1ebd3ccbef1977e9b0a8756a1c13d168e5a3f42c56eeebeec87b248a1755c/V3sr/chonk.cpp",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -610,8 +662,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "chonk.cpp optimiza la inferencia local de Mistral en GPUs de gama doméstica",
-   "resumen": "Un repositorio de código abierto permite ejecutar modelos densos de Mistral alcanzando tasas de más de 100 tokens por segundo en una sola tarjeta RTX 3090. La biblioteca optimiza el uso de memoria en hardware convencional.",
+   "titulo_es": "Chonk.cpp: ejecutor optimizado para correr Mistral local a 107 tokens por segundo",
+   "resumen": "El proyecto open source demuestra la ejecución de modelos como Mistral 5 Nano con 95.000 millones de parámetros en una tarjeta gráfica RTX 3090. La herramienta permite procesar inferencias a alta velocidad directamente en local sin depender de servicios en la nube.",
    "con_modelo": true
   },
   {
@@ -633,8 +685,8 @@
     }
    ],
    "destacada": false,
-   "titulo_es": "Grad: conjunto de herramientas de post-entrenamiento para modelos pequeños",
-   "resumen": "Se ha publicado Grad, un entorno abierto para entrenar modelos locales reducidos mediante trazas extraídas de sistemas de producción. El sistema permite ajustar modelos abiertos para tareas específicas sin requerir arquitecturas masivas.",
+   "titulo_es": "Grad: entorno de código abierto para el post-entrenamiento de modelos pequeños",
+   "resumen": "Esta infraestructura facilita el entrenamiento de modelos de lenguaje ligeros utilizando registros anónimos de producción. La suite está orientada a desarrolladores que buscan mejorar la precisión de modelos compactos en tareas específicas de productividad.",
    "con_modelo": true
   }
  ]
