@@ -252,11 +252,11 @@ def gemini(cands, cupos, perfil):
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave or not cands:
         return {}
-    modelo = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    modelo = os.environ.get("GEMINI_MODEL", "")
     prompt = (
         "Eres el editor de un resumen diario de noticias para UNA persona concreta. PERFIL:\n" + perfil +
         "\n\nTe paso candidatas por sección con su id. Elige, por sección, hasta el cupo indicado, SOLO las que de verdad "
-        "le interesan a esa persona y son importantes hoy; llena el cupo siempre que haya candidatas aceptables (Canarias, Motion y Para curiosear nunca deben quedarse con menos de 3 si hay material); solo deja huecos si lo que hay es claramente irrelevante o trivial. "
+        "le interesan a esa persona y son importantes hoy; DEVUELVE EXACTAMENTE el cupo de cada sección (o todas las candidatas si hay menos) y aplica el criterio solo para ordenar y descartar lo claramente irrelevante (Canarias, Motion y Para curiosear nunca deben quedarse con menos de 3 si hay material); solo deja huecos si lo que hay es claramente irrelevante o trivial. "
         "Descarta deportes, famosos, opinión, sucesos morbosos y clickbait. Si dos candidatas de secciones distintas tratan el "
         "mismo hecho, queda solo en la sección más adecuada. Ordénalas de más a menos interesante dentro de cada sección. "
         "CRITERIO en MUNDO y ESPAÑA: manda la repercusión (lo que abriría portadas hoy: guerras, elecciones, gobierno, Congreso, tribunales, economía, "
@@ -268,7 +268,7 @@ def gemini(cands, cupos, perfil):
         "\n\nCANDIDATAS: " + json.dumps(cands, ensure_ascii=False))
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    cand = [modelo]
+    cand = [modelo] if modelo else []
     try:  # los nombres fijos de modelo caducan: se descubren con la clave
         lst = json.loads(get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
                              cab={"x-goog-api-key": clave}))["models"]
@@ -334,7 +334,14 @@ def main():
             cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:200],
                           "medios": len({i["fuente"] for i in g["items"]})})
 
-    res = gemini(cands, cfg["cupos"], cfg["perfil"])
+    # dos llamadas en paralelo (política y el resto): más rápidas y Gemini rellena mejor los cupos
+    partes = [("mundo", "espana"), ("ia", "canarias", "motion", "curiosa", "radar")]
+    def llamar(secs):
+        return gemini([c for c in cands if c["seccion"] in secs], {k: cfg["cupos"][k] for k in secs}, cfg["perfil"])
+    res = {}
+    with cf.ThreadPoolExecutor(2) as ex:
+        for parte in ex.map(llamar, partes):
+            res.update(parte)
     elegidas = []
     for sec, cupo in cfg["cupos"].items():
         ids = [c["id"] for c in cands if c["seccion"] == sec]
