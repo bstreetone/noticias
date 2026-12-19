@@ -247,7 +247,7 @@ def gemini(pedido):
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
                 headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-            r = json.loads(urllib.request.urlopen(req, timeout=150).read())
+            r = json.loads(urllib.request.urlopen(req, timeout=70).read())
             arr = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
             print(f"Gemini OK ({m}): {len(arr)} resúmenes")
             return {str(x["id"]): x for x in arr}
@@ -263,6 +263,8 @@ def main():
     todos, estado = [], {}
     with cf.ThreadPoolExecutor(8) as ex:
         for f, items, err in ex.map(bajar, fuentes):
+            if f.get("opcional") and not items:
+                continue  # Reddit bloquea los servidores: se ignora sin avisar en la página
             estado[f["n"]] = len(items) if not err else f"FALLA {err}"
             todos += items
     todos += github_radar()
