@@ -1,0 +1,466 @@
+{
+ "generado": "2026-12-19T12:01:57.850543+00:00",
+ "estado_fuentes": {
+  "El País": 25,
+  "El Mundo": 22,
+  "ABC": 25,
+  "elDiario.es": 25,
+  "EFE": 25,
+  "RTVE": 25,
+  "Maldita.es": 14,
+  "Newtral": 10,
+  "BBC": 20,
+  "The Guardian": 25,
+  "Al Jazeera": 25,
+  "DW": 25,
+  "NYT": 25,
+  "AP": 25,
+  "Reuters": "FALLA HTTP Error 429: Too Many Requests",
+  "La Provincia": 25,
+  "Canarias7": 25,
+  "RTVC": 25,
+  "OpenAI": 8,
+  "Anthropic": "FALLA HTTP Error 429: Too Many Requests",
+  "Google AI": 4,
+  "Simon Willison": 9,
+  "Ars Technica": 20,
+  "Hacker News": "FALLA <urlopen error timed out>",
+  "Motionographer": 5,
+  "Colossal": 10,
+  "Creative Applications": "FALLA HTTP Error 429: Too Many Requests",
+  "Art of the Title": 7,
+  "r/ClaudeAI": "FALLA HTTP Error 429: Too Many Requests",
+  "r/LocalLLaMA": "FALLA HTTP Error 429: Too Many Requests",
+  "r/comfyui": "FALLA HTTP Error 429: Too Many Requests",
+  "r/Cinema4D": "FALLA HTTP Error 429: Too Many Requests",
+  "r/MotionDesign": "FALLA HTTP Error 429: Too Many Requests"
+ },
+ "noticias": [
+  {
+   "id": "ia0",
+   "seccion": "ia",
+   "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "extracto": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "medio": "Google AI",
+   "nivel": "A",
+   "img": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Google AI",
+     "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+     "nivel": "A"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "titulo_es": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "con_modelo": false
+  },
+  {
+   "id": "ia1",
+   "seccion": "ia",
+   "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "extracto": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "medio": "OpenAI",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "OpenAI",
+     "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "resumen": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "titulo_es": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "con_modelo": false
+  },
+  {
+   "id": "ia2",
+   "seccion": "ia",
+   "titulo": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+   "extracto": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "medio": "Ars Technica",
+   "nivel": "B",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Ars Technica",
+     "titulo": "Chemists turn carbon dioxide from the air into recyclable plastic",
+     "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "resumen": "During recycling, the carbon dioxide gets captured into a mineral.",
+   "titulo_es": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "con_modelo": false
+  },
+  {
+   "id": "mundo0",
+   "seccion": "mundo",
+   "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+   "extracto": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "medio": "BBC",
+   "nivel": "A",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "nivel": "A"
+    },
+    {
+     "medio": "DW",
+     "titulo": "China 'Dune' premiere canceled amid rumored costume furore",
+     "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Cinemas in several Chinese cities have also pulled advance screenings.",
+   "titulo_es": "Dune apologises for costume designer's comments after China premiere cancelled",
+   "con_modelo": false
+  },
+  {
+   "id": "mundo1",
+   "seccion": "mundo",
+   "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+   "extracto": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+     "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A"
+    },
+    {
+     "medio": "AP",
+     "titulo": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "resumen": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+   "titulo_es": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "con_modelo": false
+  },
+  {
+   "id": "mundo2",
+   "seccion": "mundo",
+   "titulo": "US says thousands of Somali refugees could be deported",
+   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+   "extracto": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "medio": "BBC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "nivel": "A"
+    },
+    {
+     "medio": "AP",
+     "titulo": "Rubio determines Somali refugees without permanent residence can be deported",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "resumen": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+   "titulo_es": "US says thousands of Somali refugees could be deported",
+   "con_modelo": false
+  },
+  {
+   "id": "espana0",
+   "seccion": "espana",
+   "titulo": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
+   "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+   "extracto": "Era el nombre propio del día. Unos días después de haber pedido salir del Real Madrid públicamente , Endrick acaparaba todas las miradas en la antesala del duelo ante el Deportivo de este domingo (21.00). «No he hablado, no voy a hablar, y si la puerta estaba cerrada, ahora está más cerrada todavía», sentenció José Mourinho nada más empezar a comparecer. El portugués descartó que la situación afecte al vestuario: «Un jugador puede estar más feliz, menos feliz, pero no creo que pueda condicionar. El grupo es muy bueno, ellos son muy amigos».El delantero brasileño, de 20 años, apenas ha tenido p",
+   "medio": "ABC",
+   "nivel": "B",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/19/DAMBin-R1EF73RYbN9aMyTy9kVGPhP-1200x840@diario_abc.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "EFE",
+     "titulo": "Jose Mourinho, sobre Endrick: «Si la puerta estaba cerrada, ahora está más cerrada» - EFE",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdmMtZUNGTDY1T3dLU2lqMFhmOUhLUzgwTXRuUkFuUFhmRnYzMlh0TFBZSXUwdHE5bmNENUJFcV9ZeUVvYXBCbmtiblloLUNoOXR3c2haS1k2Q3UxMlhGdGNETV95ZjloOTBDOEYzeVFFUjIydHE0WnVEcFhiZw?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "RTVE",
+     "titulo": "Jose Mourinho se pone serio sobre Endrick: \"Si la puerta estaba cerrada, ahora está más cerrada\"",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjBkak55MUgtMFRYZWJ5ZTQ3R0IzSnFGcGxJeFVQQnNDZWlGcXE4MDg5d2x6VjZGWE1vX08ydl9WbmxjVXlJbjczZGZ2clNJQmhmaU9SMTV0WDNIa2pSamVmVXg3cnVJMDdzU0dZR2JyaHphU1JvczhvaFN5d3dDRWZZVkFIcFdmY3B2SHZvT1BxRGtRQXdTWWRiVmNqeFZVNVJVTnpKMGlyaWRNb1NmUTlOdEtnb3R2UUd4MDVzcG54em1PbVZDUklKU0R6NnBQUU9hMTd1Y1Rrdw?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "El País",
+     "titulo": "Mourinho, sobre Endrick: “Si la puerta estaba cerrada, ahora más todavía”",
+     "url": "https://elpais.com/deportes/futbol/2026-12-19/mourinho-sobre-endrick-si-la-puerta-estaba-cerrada-ahora-mas-todavia.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
+     "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Era el nombre propio del día. Unos días después de haber pedido salir del Real Madrid públicamente , Endrick acaparaba todas las miradas en la antesala del duelo ante el Deportivo de este domingo (21.00). «No he hablado, no voy a hablar, y si la puerta estaba …",
+   "titulo_es": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
+   "con_modelo": false
+  },
+  {
+   "id": "espana1",
+   "seccion": "espana",
+   "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+   "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+   "extracto": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que no identifica a estas fuentes, asegura, no obstante, que los objetivos y el cronograma de dicha operación siguen sin estar claros del todo.Desarrollar una operación militar contra la nación insular, situada a 90 millas al sur de Florida (unos 140 kilómetros), fue el tema de una reunión presidida esta semana por Ricky Buria, jefe de gabine",
+   "medio": "ABC",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "EFE",
+     "titulo": "EEUU prepara una posible operación militar en Cuba, según CNN - EFE",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRU9OYWZtU0JaOGJKQk9OSThldWRrNWNadkJ6NXBuNzhYaldDa21xMWw0dVliQXFINHBubmhvd05uc2FZRGNJV2VlbkUxSVdyaXhMX3g0NkpDOGtjeEdWeE1yeFJhYXh1YW5WSHY5R2lWRmNwZGRZb1VKYXdlbHVZZU9FVlFFd1gx?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "El Mundo",
+     "titulo": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "resumen": "Estados Unidos organiza a su ejército al más alto nivel para preparar una posible operación en Cuba , según informa la CNN, que cita como fuentes a tres funcionarios en activo y un exfuncionario que están al tanto de los preparativos castrenses.La cadena, que …",
+   "titulo_es": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+   "con_modelo": false
+  },
+  {
+   "id": "espana2",
+   "seccion": "espana",
+   "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+   "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+   "extracto": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad bajo vigilancia.La sentencia fue leída por la jueza que supervisa su caso en la justicia federal, Margaret Garnett, en los juzgados del sur de Manhattan, no muy lejos del lugar del crimen, en la acera de un hotel del Midtown donde la compañía de Thompson celebraba una conferencia. Le disparó por la espalda y salió huyendo en una bicicleta",
+   "medio": "ABC",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 3,
+   "versiones": [
+    {
+     "medio": "RTVE",
+     "titulo": "Luigi Mangione es condenado a 35 años de cárcel por el asesinato del CEO de la aseguradora UnitedHealthcare",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0Q5b29SbmtnNGpQNTNrR3BEQjJESkFkdEJ1akUwc3hXMnFYQzEwTGNaQ05uMEFzaUtPbmh0R2FYNDRxVkgyYVllRHAyYUlhSTdkSG9pSHBUcWc3dk0xaWQxaUpQVHZzVU5zSGdqTjdMV1FtbU5WQ1pfUGhjZHNocUw5Sy1kUTZXajUxR1pYQTI1ZlFGTGlnQTRkYmdLbENxa2JtOHc3N2RWeUdpUTZ6N01BY3VZdTBlYkppV0dkaW1vdmJneHVReHNMSk9Ma0wzYjFfSG51QjFiZ1l6ZmdHUHN3?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "ABC",
+     "titulo": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+     "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+     "nivel": "B"
+    },
+    {
+     "medio": "elDiario.es",
+     "titulo": "Luigi Mangione, condenado a 35 años de cárcel en el caso federal por el asesinato del CEO de UnitedHealthCare, Brian Thompson",
+     "url": "https://www.eldiario.es/internacional/mangione-condenado-35-anos-caso-federal-asesinato-ceo-unitedhelathcare-brian-thompson-manhattan_1_13747270.html",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "resumen": "Luigi Mangione, el joven que mató hace dos años a Brian Thompson , consejero delegado de UnitedHealthcare, la mayor aseguradora médica de EE.UU, fue sentenciado este viernes a una pena de 35 años y cinco meses de cárcel, además de otros cinco años de libertad …",
+   "titulo_es": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias0",
+   "seccion": "canarias",
+   "titulo": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YWhOSFduUFBYc2szT25YNTZfWmRualhKU0s0UFl0dFFoZzJhYzRvRHAxY3FRUHhKRy10WGRwVzZOZnR6SE5wc01vWWJ3alhndi0zancwS1NZRXBWeE50RFdnWExXcnRXY1dEckdOckFZWXNGa1E?oc=5",
+   "extracto": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros Radio Televisión Canaria",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YWhOSFduUFBYc2szT25YNTZfWmRualhKU0s0UFl0dFFoZzJhYzRvRHAxY3FRUHhKRy10WGRwVzZOZnR6SE5wc01vWWJ3alhndi0zancwS1NZRXBWeE50RFdnWExXcnRXY1dEckdOckFZWXNGa1E?oc=5",
+     "nivel": "A"
+    },
+    {
+     "medio": "La Provincia",
+     "titulo": "Jinámar renueva 446 viviendas con 5,1 millones de euros de inversión",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQzQ0ZDhWUjlsdHUxTVVGcTJPZk5CeVk1SDl0Vm4wQURwdDlJS2JiMk5RdWhLV3VybU1sZnpBSTNEd0dXMTlibzNyenBaenVtb3NqYk5ZaDZWNXd0Z3FLaGEwY3VQQWJlcDhBbVdXZ0JIWWRDSHZiNllMYjhEcUhDLXNkU3c1eENCeTlhUGhLTW40clBkd0RoUlpSSdIBoAFBVV95cUxPaEQzaWMxRjJKek0yQnFGWkdWT0JGMXNZdURCUXkyM1ZacFlwUWtEQVlMYTBacERmcmp6Q0RpSUVKeWwtMFlFenJ1NS1uUS1mMlFUVHhRX1hBQ3RQNkVGeWxuNHhzYkwzNUIySnZCbXpIT3F0TlNYZjRXRFI1NndId2ZjeUFWcW9CaGFpZ1UzTFM1TVBTTm1FQy1jbkMxaU1W?oc=5",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "resumen": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros Radio Televisión Canaria",
+   "titulo_es": "El proyecto de rehabilitación de 446 viviendas en Jinámar supera los cinco millones de euros",
+   "con_modelo": false
+  },
+  {
+   "id": "canarias1",
+   "seccion": "canarias",
+   "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+   "extracto": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
+   "medio": "RTVC",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "RTVC",
+     "titulo": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0ZucVdodGVNcUhEZ041Nm5rQWdYRW5xSlAzaTB6QTBnU2pESHk4M1lYck9iRmNpM0pJdXJIOHFyRXljYnhLd2V4dEZsX054ZnRVQkxtN1dwbkhtVlhOaVRpQ1JMenUzQkF1Z05lTDV4V1BJTGlMZzd1Y0E4QTlSZFV4T1NhV0Z2TE1vMg?oc=5",
+     "nivel": "A"
+    }
+   ],
+   "destacada": false,
+   "resumen": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas Radio Televisión Canaria",
+   "titulo_es": "Cierre de un tramo de Circunvalación de Las Palmas hacia Arucas",
+   "con_modelo": false
+  },
+  {
+   "id": "motion0",
+   "seccion": "motion",
+   "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+   "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+   "extracto": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle appeared first on Colossal .",
+   "medio": "Colossal",
+   "nivel": "B",
+   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Colossal",
+     "titulo": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+     "url": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Bridal in color and material, \"Her Chamber\" is veiled under a canopy of wedding dresses. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Portia Mu…",
+   "titulo_es": "Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle",
+   "con_modelo": false
+  },
+  {
+   "id": "motion1",
+   "seccion": "motion",
+   "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+   "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+   "extracto": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand and share a lab with the people who build them.",
+   "medio": "Motionographer",
+   "nivel": "B",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Motionographer",
+     "titulo": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+     "url": "https://motionographer.com/2026/12/16/what-the-screen-remembers-volvox-labs-at-offf-barcelona-2026/",
+     "nivel": "B"
+    }
+   ],
+   "destacada": false,
+   "resumen": "When was the last time you looked at the side of a screen? At OFFF Barcelona 2026, Tim Thompson sat down with Kamil Nawratil of Volvox Labs, the Brooklyn studio whose robots paint on LED, draw in sand and share a lab with the people who build them.",
+   "titulo_es": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+   "con_modelo": false
+  },
+  {
+   "id": "radar0",
+   "seccion": "radar",
+   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "extracto": "Repositorio nuevo con 32239 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "medio": "GitHub",
+   "nivel": "C",
+   "img": "https://opengraph.githubassets.com/20b3ed6cb4ea505ccb49ac50daa0bb2d1355c82231e2b059a9ee85edbdf6e7b9/walidboulanouar/freefall",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "GitHub",
+     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "nivel": "C"
+    }
+   ],
+   "destacada": true,
+   "resumen": "Repositorio nuevo con 32239 estrellas en menos de una semana. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "con_modelo": false
+  },
+  {
+   "id": "radar1",
+   "seccion": "radar",
+   "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
+   "url": "https://github.com/saadkamal/opensky",
+   "extracto": "Repositorio nuevo con 5954 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "medio": "GitHub",
+   "nivel": "C",
+   "img": "",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "GitHub",
+     "titulo": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
+     "url": "https://github.com/saadkamal/opensky",
+     "nivel": "C"
+    }
+   ],
+   "destacada": false,
+   "resumen": "Repositorio nuevo con 5954 estrellas en menos de una semana. The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "titulo_es": "saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini",
+   "con_modelo": false
+  }
+ ]
+}

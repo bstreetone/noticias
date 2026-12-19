@@ -1,0 +1,27 @@
+name: Noticias diarias
+on:
+  schedule:
+    - cron: "30 5 * * *"   # 05:30 UTC (06:30 en Canarias en invierno, 05:30 en verano)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generar página
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python generar.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "noticias-bot"
+          git config user.email "noticias-bot@users.noreply.github.com"
+          git add docs
+          git commit -m "Noticias $(date -u +%F)" || echo "sin cambios"
+          git push
