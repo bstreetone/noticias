@@ -228,12 +228,24 @@ def gemini(pedido):
               "ni opinión, sin inventar. Responde SOLO con un array JSON.\n\n" + json.dumps(pedido, ensure_ascii=False))
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    for m in (modelo, "gemini-2.0-flash", "gemini-flash-latest"):
+    # modelos disponibles hoy con esa clave: los nombres fijos caducan, así que se descubren
+    cand = [modelo]
+    try:
+        lst = json.loads(get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                             cab={"x-goog-api-key": clave}))["models"]
+        fl = [m["name"].split("/")[-1] for m in lst
+              if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]
+              and not any(x in m["name"] for x in ("lite", "image", "tts", "live", "audio", "thinking", "exp"))]
+        print("Modelos flash disponibles:", fl)
+        cand = [m for m in fl if m == modelo] + sorted(fl, reverse=True)
+    except Exception as e:
+        print("No pude listar modelos:", str(e)[:100])
+    for m in cand[:4]:
         try:
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
                 headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-            r = json.loads(urllib.request.urlopen(req, timeout=90).read())
+            r = json.loads(urllib.request.urlopen(req, timeout=150).read())
             arr = json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
             print(f"Gemini OK ({m}): {len(arr)} resúmenes")
             return {str(x["id"]): x for x in arr}
