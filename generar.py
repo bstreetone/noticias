@@ -90,7 +90,7 @@ def parsear(xml, f):
                 "image" in (h.get("type") or "image") or h.get("medium") == "image" or t == "thumbnail"):
                 img = h.get("url")
                 break
-        if f.get("gn") and " - " in titulo:  # Google News añade " - Medio"
+        if (f.get("gn") or f.get("q")) and " - " in titulo:  # Google News añade " - Medio"
             titulo = titulo.rsplit(" - ", 1)[0]
         if len(titulo) >= 20 and enlace:  # descarta títulos vacíos o de portada
             pts = re.search(r"Points:\s*(\d+)", desc)
@@ -102,8 +102,8 @@ def parsear(xml, f):
 
 
 def url_fuente(f):
-    if f.get("gn"):
-        q = urllib.parse.quote(f"site:{f['gn']} when:2d")
+    if f.get("gn") or f.get("q"):
+        q = urllib.parse.quote(f"site:{f['gn']} when:2d" if f.get("gn") else f"{f['q']} when:2d")
         lang = f.get("l", "es")
         gl, ceid = ("ES", "ES:es") if lang == "es" else ("US", "US:en")
         return f"https://news.google.com/rss/search?q={q}&hl={lang}&gl={gl}&ceid={ceid}"
@@ -115,31 +115,38 @@ def bajar(f):
         items = parsear(get(url_fuente(f)), f)
     except Exception as e:
         return f, [], str(e)[:60]
-    edad = 240 if f["s"] == "motion" else MAX_EDAD_H  # motion publica poco: 10 días
+    edad = {"motion": 240, "curiosa": 240, "radar": 120}.get(f["s"], MAX_EDAD_H)  # estas secciones publican menos
     items = [i for i in items if not i["fecha"] or AHORA - i["fecha"] < timedelta(hours=edad)]
     items.sort(key=lambda i: i["fecha"] or AHORA, reverse=True)
     return f, items[: f.get("max", 25)], None
 
 
+TEMAS_GH = ["comfyui", "motion-graphics", "design-tools", "creative-coding", "3d", "ai-tools", "productivity",
+            "windows", "desktop-app", "self-hosted", "browser-extension"]
+
+
 def github_radar():
-    """Repos nuevos que suben (API pública; con GITHUB_TOKEN sube el límite)."""
-    desde = (AHORA - timedelta(days=7)).strftime("%Y-%m-%d")
+    """Repos de código abierto que suben, por temas útiles para un creativo (API pública; con GITHUB_TOKEN sube el límite)."""
+    desde = (AHORA - timedelta(days=45)).strftime("%Y-%m-%d")
     cab = {"Accept": "application/vnd.github+json"}
     if os.environ.get("GITHUB_TOKEN"):
         cab["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
-    q = urllib.parse.quote(f"created:>{desde} stars:>200")
-    try:
-        d = json.loads(get(f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=15", cab=cab))
-    except Exception:
-        return []
-    out = []
-    for r in d.get("items", []):
-        if not r.get("description"):
+    out, vistos = [], set()
+    for t in TEMAS_GH:
+        q = urllib.parse.quote(f"topic:{t} created:>{desde} stars:>60")
+        try:
+            d = json.loads(get(f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=6", cab=cab))
+        except Exception:
             continue
-        out.append({"titulo": f"{r['full_name']}: {r['description']}"[:160], "url": r["html_url"],
-                    "extracto": f"Repositorio nuevo con {r['stargazers_count']} estrellas en menos de una semana. {r['description']}",
-                    "fecha": AHORA, "img": "", "fuente": "github", "medio": "GitHub", "nivel": "C",
-                    "seccion": "radar", "verif": False, "puntos": r["stargazers_count"]})
+        for r in d.get("items", []):
+            if not r.get("description") or r["full_name"] in vistos:
+                continue
+            vistos.add(r["full_name"])
+            out.append({"titulo": f"{r['full_name']}: {r['description']}"[:160], "url": r["html_url"],
+                        "extracto": f"Repositorio de código abierto ({r.get('license') and r['license'].get('spdx_id') or 'licencia no indicada'}) "
+                                    f"con {r['stargazers_count']} estrellas, tema {t}. {r['description']}",
+                        "fecha": AHORA, "img": "", "fuente": "github", "medio": "GitHub", "nivel": "C",
+                        "seccion": "radar", "verif": False, "puntos": r["stargazers_count"]})
     return out
 
 
@@ -166,20 +173,27 @@ def agrupar(items):
 
 
 # ---------- reglas de fiabilidad y alarma ----------
-ALARMA_SUBE = r"sentenc|prison|c[aá]rcel|muert|fallec|asesin|ataque|atentado|guerra|explosi|terremoto|tsunami|alerta (roja|naranja)|evacu|huelga|dimisi|aprueba|aprobad|decreta|ley |sentencia|condena|killed|dead|death|attack|war|strike|approves|signs|bans|ban |ruling|sanction|recall|breach|hack"
-ALARMA_BAJA = r"podr[ií]a|quiz[aá]|rumor|filtra|according to|could|might|may |reportedly|shocking|incre[ií]ble|bomba|brutal"
 DESMIENTE = r"bulo|falso|desmiente|no es cierto|hoax|fake|engañ"
+SECC_ALARMA = ("ia", "mundo", "espana", "canarias")
 
 
-def alarma(titulo, extracto, seccion):
-    if seccion in ("motion", "radar"):
+def alarma(texto, seccion):
+    """0-3 por puntos: muertos y decisión oficial o impacto concreto suben; condicionales y atribuciones débiles bajan."""
+    if seccion not in SECC_ALARMA:
         return 0
-    t = (titulo + " " + extracto).lower()
-    n = min(3, len(re.findall(ALARMA_SUBE, t)))
-    n -= 1 if re.search(ALARMA_BAJA, t) else 0
-    if re.search(r"muert|fallec|killed|dead|death|terremoto|tsunami|atentado|attack", t):
-        n = max(n, 2)
-    return max(0, min(3, n))
+    t = texto.lower()
+    p = 0
+    if re.search(r"muert|fallec|asesin|v[ií]ctim|cad[aá]ver|naufrag|ahog|mata[nr]|killed|dead", t):
+        p += 2
+    if re.search(r"guerra|ataque|bombard|atentado|militar|misil|tiroteo|invasi[oó]n|secuestr|crisis", t):
+        p += 1
+    if re.search(r"aprueba|decreta|ordena|expuls|sanci[oó]n|prohíbe|prohibe|condena|sentencia|dimite|dimisi|detiene|detenid|arresta|cierra|investiga|acusa|imputa", t):
+        p += 1
+    if re.search(r"\d[\d.,]*\s*(millones|personas|euros|migrantes|refugiados|%|menores|heridos)|alerta (roja|naranja)|evacu|huelga|apag[oó]n|colapso|emergencia", t):
+        p += 1
+    if re.search(r"podr[ií]a|posible|supuest|presunt|plantea|estudia|rumor|según cnn|barajar|baraja|quiz[aá]", t):
+        p -= 1
+    return max(0, min(3, p))
 
 
 def valorar(grupo, verificadores):
@@ -303,11 +317,11 @@ def main():
         pun = sorted(((puntuar(g), g) for g in grupos), key=lambda x: -x[0][0])
         lista, usados = [], {}
         for (p, mejor), g in pun:
-            if usados.get(mejor["fuente"], 0) >= 4:
+            if usados.get(mejor["fuente"], 0) >= 3:
                 continue
             usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
             lista.append((mejor, g))
-            if len(lista) >= 10:
+            if len(lista) >= 14:
                 break
         for k, (mejor, g) in enumerate(lista):
             cid = f"{sec}{k}"
@@ -331,11 +345,23 @@ def main():
             ext = mejor["extracto"]
             elegidas.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "url": mejor["url"],
                              "medio": mejor["medio"], "nivel": mejor["nivel"], "img": mejor["img"],
-                             "fiab": valorar(g, verifs), "alarma": alarma(mejor["titulo"], ext, sec),
+                             "fiab": valorar(g, verifs), "alarma": 0,
                              "versiones": versiones, "destacada": n == 0,
                              "titulo_es": (r or {}).get("titulo") or mejor["titulo"],
                              "resumen": (r or {}).get("resumen") or (ext[:260] + ("…" if len(ext) > 260 else "")),
                              "con_modelo": bool(r)})
+
+    for e in elegidas:
+        e["alarma"] = alarma(e["titulo_es"] + " " + e["resumen"], e["seccion"])
+    # mismo hecho en dos secciones (titulares ya en español): se queda el primero
+    unicas, tks = [], []
+    for e in elegidas:
+        tk = tokens(e["titulo_es"])
+        if any(len(tk & t) >= 3 and len(tk & t) / len(tk | t) >= 0.3 for t in tks):
+            continue
+        tks.append(tk)
+        unicas.append(e)
+    elegidas = unicas
 
     # foto de cada noticia (la de la fuente o su og:image); sin foto, la tarjeta usa su color
     def poner_img(e):
@@ -355,7 +381,8 @@ def main():
 ETQ_FIAB = {"confirmada": "Confirmada", "una sola fuente": "Una sola fuente", "rumor": "Rumor", "desmentida": "Desmentida"}
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
-COLOR = {"ia": "#d7f23a", "mundo": "#ff6a3d", "espana": "#ffd23f", "canarias": "#57d6c8", "motion": "#c6a8ff", "radar": "#ff9ec7"}
+COLOR = {"ia": "#d7f23a", "mundo": "#ff6a3d", "espana": "#ffd23f", "canarias": "#57d6c8", "motion": "#c6a8ff",
+         "curiosa": "#8ec5ff", "radar": "#ff9ec7"}
 SIGLA = {"ia": "IA", "mundo": "MUNDO", "espana": "ESPAÑA", "canarias": "CANARIAS", "motion": "MOTION", "radar": "RADAR"}
 
 
@@ -377,12 +404,14 @@ def tarjeta(e, num):
     copiar = esc(f'{e["titulo_es"]}\n{e["url"]}\n{e["resumen"]}', quote=True)
     puntos = "●" * e["alarma"] + "○" * (3 - e["alarma"])
     modelo = "" if e["con_modelo"] else '<span class="chip suave" title="Sin resumen del modelo: extracto del medio">extracto</span>'
+    alarma_chip = (f'<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{puntos}</i></span>'
+                   if e["seccion"] in SECC_ALARMA else "")
     cls = "card" + (" hero" if e["destacada"] else "") + ("" if e["img"] else " sinfoto")
     return f'''<article class="{cls}">{img}
 <div class="cuerpo"><div class="meta"><span class="num">/{num:03d}</span>
 <span class="chip niv{e["nivel"]}" title="Nivel de fuente">{esc(e["medio"])} · {e["nivel"]}</span>
 <span class="chip fi {e["fiab"].replace(" ", "-")}">{ETQ_FIAB[e["fiab"]]}</span>
-<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{puntos}</i></span>{modelo}</div>
+{alarma_chip}{modelo}</div>
 <h3><a href="{esc(e["url"])}" target="_blank" rel="noopener">{esc(e["titulo_es"])}</a></h3>
 <p>{esc(e["resumen"])}</p>{ver}
 <button class="chip btn" data-copiar="{copiar}">Copiar para revisar con Claude</button></div></article>'''
@@ -400,7 +429,7 @@ def pagina(datos, cfg):
         for e in es:
             num += 1
             cards += tarjeta(e, num)
-        secs += (f'<section id="{sec}" data-sec="{sec}" style="--c:{COLOR[sec]}"><header class="sh"><h2>{html.escape(nombre)}</h2>'
+        secs += (f'<section id="{sec}" data-sec="{sec}"><header class="sh"><h2>{html.escape(nombre)}</h2>'
                  f'<span class="cnt">{len(es):02d}</span></header><div class="rejilla">{cards}</div></section>')
     filtros = '<button class="tab on" data-f="todas">Todas</button>' + "".join(
         f'<button class="tab" data-f="{s}" style="--c:{COLOR[s]}">{n}</button>' for s, n in cfg["secciones"].items()
@@ -420,60 +449,57 @@ PLANTILLA = """<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noticias · {{DIA}} {{FECHA}}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#eeeadf;--ink:#0d0d0d;--mu:#5d584d;--line:#0d0d0d;--card:#f7f4ea;--ok:#12703f;--wa:#9a6400;--ma:#b3261e}
-@media(prefers-color-scheme:dark){:root{--paper:#121110;--ink:#f1ede2;--mu:#a49d8c;--line:#f1ede2;--card:#1b1916;--ok:#4cc38a;--wa:#e0b341;--ma:#ff7a6b}}
+:root{--paper:#eeeadf;--ink:#0d0d0d;--mu:#5d584d;--line:rgba(13,13,13,.16);--card:#f7f4ea;--ma:#b3261e}
+@media(prefers-color-scheme:dark){:root{--paper:#121110;--ink:#f1ede2;--mu:#a49d8c;--line:rgba(241,237,226,.18);--card:#1b1916;--ma:#ff7a6b}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;
  background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:5px 5px}
 .wrap{max-width:1280px;margin:0 auto;padding:0 22px}
-.top{display:flex;justify-content:space-between;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;padding:14px 0;border-bottom:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.04em;text-transform:uppercase;padding:14px 0}
 .mast{background:var(--ink);color:var(--paper);margin:18px 0 0;padding:22px 26px 16px;border-radius:6px;position:relative}
 .mast h1{margin:0;font:400 clamp(58px,13.5vw,190px)/.88 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em}
 .mast .row{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-top:14px;font:500 12px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.05em}
 .mast .sello{background:var(--paper);color:var(--ink);padding:3px 10px;border-radius:999px}
-.hand{font:600 30px Caveat,cursive;text-transform:none;letter-spacing:0;color:#d7f23a;transform:rotate(-2deg);display:inline-block}
-nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;border-bottom:1px solid var(--line);margin-top:6px}
-.tab{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 16px;cursor:pointer}
+nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;margin-top:6px}
+.tab{font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.04em;background:transparent;color:var(--ink);border:1px solid rgba(128,128,128,.45);border-radius:999px;padding:6px 16px;cursor:pointer}
 .tab:hover,.tab.on{background:var(--c,#d7f23a);color:#0d0d0d;border-color:#0d0d0d}
-.sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid var(--ink);margin:46px 0 16px;padding-bottom:4px}
-.sh h2{margin:0;font:400 clamp(44px,8vw,104px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;background:linear-gradient(transparent 62%,var(--c) 62%);padding:0 6px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:baseline;margin:54px 0 18px}
+.sh h2{margin:0;font:400 clamp(44px,8vw,104px)/.95 Anton,Impact,sans-serif;text-transform:uppercase}
 .cnt{font:500 14px "IBM Plex Mono",monospace;color:var(--mu)}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px;align-items:stretch}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;border-top:8px solid var(--c)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
 .card.hero{grid-column:1/-1;flex-direction:row;min-height:380px}
 .card.hero .foto{flex:1.25;aspect-ratio:auto}.card.hero .cuerpo{flex:1;padding:24px 28px 26px}
 .card.hero.sinfoto .cuerpo{flex:1}
-.foto{display:block;aspect-ratio:16/10;background:var(--c);border-bottom:1px solid var(--line);overflow:hidden}
-.card.hero .foto{border-bottom:0;border-right:1px solid var(--line)}
+.foto{display:block;aspect-ratio:16/10;background:var(--line);overflow:hidden}
+.card.hero .foto{border:0}
 .foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.foto:hover img{transform:scale(1.04)}
 .cuerpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.num{font:500 13px "IBM Plex Mono",monospace;margin-right:4px}
 .chip{display:inline-block;border-radius:999px;border:1px solid var(--line);padding:2px 11px;font:500 11.5px "IBM Plex Mono",monospace;color:var(--ink);background:transparent;text-decoration:none;text-transform:uppercase;letter-spacing:.03em}
-.chip i{font-style:normal;letter-spacing:1px}.nivA{background:var(--c);color:#0d0d0d}.suave{opacity:.6}
-.fi.confirmada{color:var(--ok);border-color:var(--ok)}.fi.una-sola-fuente,.fi.rumor{color:var(--wa);border-color:var(--wa)}.fi.desmentida{color:var(--ma);border-color:var(--ma)}
-.a2,.a3{color:var(--ma);border-color:var(--ma)}.a1{color:var(--wa);border-color:var(--wa)}
+.chip i{font-style:normal;letter-spacing:1px}.suave{opacity:.6}
+.fi.desmentida,.a2,.a3{color:var(--ma)}
 h3{margin:2px 0 0;font:400 clamp(27px,2.6vw,36px)/1.04 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.005em}
 .hero h3{font-size:clamp(36px,4.4vw,64px);line-height:1}
-h3 a{color:inherit;text-decoration:none;background:linear-gradient(var(--c),var(--c)) 0 100%/0 .28em no-repeat;transition:background-size .25s}
-h3 a:hover{background-size:100% .28em}
+h3 a{color:inherit;text-decoration:none}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .card p{margin:0;color:var(--ink);opacity:.9}.hero p{font-size:18px}
 .medios{display:flex;flex-wrap:wrap;gap:6px}.ver ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px;display:grid;gap:7px}
 .ver li b{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu)}.ver a{color:var(--ink)}
 .ver summary{cursor:pointer;list-style:none;display:inline-block}
-.btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover,.ver summary:hover{background:var(--c);color:#0d0d0d;border-color:#0d0d0d}
+.btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover,.ver summary:hover{background:var(--ink);color:var(--paper)}
 .nota,footer{font:500 12px "IBM Plex Mono",monospace;color:var(--mu);margin:34px 0 0}
-footer{border-top:1px solid var(--line);padding:16px 0 50px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer .hand{color:var(--ink)}
-@media(max-width:760px){.card.hero{flex-direction:column;min-height:0}.card.hero .foto{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--line)}.mast{padding:16px}}
+footer{padding:16px 0 50px}
+@media(max-width:760px){.card.hero{flex-direction:column;min-height:0}.card.hero .foto{aspect-ratio:16/10}.mast{padding:16px}}
 </style></head><body><div class="wrap">
 <div class="top"><span>Edición diaria · sin paja</span><span>{{DIA}} {{FECHA}}</span><span>~{{MIN}} min de lectura</span></div>
 <div class="mast"><h1>Noticias<br>del día.</h1>
-<div class="row"><span class="sello">{{N}} historias filtradas para ti</span><span class="hand">Lo que importa, sin ruido.</span><span>Generado {{HORA}}</span></div></div>
+<div class="row"><span class="sello">{{N}} historias filtradas para ti</span><span>Generado {{HORA}}</span></div></div>
 <nav>{{FILTROS}}</nav>
 <main>{{SECCIONES}}{{NOTA}}</main>
-<footer><span>A = agencias, públicos, oficiales · B = prensa seria · C = Reddit/HN/GitHub (detectan, no confirman). «Confirmada» = 2+ fuentes A/B independientes. Alarma 0-3 por reglas.</span><span class="hand">Data, pero con criterio.</span></footer>
+<footer><span>A = agencias, públicos, oficiales · B = prensa seria · C = Reddit/HN/GitHub (detectan, no confirman). «Confirmada» = 2+ fuentes A/B independientes. Alarma 0-3 por reglas.</span></footer>
 </div>
 <script>
 document.addEventListener('click',e=>{

@@ -3,9 +3,10 @@
   "ia": 3,
   "mundo": 3,
   "espana": 3,
-  "canarias": 2,
-  "motion": 2,
-  "radar": 2
+  "canarias": 4,
+  "motion": 4,
+  "curiosa": 3,
+  "radar": 4
  },
  "secciones": {
   "ia": "IA y tecnología",
@@ -13,7 +14,8 @@
   "espana": "España",
   "canarias": "Canarias",
   "motion": "Motion y 3D",
-  "radar": "Radar"
+  "curiosa": "Para curiosear",
+  "radar": "Radar gratis"
  },
  "fuentes": [
   {
@@ -270,7 +272,251 @@
    "nivel": "C",
    "s": "radar",
    "u": "https://hnrss.org/show?points=100"
+  },
+  {
+   "id": "kottke",
+   "n": "Kottke.org",
+   "u": "https://feeds.kottke.org/main",
+   "s": "curiosa",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "openculture",
+   "n": "Open Culture",
+   "u": "https://feeds.feedburner.com/OpenCulture",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "atlas",
+   "n": "Atlas Obscura",
+   "u": "https://www.atlasobscura.com/feeds/latest",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "marginalian",
+   "n": "The Marginalian",
+   "u": "https://www.themarginalian.org/feed/",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "aeon",
+   "n": "Aeon",
+   "u": "https://aeon.co/feed.rss",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "quanta",
+   "n": "Quanta",
+   "u": "https://www.quantamagazine.org/feed/",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "laughing",
+   "n": "Laughing Squid",
+   "u": "https://laughingsquid.com/feed/",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "hackaday",
+   "n": "Hackaday",
+   "u": "https://hackaday.com/blog/feed/",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "cooltools",
+   "n": "Cool Tools",
+   "u": "https://kk.org/cooltools/feed",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "dezeen",
+   "n": "Dezeen",
+   "u": "https://www.dezeen.com/feed/",
+   "s": "curiosa",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "designboom",
+   "n": "Designboom",
+   "u": "https://www.designboom.com/feed/",
+   "s": "curiosa",
+   "nivel": "B"
+  },
+  {
+   "id": "booooooom",
+   "n": "Booooooom",
+   "u": "https://www.booooooom.com/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "creativeboom",
+   "n": "Creative Boom",
+   "u": "https://www.creativeboom.com/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "codrops",
+   "n": "Codrops",
+   "u": "https://tympanus.net/codrops/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "80lv",
+   "n": "80 Level",
+   "u": "https://80.lv/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "cgchannel",
+   "n": "CG Channel",
+   "u": "https://www.cgchannel.com/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "fxguide",
+   "n": "fxguide",
+   "u": "https://www.fxguide.com/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "abduzeedo",
+   "n": "Abduzeedo",
+   "u": "https://abduzeedo.com/rss.xml",
+   "s": "motion",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "awwwards",
+   "n": "Awwwards",
+   "u": "https://www.awwwards.com/blog/feed/",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "creativebloq",
+   "n": "Creative Bloq",
+   "u": "https://www.creativebloq.com/feeds/all",
+   "s": "motion",
+   "nivel": "B"
+  },
+  {
+   "id": "producthunt",
+   "n": "Product Hunt",
+   "u": "https://www.producthunt.com/feed",
+   "s": "radar",
+   "nivel": "C",
+   "max": 15
+  },
+  {
+   "id": "ghacks",
+   "n": "gHacks",
+   "u": "https://www.ghacks.net/feed/",
+   "s": "radar",
+   "nivel": "B"
+  },
+  {
+   "id": "itsfoss",
+   "n": "It's FOSS",
+   "u": "https://news.itsfoss.com/rss/",
+   "s": "radar",
+   "nivel": "B"
+  },
+  {
+   "id": "lifehacker",
+   "n": "Lifehacker",
+   "u": "https://lifehacker.com/feed/rss",
+   "s": "radar",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "verge",
+   "n": "The Verge",
+   "u": "https://www.theverge.com/rss/index.xml",
+   "s": "ia",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "wired",
+   "n": "Wired",
+   "u": "https://www.wired.com/feed/rss",
+   "s": "ia",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "canariasahora",
+   "n": "Canarias Ahora",
+   "u": "https://www.eldiario.es/rss/canariasahora/",
+   "s": "canarias",
+   "nivel": "B",
+   "max": 15
+  },
+  {
+   "id": "diariodeavisos",
+   "n": "Diario de Avisos",
+   "u": "https://diariodeavisos.elespanol.com/feed/",
+   "s": "canarias",
+   "nivel": "B"
+  },
+  {
+   "id": "gn_cmigr",
+   "n": "Google News · Canarias migración",
+   "nivel": "B",
+   "s": "canarias",
+   "q": "Canarias inmigración cayucos",
+   "l": "es"
+  },
+  {
+   "id": "gn_cpol",
+   "n": "Google News · Canarias política",
+   "nivel": "B",
+   "s": "canarias",
+   "q": "Canarias Gobierno Parlamento",
+   "l": "es"
+  },
+  {
+   "id": "gn_cecon",
+   "n": "Google News · Canarias actualidad",
+   "nivel": "B",
+   "s": "canarias",
+   "q": "Gran Canaria OR Tenerife OR Lanzarote noticias",
+   "l": "es"
+  },
+  {
+   "id": "gn_esmigr",
+   "n": "Google News · inmigración",
+   "nivel": "B",
+   "s": "espana",
+   "q": "inmigración España Gobierno",
+   "l": "es"
+  },
+  {
+   "id": "gn_espol",
+   "n": "Google News · política",
+   "nivel": "B",
+   "s": "espana",
+   "q": "Congreso Sánchez Feijóo",
+   "l": "es"
   }
  ],
- "perfil": "Jose: motion designer y artista 3D freelance (Cinema 4D, Redshift, After Effects), vive en Gran Canaria. Le interesa: IA aplicada y herramientas creativas (Claude, ComfyUI, modelos nuevos que cambian el trabajo, agentes, programación con IA), tecnología y gadgets útiles de PC, diseño/motion/3D y proyectos visuales con ideas, política y economía de España y del mundo cuando hay decisiones o impacto real, y de Canarias lo que afecta a la vida diaria (vivienda, movilidad, servicios, política regional, sucesos graves, clima extremo). NO le interesa: deportes de ningún tipo, famosos, cine y televisión (salvo diseño de títulos o VFX), sucesos morbosos, opinión, clickbait, benchmarks y carreras de modelos. Radar: experimentos, cosas que la gente construye o prueba, descubrimientos útiles."
+ "perfil": "Jose: motion designer y artista 3D freelance (Cinema 4D, Redshift, After Effects), vive en Gran Canaria. Quiere informarse mejor y descubrir cosas, no solo ver 'ha salido tal modelo'. IA/TECH: avances y usos que cambian el trabajo creativo o el día a día (herramientas, agentes, programación con IA, polémicas importantes); no benchmarks ni carreras de modelos. MUNDO y ESPAÑA: política, inmigración, economía, conflictos y decisiones con impacto real; temas candentes. CANARIAS: lo importante y candente de las islas (política regional, inmigración y cayucos, sucesos graves, clima extremo, economía, servicios clave); NO planes de obras o rehabilitaciones menores ni noticias de barrio. MOTION Y 3D: proyectos, estudios, técnicas, herramientas y trabajos visuales inspiradores, arte generativo, VFX, títulos de crédito. PARA CURIOSEAR: lecturas y hallazgos creativos, ciencia o cultura sorprendente, objetos, hacks, arte, ideas que dan curiosidad; que sea curioso, no una noticia de producto. RADAR GRATIS: apps, repositorios, extensiones, widgets, gadgets y utilidades que sean GRATUITOS o de código abierto y útiles para un creativo con PC Windows (diseño, 3D, IA local, productividad); descarta lo de pago y lo que sea humo o clon sin gracia. NO le interesa: deportes de ningún tipo, famosos, cine y TV (salvo diseño de títulos o VFX), sucesos morbosos, opinión, clickbait."
 }
