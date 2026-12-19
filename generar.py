@@ -255,7 +255,7 @@ def gemini(cands, cupos, perfil):
     prompt = (
         "Eres el editor de un resumen diario de noticias para UNA persona concreta. PERFIL:\n" + perfil +
         "\n\nTe paso candidatas por sección con su id. Elige, por sección, hasta el cupo indicado, SOLO las que de verdad "
-        "le interesan a esa persona y son importantes hoy; si pocas valen la pena, elige menos (mejor pocas buenas que relleno). "
+        "le interesan a esa persona y son importantes hoy; llena el cupo siempre que haya candidatas aceptables (Canarias, Motion y Para curiosear nunca deben quedarse con menos de 3 si hay material); solo deja huecos si lo que hay es claramente irrelevante o trivial. "
         "Descarta deportes, famosos, opinión, sucesos morbosos y clickbait. Si dos candidatas de secciones distintas tratan el "
         "mismo hecho, queda solo en la sección más adecuada. Ordénalas de más a menos interesante dentro de cada sección. "
         "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si hace falta, "
