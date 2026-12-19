@@ -258,6 +258,9 @@ def gemini(cands, cupos, perfil):
         "le interesan a esa persona y son importantes hoy; llena el cupo siempre que haya candidatas aceptables (Canarias, Motion y Para curiosear nunca deben quedarse con menos de 3 si hay material); solo deja huecos si lo que hay es claramente irrelevante o trivial. "
         "Descarta deportes, famosos, opinión, sucesos morbosos y clickbait. Si dos candidatas de secciones distintas tratan el "
         "mismo hecho, queda solo en la sección más adecuada. Ordénalas de más a menos interesante dentro de cada sección. "
+        "CRITERIO en MUNDO y ESPAÑA: manda la repercusión (lo que abriría portadas hoy: guerras, elecciones, gobierno, Congreso, tribunales, economía, "
+        "decisiones de EE. UU., China y la UE) y, además, los temas de la persona aunque pesen menos. Cubre siempre que haya material: "
+        "Ucrania/Rusia, Oriente Medio, EE. UU./China/UE, Gobierno-Congreso-partidos y economía; no repitas el mismo hecho dos veces. "
         "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..}: título en español claro (traduce si hace falta, "
         "máx. 100 caracteres, directo, sin sensacionalismo) y resumen de 2-3 frases con solo hechos del texto dado, sin adjetivos "
         "ni opinión, sin inventar. Responde SOLO con un array JSON.\n\nCUPOS: " + json.dumps(cupos) +
@@ -317,16 +320,16 @@ def main():
         pun = sorted(((puntuar(g), g) for g in grupos), key=lambda x: -x[0][0])
         lista, usados = [], {}
         for (p, mejor), g in pun:
-            if usados.get(mejor["fuente"], 0) >= 3:
+            if usados.get(mejor["fuente"], 0) >= (4 if sec in ("mundo", "espana") else 3):
                 continue
             usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
             lista.append((mejor, g))
-            if len(lista) >= 10:
+            if len(lista) >= max(10, cfg["cupos"][sec] * 2):  # el doble del cupo para que Gemini tenga de dónde elegir
                 break
         for k, (mejor, g) in enumerate(lista):
             cid = f"{sec}{k}"
             grupos_sec[cid] = (mejor, g)
-            cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:220],
+            cands.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "texto": mejor["extracto"][:200],
                           "medios": len({i["fuente"] for i in g["items"]})})
 
     res = gemini(cands, cfg["cupos"], cfg["perfil"])
@@ -340,13 +343,16 @@ def main():
             for i in sorted(g["items"], key=lambda i: i["nivel"]):
                 if i["fuente"] not in vistos:
                     vistos.add(i["fuente"])
-                    versiones.append({"medio": i["medio"], "titulo": i["titulo"], "url": i["url"], "nivel": i["nivel"]})
+                    ext_v = i["extracto"] if not i["extracto"].lower().startswith(i["titulo"].lower()[:30]) else ""  # GN repite el título
+                    versiones.append({"medio": i["medio"], "titulo": i["titulo"], "url": i["url"], "nivel": i["nivel"],
+                                      "resumen": ext_v[:260]})
             r = res.get(cid)
             ext = mejor["extracto"]
             elegidas.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "url": mejor["url"],
                              "medio": mejor["medio"], "nivel": mejor["nivel"], "img": mejor["img"],
                              "fiab": valorar(g, verifs), "alarma": 0,
                              "versiones": versiones, "destacada": n == 0,
+                             "denso": n >= 3 and sec in ("ia", "mundo", "espana", "canarias"),
                              "titulo_es": (r or {}).get("titulo") or mejor["titulo"],
                              "resumen": (r or {}).get("resumen") or (ext[:260] + ("…" if len(ext) > 260 else "")),
                              "con_modelo": bool(r)})
@@ -365,7 +371,7 @@ def main():
 
     # foto de cada noticia (la de la fuente o su og:image); sin foto, la tarjeta usa su color
     def poner_img(e):
-        if not e["img"]:
+        if not e["img"] and not e["denso"]:  # las tarjetas densas van sin foto
             e["img"] = og_image(e["url"])
     with cf.ThreadPoolExecutor(8) as ex:
         list(ex.map(poner_img, elegidas))
@@ -390,13 +396,16 @@ def tarjeta(e, num):
     esc = html.escape
     img = (f'<a class="foto" href="{esc(e["url"])}" target="_blank" rel="noopener">'
            f'<img src="{esc(e["img"])}" alt="" loading="lazy" referrerpolicy="no-referrer" '
-           f'onerror="this.closest(\'.card\').classList.add(\'sinfoto\');this.parentNode.remove()"></a>') if e["img"] else ""
+           f'onerror="this.closest(\'.card\').classList.add(\'sinfoto\');this.parentNode.remove()"></a>') if e["img"] and not e["denso"] else ""
     ver = ""
     if len(e["versiones"]) > 1:
-        if e["seccion"] == "espana":
-            lis = "".join(f'<li><b>{esc(v["medio"])}</b><a href="{esc(v["url"])}" target="_blank" rel="noopener">'
-                          f'{esc(v["titulo"])}</a></li>' for v in e["versiones"])
-            ver = f'<details class="ver"><summary class="chip">Cómo lo cuenta cada medio ↓</summary><ul>{lis}</ul></details>'
+        if e["seccion"] in ("mundo", "espana", "canarias"):  # chips que cambian titular y resumen por los de cada medio
+            orig = {"medio": "Resumen IA", "titulo": e["titulo_es"], "url": e["url"], "resumen": e["resumen"]}
+            bt = "".join(
+                f'<button class="chip vm{" on" if k == 0 else ""}" data-t="{esc(v["titulo"], quote=True)}" data-u="{esc(v["url"], quote=True)}" '
+                f'data-r="{esc(v["resumen"] or "Este medio no da extracto: pulsa el titular para leerlo.", quote=True)}">{esc(v["medio"])}</button>'
+                for k, v in enumerate([orig] + e["versiones"]))
+            ver = f'<div class="medios" data-vm><span class="etq">Cómo lo cuenta:</span>{bt}</div>'
         else:
             ver = '<div class="medios">' + "".join(
                 f'<a class="chip" href="{esc(v["url"])}" target="_blank" rel="noopener" title="{esc(v["titulo"])}">'
@@ -406,7 +415,7 @@ def tarjeta(e, num):
     modelo = "" if e["con_modelo"] else '<span class="chip suave" title="Sin resumen del modelo: extracto del medio">extracto</span>'
     alarma_chip = (f'<span class="chip al a{e["alarma"]}" title="Nivel de alarma 0-3">alarma <i>{puntos}</i></span>'
                    if e["seccion"] in SECC_ALARMA else "")
-    cls = "card" + (" hero" if e["destacada"] else "") + ("" if e["img"] else " sinfoto")
+    cls = "card" + (" hero" if e["destacada"] else "") + (" denso" if e["denso"] else "") + ("" if e["img"] else " sinfoto")
     return f'''<article class="{cls}">{img}
 <div class="cuerpo"><div class="meta"><span class="num">/{num:03d}</span>
 <span class="chip niv{e["nivel"]}" title="Nivel de fuente">{esc(e["medio"])} · {e["nivel"]}</span>
@@ -490,6 +499,9 @@ h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underlin
 .ver li b{display:block;font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu)}.ver a{color:var(--ink)}
 .ver summary{cursor:pointer;list-style:none;display:inline-block}
 .btn{cursor:pointer;margin-top:auto;align-self:flex-start}.btn:hover,.chip[href]:hover,.ver summary:hover{background:var(--ink);color:var(--paper)}
+.card.denso h3{font-size:clamp(21px,1.9vw,26px)}.card.denso p{font-size:14.5px}.card.denso .cuerpo{padding:14px 16px 16px}
+.etq{font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;color:var(--mu);align-self:center}
+.vm{cursor:pointer}.vm.on{background:var(--ink);color:var(--paper)}.vm:hover{background:var(--ink);color:var(--paper)}
 .nota,footer{font:500 12px "IBM Plex Mono",monospace;color:var(--mu);margin:34px 0 0}
 footer{padding:16px 0 50px}
 @media(max-width:760px){.card.hero{flex-direction:column;min-height:0}.card.hero .foto{aspect-ratio:16/10}.mast{padding:16px}}
@@ -503,6 +515,10 @@ footer{padding:16px 0 50px}
 </div>
 <script>
 document.addEventListener('click',e=>{
+ const v=e.target.closest('.vm');
+ if(v){const c=v.closest('.card'),a=c.querySelector('h3 a');
+  a.textContent=v.dataset.t;a.href=v.dataset.u;c.querySelector('.cuerpo>p').textContent=v.dataset.r;
+  v.parentNode.querySelectorAll('.vm').forEach(x=>x.classList.toggle('on',x===v));return}
  const b=e.target.closest('[data-copiar]');
  if(b){navigator.clipboard.writeText(b.dataset.copiar);const t=b.textContent;b.textContent='Copiado ✓';setTimeout(()=>b.textContent=t,1500)}
  const f=e.target.closest('[data-f]');
