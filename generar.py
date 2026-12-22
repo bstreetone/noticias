@@ -286,7 +286,7 @@ def gemini(cands, cupos, perfil):
         cand = [m for m in fl if m == modelo] + est + ["gemini-flash-latest"]
     except Exception as e:
         print("No pude listar modelos:", str(e)[:100])
-    for m in [x for x in cand[:4] for _ in (0, 1)]:  # cada modelo se prueba dos veces (503 = saturado, suele pasar en minutos)
+    for m in [x for x in cand[:6] for _ in (0, 1)]:  # cada modelo se prueba dos veces (503 = saturado, suele pasar en minutos)
         try:
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", data=cuerpo,
@@ -353,7 +353,8 @@ def main():
     elegidas = []
     for sec, cupo in cfg["cupos"].items():
         ids = [c["id"] for c in cands if c["seccion"] == sec]
-        orden = [i for i in res if i in ids][:cupo] if res else ids[:cupo]
+        # si la llamada de Gemini de esta sección falló, van las mejores sin resumir (nunca sección vacía)
+        orden = [i for i in res if i in ids][:cupo] or ids[:cupo]
         for n, cid in enumerate(orden):
             mejor, g = grupos_sec[cid]
             versiones, vistos = [], set()

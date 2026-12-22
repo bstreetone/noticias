@@ -1,7 +1,7 @@
 name: Noticias diarias
 on:
   schedule:
-    - cron: "30 5 * * *"   # 05:30 UTC (06:30 en Canarias en invierno, 05:30 en verano)
+    - cron: "17 1 * * *"   # 01:17 UTC: GitHub retrasa los cron entre 5 y 8 h, así llega por la mañana
   workflow_dispatch:
 permissions:
   contents: write
