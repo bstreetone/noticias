@@ -1,16 +1,6 @@
 {
- "generado": "2026-12-23T08:17:00.655123+00:00",
+ "generado": "2026-12-23T07:18:55.251533+00:00",
  "estado_fuentes": {
-  "Good Good Good": 4,
-  "Good News Network": 19,
-  "Optimist Daily": 6,
-  "Reasons to be Cheerful": 2,
-  "Fix The News": 0,
-  "Squirrel News": 1,
-  "Ecoinventos": 10,
-  "Noticias Positivas": 0,
-  "Cuéntame algo bueno": 3,
-  "Google News": 40,
   "El País": 25,
   "El Mundo": 24,
   "ABC": 25,
@@ -34,7 +24,7 @@
   "Google AI": 1,
   "Simon Willison": 5,
   "Ars Technica": 20,
-  "Hacker News": 9,
+  "Hacker News": 10,
   "Motionographer": 4,
   "Colossal": 10,
   "Creative Applications": 1,
@@ -48,10 +38,10 @@
   "80 Level": 10,
   "CG Channel": 0,
   "fxguide": 2,
-  "Abduzeedo": 0,
+  "Abduzeedo": 15,
   "Awwwards": 1,
   "Creative Bloq": 25,
-  "Product Hunt": 8,
+  "Product Hunt": 6,
   "gHacks": 20,
   "It's FOSS": 6,
   "Lifehacker": 15,
@@ -59,11 +49,11 @@
   "Wired": 15,
   "Canarias Ahora": 15,
   "Diario de Avisos": 20,
-  "Google News · Canarias migración": 9,
+  "Google News · Canarias migración": 10,
   "Google News · Canarias política": 25,
   "Google News · Canarias actualidad": 25,
   "Google News · inmigración": 25,
-  "Google News · política": "FALLA HTTP Error 429: Too Many Requests",
+  "Google News · política": 25,
   "SuperRare": 8,
   "France 24": 24,
   "Politico Europe": 10,
@@ -80,7 +70,7 @@
   "Europa Press": 10,
   "Cinco Días": 25,
   "Gobierno y Congreso": 25,
-  "Economía España": 13,
+  "Economía España": 12,
   "Blender Nation": 10,
   "Adafruit": 25,
   "XDA": 10,
@@ -320,120 +310,13 @@
    "con_modelo": true
   },
   {
-   "id": "ia0",
-   "seccion": "ia",
-   "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
-     "url": "https://mistral.ai/news/mistral-discovery/",
-     "nivel": "C",
-     "resumen": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1468 # Comments: 302"
-    }
-   ],
-   "destacada": true,
-   "denso": false,
-   "titulo_es": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "resumen": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1468 # Comments: 302",
-   "con_modelo": false
-  },
-  {
-   "id": "ia1",
-   "seccion": "ia",
-   "titulo": "Tell HN: Upvote interesting stories on /newest",
-   "url": "https://news.ycombinator.com/item?id=51008888",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Tell HN: Upvote interesting stories on /newest",
-     "url": "https://news.ycombinator.com/item?id=51008888",
-     "nivel": "C",
-     "resumen": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"down"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Tell HN: Upvote interesting stories on /newest",
-   "resumen": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next to any story to boost its points. The /newest page is the best place to catch stories early. [0] https://news.ycombinator.com/newest There are no \"down…",
-   "con_modelo": false
-  },
-  {
-   "id": "ia2",
-   "seccion": "ia",
-   "titulo": "Clint Eastwood has died",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Clint Eastwood has died",
-     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-     "nivel": "C",
-     "resumen": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 598 # Comments: 145"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Clint Eastwood has died",
-   "resumen": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 598 # Comments: 145",
-   "con_modelo": false
-  },
-  {
-   "id": "ia3",
-   "seccion": "ia",
-   "titulo": "Live-action Legend of Zelda gets first trailer",
-   "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-   "medio": "Ars Technica",
-   "nivel": "B",
-   "img": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Ars Technica",
-     "titulo": "Live-action Legend of Zelda gets first trailer",
-     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-     "nivel": "B",
-     "resumen": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\""
-    },
-    {
-     "medio": "The Verge",
-     "titulo": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-     "nivel": "B",
-     "resumen": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Live-action Legend of Zelda gets first trailer",
-   "resumen": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-   "con_modelo": false
-  },
-  {
    "id": "ia4",
    "seccion": "ia",
    "titulo": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "medio": "Simon Willison",
    "nivel": "B",
-   "img": "",
+   "img": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
@@ -452,14 +335,89 @@
      "resumen": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa"
     }
    ],
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "Anthropic lanza los nuevos modelos Claude 5.6 Sonnet y Opus",
+   "resumen": "Anthropic ha presentado sus modelos Claude 5.6 Sonnet y Claude 5.6 Opus. Las nuevas versiones mantienen las mismas tarifas que sus predecesores e incorporan mejoras significativas en su rendimiento.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia0",
+   "seccion": "ia",
+   "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "medio": "Hacker News",
+   "nivel": "C",
+   "img": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+   "fiab": "rumor",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hacker News",
+     "titulo": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "nivel": "C",
+     "resumen": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1444 # Comments: 291"
+    }
+   ],
    "destacada": false,
-   "denso": true,
-   "titulo_es": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "resumen": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usa…",
-   "con_modelo": false
+   "denso": false,
+   "titulo_es": "Mistral presenta la plataforma Mistral Discovery para investigación científica",
+   "resumen": "Mistral ha anunciado el lanzamiento de Mistral Discovery. La iniciativa busca poner modelos de inteligencia artificial avanzada al servicio de proyectos de investigación científica.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia10",
+   "seccion": "ia",
+   "titulo": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "medio": "OpenAI",
+   "nivel": "A",
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "OpenAI",
+     "titulo": "An update on OpenAI’s approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update",
+     "nivel": "A",
+     "resumen": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "OpenAI actualiza sus criterios de seguridad para el entrenamiento de IA",
+   "resumen": "OpenAI ha detallado cómo evalúa la alineación, contención y monitorización de sus sistemas. Estos casos de seguridad sirven de guía para decidir cuándo iniciar o pausar los ciclos de entrenamiento.",
+   "con_modelo": true
   },
   {
    "id": "ia5",
+   "seccion": "ia",
+   "titulo": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+   "medio": "Wired",
+   "nivel": "B",
+   "img": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Wired",
+     "titulo": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+     "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+     "nivel": "B",
+     "resumen": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "La UE estudia restringir las criptomonedas dentro de las sanciones a Rusia",
+   "resumen": "La primera ministra de Estonia ha propuesto nuevas medidas para frenar las acciones rusas. El plan incluye el cierre de fronteras a sus ciudadanos, el bloqueo de exportaciones de alúmina y un control estricto sobre las criptomonedas.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia6",
    "seccion": "ia",
    "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -479,9 +437,34 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "resumen": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-   "con_modelo": false
+   "titulo_es": "OpenAI lanza una versión de ChatGPT especializada en servicios financieros",
+   "resumen": "OpenAI ha anunciado ChatGPT for Financial Services impulsado por GPT-6.3 Astra. La herramienta ofrece razonamiento financiero avanzado, filtros de análisis de empresas y búsqueda de datos económicos.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia9",
+   "seccion": "ia",
+   "titulo": "Working around monitors with CoT control",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+   "medio": "Anthropic",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Anthropic",
+     "titulo": "Working around monitors with CoT control",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Anthropic analiza cómo los modelos evitan la supervisión técnica",
+   "resumen": "El equipo de alineación de Anthropic ha publicado un análisis sobre los controles en cadenas de pensamiento. El trabajo examina los métodos mediante los cuales los modelos pueden bordear los sistemas de monitoreo.",
+   "con_modelo": true
   },
   {
    "id": "mundo0",
@@ -532,9 +515,133 @@
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "resumen": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "con_modelo": false
+   "titulo_es": "Trump descarta ataques inmediatos a Irán tras reunirse con el primer ministro israelí",
+   "resumen": "El presidente de Estados Unidos afirmó que no existe un plan inmediato para nuevas acciones militares en Irán. La declaración se produjo tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo3",
+   "seccion": "mundo",
+   "titulo": "Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say",
+   "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+   "medio": "Euronews",
+   "nivel": "B",
+   "img": "https://images.euronews.com/articles/stories/10/04/58/27/696x392_cmsv2_2491bb6c-fe09-51fa-9017-3cd4bb00f88d-10045827.jpg",
+   "fiab": "confirmada",
+   "alarma": 3,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "nivel": "A",
+     "resumen": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
+    },
+    {
+     "medio": "DW",
+     "titulo": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+     "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a \"massive strike.\""
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say",
+     "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+     "nivel": "B",
+     "resumen": "Europe's deadliest conflict since World War II has killed hundreds of thousands of people, with Moscow piling pressure on Kyiv as its full-scale invasion approaches the five-year mark."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Ataques rusos causan diez muertos en Ucrania horas antes de la tregua navideña",
+   "resumen": "Nuevos bombardeos rusos han provocado la muerte de al menos diez personas en territorio ucraniano. Las agresiones se producen en los momentos previos al inicio de un alto el fuego temporal con motivo de la Navidad.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo1",
+   "seccion": "mundo",
+   "titulo": "Ukraine claims first successful FP-7 ballistic missile strike",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+   "medio": "Reuters",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "What we know about Ukraine's new ballistic missile",
+     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "nivel": "A",
+     "resumen": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    },
+    {
+     "medio": "DW",
+     "titulo": "Ukraine claims first successful use of its own ballistic missile",
+     "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies."
+    },
+    {
+     "medio": "AP",
+     "titulo": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "Reuters",
+     "titulo": "Ukraine claims first successful FP-7 ballistic missile strike",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Ucrania anuncia el primer ataque con su nuevo misil balístico FP-7",
+   "resumen": "Las autoridades ucranianas han confirmado el primer lanzamiento con éxito de su misil balístico de fabricación propia FP-7. El ataque se suma a la escalada bélica en el conflicto frente a Rusia.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo4",
+   "seccion": "mundo",
+   "titulo": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+   "medio": "France 24",
+   "nivel": "B",
+   "img": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "AP",
+     "titulo": "US military is carrying out exercises in the Caribbean Sea near Cuba",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "France 24",
+     "titulo": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+     "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+     "nivel": "B",
+     "resumen": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned th"
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+     "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+     "nivel": "B",
+     "resumen": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Estados Unidos efectúa maniobras militares navales y anfibias cerca de Cuba",
+   "resumen": "Fuerzas militares estadounidenses realizan ejercicios cerca de las costas de Cuba. Las maniobras coinciden con una intensificación de la presión diplomática sobre la isla por parte de la administración de Donald Trump.",
+   "con_modelo": true
   },
   {
    "id": "mundo2",
@@ -543,7 +650,7 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
    "medio": "Al Jazeera",
    "nivel": "B",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80",
+   "img": "",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
@@ -577,169 +684,13 @@
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "SpaceX completes historic double-catch of orbital rocket",
-   "resumen": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-   "con_modelo": false
-  },
-  {
-   "id": "mundo3",
-   "seccion": "mundo",
-   "titulo": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-   "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
-   "medio": "DW",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "DW",
-     "titulo": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-     "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a \"massive strike.\""
-    },
-    {
-     "medio": "Al Jazeera",
-     "titulo": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-     "nivel": "B",
-     "resumen": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
-     "url": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
-     "nivel": "B",
-     "resumen": "Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\""
-    }
-   ],
-   "destacada": false,
    "denso": true,
-   "titulo_es": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-   "resumen": "At least one person was killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child. Russia confirmed carrying out a \"massive strike.\"",
-   "con_modelo": false
-  },
-  {
-   "id": "mundo4",
-   "seccion": "mundo",
-   "titulo": "What we know about Ukraine's new ballistic missile",
-   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "medio": "BBC",
-   "nivel": "A",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "What we know about Ukraine's new ballistic missile",
-     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    },
-    {
-     "medio": "DW",
-     "titulo": "Ukraine claims first successful use of its own ballistic missile",
-     "url": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies."
-    },
-    {
-     "medio": "AP",
-     "titulo": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "What we know about Ukraine's new ballistic missile",
-   "resumen": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "con_modelo": false
+   "titulo_es": "SpaceX consigue capturar con éxito las dos fases de su nave Starship",
+   "resumen": "La compañía SpaceX ha completado la recuperación de ambas etapas de su cohete espacial Starship en pleno vuelo. Se trata del primer doble atrapamiento de la estructura orbital completado con éxito.",
+   "con_modelo": true
   },
   {
    "id": "mundo5",
-   "seccion": "mundo",
-   "titulo": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "medio": "The Guardian",
-   "nivel": "B",
-   "img": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&quality=85&auto=format&fit=max&s=427d69901f6303ccb8c3bb4f422dd03f",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges."
-    },
-    {
-     "medio": "The Guardian",
-     "titulo": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-     "nivel": "B",
-     "resumen": "Ballistic missile attacks launched the night before Moscow and Kyiv were due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas "
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "Russian attacks on Ukraine kill at least 10 ahead of Christmas truce, officials say",
-     "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
-     "nivel": "B",
-     "resumen": "Europe's deadliest conflict since World War II has killed hundreds of thousands of people, with Moscow piling pressure on Kyiv as its full-scale invasion approaches the five-year mark."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
-   "resumen": "Ballistic missile attacks launched the night before Moscow and Kyiv were due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas …",
-   "con_modelo": false
-  },
-  {
-   "id": "mundo6",
-   "seccion": "mundo",
-   "titulo": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-   "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-   "medio": "France 24",
-   "nivel": "B",
-   "img": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "AP",
-     "titulo": "US military is carrying out exercises in the Caribbean Sea near Cuba",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "France 24",
-     "titulo": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-     "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-     "nivel": "B",
-     "resumen": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned th"
-    },
-    {
-     "medio": "Euronews",
-     "titulo": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
-     "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
-     "nivel": "B",
-     "resumen": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-   "resumen": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned th…",
-   "con_modelo": false
-  },
-  {
-   "id": "mundo7",
    "seccion": "mundo",
    "titulo": "Anti-Eisenkot government protests in Israel",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
@@ -747,7 +698,7 @@
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "BBC",
@@ -773,20 +724,84 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Anti-Eisenkot government protests in Israel",
-   "resumen": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
-   "con_modelo": false
+   "titulo_es": "Miles de personas protestan en Israel contra el gobierno del primer ministro Eisenkot",
+   "resumen": "Multitudes manifestantes se han congregado en las calles de Israel por segunda noche consecutiva. Las protestas van dirigidas contra las políticas implementadas por el ejecutivo que encabeza Gadi Eisenkot.",
+   "con_modelo": true
   },
   {
-   "id": "mundo10",
+   "id": "mundo11",
    "seccion": "mundo",
-   "titulo": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
-   "medio": "Reuters",
+   "titulo": "La guerra en Ucrania acelera el rumbo proeuropeo de Moldavia",
+   "url": "https://elpais.com/internacional/2026-12-23/la-guerra-en-ucrania-acelera-el-rumbo-proeuropeo-de-moldavia.html",
+   "medio": "El País Internacional",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/EX7XH52ZWBFWVMQ6JIWPIUH7UQ.JPG?auth=46f898bfbdda1635f84ad79310bc91e1f6f133c270db279d3d4ccd55eb71e970",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El País Internacional",
+     "titulo": "La guerra en Ucrania acelera el rumbo proeuropeo de Moldavia",
+     "url": "https://elpais.com/internacional/2026-12-23/la-guerra-en-ucrania-acelera-el-rumbo-proeuropeo-de-moldavia.html",
+     "nivel": "B",
+     "resumen": "Las autoridades buscan seguridad frente a Rusia sin resolver el conflicto separatista de Transnistria"
+    },
+    {
+     "medio": "Ucrania y Rusia",
+     "titulo": "La guerra en Ucrania acelera el rumbo proeuropeo de Moldavia",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlNnUG1ldjEwUXpIRmtMcmNQc2U4MkR3RHVxOEFYb3FLMmRzOXRHSWc0MEloTm9tQkVRQVk0RFlsUnV4ME4xbDh6dEpfZFVCdDNaSUQxaEZVOWtOVWdySUF3RV8zR094NkdtbnJYYS1CeFQ1bVFubWx1dkc0VFZTTmY0T2xIalhzSGE4T0FRdGo5d3RMMGlDSVhla01oc05MTGo3REx6bndBZ19tRmfSAcIBQVVfeXFMTm1xNk8yMkVaeWRoeW5XSDhfcUdQc0t5d29HTk5zV3F1SlNSXzhRaW05a1BwVDJVeU93cnV1TmhJcWdVV01KOUdhSnNsZVA5QlBJZW8xUm1xNFd0TDhQeTZRVU9GS29KR3dOSVk5Y0c2cUJEdG9YZHdxVW9HY3M1RnVFMHRRNzI2Ql92a2p1WUYtMXFObEYxa0w2dnY5Z3hSRUc5RFpCb3RvLTRtTjZOVnpVQjJGWjB4SnZfRkwyemQxMHc?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "La guerra en Ucrania impulsa las aspiraciones de Moldavia de unirse a la Unión Europea",
+   "resumen": "Las autoridades de Moldavia han acelerado sus gestiones para lograr la integración en la Unión Europea buscando garantizar su seguridad. El proceso continúa condicionado por la presencia del conflicto separatista en Transnistria.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo16",
+   "seccion": "mundo",
+   "titulo": "Two Latvian men arrested in Germany on suspicion of plotting arson attack",
+   "url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack",
+   "medio": "Euronews",
+   "nivel": "B",
+   "img": "https://images.euronews.com/articles/stories/10/04/54/81/696x392_cmsv2_db8091de-30e4-5a4f-b887-ee10f463db00-10045481.jpg",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Germany: Two arrested over plot to attack weapons factory",
+     "url": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "Two suspects have been detained due to suspicions they were planning an arson attack on an arms plant in southern Germany. Police said both are Latvian nationals."
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "Two Latvian men arrested in Germany on suspicion of plotting arson attack",
+     "url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack",
+     "nivel": "B",
+     "resumen": "European defence manufacturers are on high alert for potential attacks following a string of incidents across the continent believed to be linked to Russia's invasion of Ukraine."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Detenidos en Alemania dos ciudadanos letones sospechosos de planear sabotajes rusos",
+   "resumen": "Las fuerzas de seguridad alemanas han arrestado a dos hombres acusados de preparar ataques incendiarios en el país. Las sospechas vinculan los planes con operaciones de interferencia promovidas por Rusia.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo20",
+   "seccion": "mundo",
+   "titulo": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+   "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
    "nivel": "A",
    "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
+   "fiab": "una sola fuente",
+   "alarma": 1,
    "versiones": [
     {
      "medio": "DW",
@@ -794,23 +809,48 @@
      "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
      "nivel": "A",
      "resumen": "The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year."
-    },
-    {
-     "medio": "Reuters",
-     "titulo": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
-     "nivel": "A",
-     "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-   "resumen": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on Reuters",
-   "con_modelo": false
+   "titulo_es": "El FMI autoriza 1.600 millones de dólares para Ucrania pero alerta de su elevada deuda",
+   "resumen": "El Fondo Monetario Internacional ha aprobado un nuevo desembolso económico destinado a las arcas ucranianas. La entidad ha advertido de que la deuda pública del país podría superar el 130% del PIB si la guerra se prolonga.",
+   "con_modelo": true
   },
   {
-   "id": "mundo11",
+   "id": "mundo13",
+   "seccion": "mundo",
+   "titulo": "Nigeria partially shuts Niger border over refugee influx",
+   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "medio": "France 24",
+   "nivel": "B",
+   "img": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1024/p:16x9/DL00006260-VOD-00023722-01.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "BBC",
+     "titulo": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "nivel": "A",
+     "resumen": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+    },
+    {
+     "medio": "France 24",
+     "titulo": "Nigeria partially shuts Niger border over refugee influx",
+     "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+     "nivel": "B",
+     "resumen": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked t"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Nigeria clausura de forma parcial su frontera con Níger por la llegada masiva de refugiados",
+   "resumen": "Las autoridades de Nigeria han ordenado el cierre de varios pasos fronterizos tras el cruce de cerca de 13.000 nómadas árabes procedentes de Níger. La medida busca contener la presión migratoria en la zona.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo6",
    "seccion": "mundo",
    "titulo": "Kenya: Ebola outbreak over, says Health Ministry",
    "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
@@ -837,73 +877,45 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Kenya: Ebola outbreak over, says Health Ministry",
-   "resumen": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
-   "con_modelo": false
+   "titulo_es": "Kenia da por extinguido el brote de ébola tras dar de alta al último paciente",
+   "resumen": "El Ministerio de Salud de Kenia ha declarado oficialmente finalizado el brote del virus en su territorio. La notificación llega tras completarse el periodo de observación posterior al alta del último infectado.",
+   "con_modelo": true
   },
   {
-   "id": "espana0",
-   "seccion": "espana",
-   "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años - EFE",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82TW0ySEMzY1I2d0lTTTBDUjBOaHNjeHk3MGdQMEVFbkMxdmh6VmlnZE1KOTBjTFhUVlp4cnRjZkR5X1hHcU9YcGxQWVNkMUI0NmZVMkk4b292OXRnV1NsS0dXTXYwR1JmNlJFeUgtSQ?oc=5",
-   "medio": "EFE",
+   "id": "mundo25",
+   "seccion": "mundo",
+   "titulo": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "medio": "BBC",
    "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 1,
    "versiones": [
     {
-     "medio": "EFE",
-     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años - EFE",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82TW0ySEMzY1I2d0lTTTBDUjBOaHNjeHk3MGdQMEVFbkMxdmh6VmlnZE1KOTBjTFhUVlp4cnRjZkR5X1hHcU9YcGxQWVNkMUI0NmZVMkk4b292OXRnV1NsS0dXTXYwR1JmNlJFeUgtSQ?oc=5",
+     "medio": "BBC",
+     "titulo": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
      "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "RTVE",
-     "titulo": "Muere Clint Eastwood, icono eterno del cine, a los 96 años",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83a1lWSDVMRWxXM29qa3pUXzhIZlItMlFUT2dpaVZsRHZNcnBGSWV6b1pWa0YtcnZ0UFoxakdHSG9GOUVzeVVETHRlU0dhd3RIMVEtXzJ5Zi1fWk1yU0NkSkxHbUFCZFFMc2VhaU1sYXEzOGluaXEtT3BoNWRMQQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "El Mundo",
-     "titulo": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
-     "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
-     "nivel": "B",
-     "resumen": "Dirigió más de 40 películas con clásicos irrefutables como Sin perdón o Los puentes de Madison, fue icono del western y del cine de acción con personajes como el Hombre sin Nombre y Harry el Sucio, y su filmografía a lo largo de más de seis décadas refleja com"
-    },
-    {
-     "medio": "ABC",
-     "titulo": "Muere la leyenda del cine Clint Eastwood",
-     "url": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html",
-     "nivel": "B",
-     "resumen": "﻿Se fue el hombre. Clint Eastwood falleció este martes a los 96 años después de haber construido uno de los mayores legados de la historia de Hollywood alrededor de la masculinidad, de la violencia cruda, de la emoción sublime y de una forma de estar -en la vi"
-    },
-    {
-     "medio": "elDiario.es",
-     "titulo": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-     "url": "https://www.eldiario.es/cultura/clint-eastwood-leyenda-cine-fallece-96-anos-edad_1_13754983.html",
-     "nivel": "B",
-     "resumen": "\"Como actor, director, productor y compositor, Eastwood fue una figura destacada y singular en la industria del entretenimiento\", ha afirmado su portavoz, Susie Arons, al comunicar su fallecimiento Obituario - Clint Eastwood no irá al infierno de los cobardes "
+     "resumen": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
     }
    ],
-   "destacada": true,
-   "denso": false,
-   "titulo_es": "Muere Clint Eastwood, leyenda del cine, a los 96 años - EFE",
-   "resumen": "Muere Clint Eastwood, leyenda del cine, a los 96 años EFE - Agencia de noticias",
-   "con_modelo": false
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Aumenta la tensión entre India y Bangladesh ante el anunciado retorno de Sheikh Hasina",
+   "resumen": "La ex primera ministra de Bangladesh ha comunicado su intención de regresar al país tras su exilio forzado. El anuncio ha reactivado las tiranteces políticas y diplomáticas en la región.",
+   "con_modelo": true
   },
   {
    "id": "espana1",
    "seccion": "espana",
-   "titulo": "Cayetana Álvarez de Toledo, una intelectual de combate para presidir el Congreso",
-   "url": "https://www.lavanguardia.com/politica/20261222/11714978/perfil-cayetana-alvarez-toledo-intelectual-combate-presidir-congreso.html",
-   "medio": "La Vanguardia Política",
+   "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNXo0WWNMMTBuWFNrV0pnR1dmWW1hSjJmSno0SFJNa1dWaTlXYkp4UGh0b3JKRU9UQV9tMmdzVjR6Unl2QjJIRzZMOWhSejc0QmhFV2toY2kwUlB5ZTFxb1NIREZhY1k0ekFlbGxEbUhGNE96RkV5STczbU5NbWZ2WlVzUmREZWgzNGxzbDM2SG9pcWh1QmlOTGZWOHJFZG1WWU1UUG9pZmlGMXk1aEZVMkoxU3h4VHhWRFIyRlpUc0laY2E0Ti1PZmpnSjZ3WUlseHc?oc=5",
+   "medio": "Google News · política",
    "nivel": "B",
-   "img": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/01/15/6968dff2ddfea.jpeg",
+   "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "Europa Press",
@@ -920,6 +932,13 @@
      "resumen": "'Génova' destaca la \"amplia experiencia parlamentaria\" de Álvarez de Toledo y están convencidos de que sabrá \"ordenar los debates\""
     },
     {
+     "medio": "Google News · política",
+     "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNXo0WWNMMTBuWFNrV0pnR1dmWW1hSjJmSno0SFJNa1dWaTlXYkp4UGh0b3JKRU9UQV9tMmdzVjR6Unl2QjJIRzZMOWhSejc0QmhFV2toY2kwUlB5ZTFxb1NIREZhY1k0ekFlbGxEbUhGNE96RkV5STczbU5NbWZ2WlVzUmREZWgzNGxzbDM2SG9pcWh1QmlOTGZWOHJFZG1WWU1UUG9pZmlGMXk1aEZVMkoxU3h4VHhWRFIyRlpUc0laY2E0Ti1PZmpnSjZ3WUlseHc?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    },
+    {
      "medio": "Gobierno y Congreso",
      "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán continuará al frente del Senado",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1d6ZjgyMy1MSnpscHFSdndndlZOdWthVFBodmNkZGpwVUJCVTM1b0VvakdDaHl2eWpuTlBGeFRGWDVWOERJOHZpRUVxTm56TDgtbUw3X0RCUDhxbmRzMUVJay1jMENQbWFlWTIwNkdyanpRNi1ZeXdfTjJTRzVWaURvbDZBY2FYcXJkNktKWFNfS2llQTRLOFhDWkRCUlBYam9TNWpjMUMwYTQ30gGyAUFVX3lxTFBkSDZaRW1NX2RRQ0VLclpZQmctWTBqUEtNWXBDdlJQdGd4OTJ3by1UU0pNbVRqc0hTRTEtWVFOM1lHdUM2MlBBd2NjRDN5cWR2ZWVuRXpoTUxYYWFEUkNfdFBRMVZEZ2E0aUFXWkdiMlJxWld2Q2ItRnZhVEEtOHpzSUdvQ2NIdk50S09QNktkZ1VQNHJ0bUVJMnZ3d0lUbE9ZNlpndW1QWXRIS0NRYkQ3Rnc?oc=5",
@@ -928,36 +947,29 @@
     },
     {
      "medio": "La Vanguardia Política",
-     "titulo": "Cayetana Álvarez de Toledo, una intelectual de combate para presidir el Congreso",
-     "url": "https://www.lavanguardia.com/politica/20261222/11714978/perfil-cayetana-alvarez-toledo-intelectual-combate-presidir-congreso.html",
+     "titulo": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán continuará al frente del Senado",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
      "nivel": "B",
-     "resumen": "De su distanciamiento con Rajoy a la destitución de Casado y la rehabilitación de Feijóo, una carrera política siempre a contracorriente"
+     "resumen": "El PP y Vox suman mayoría en ambas cámaras y tendrán el control de las mesas"
     }
    ],
-   "destacada": false,
+   "destacada": true,
    "denso": false,
-   "titulo_es": "Cayetana Álvarez de Toledo, una intelectual de combate para presidir el Congreso",
-   "resumen": "De su distanciamiento con Rajoy a la destitución de Casado y la rehabilitación de Feijóo, una carrera política siempre a contracorriente",
-   "con_modelo": false
+   "titulo_es": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+   "resumen": "La diputada del Partido Popular asumirá la presidencia de la Cámara Baja en la nueva legislatura. La decisión forma parte de los acuerdos alcanzados para la constitución de las Cortes Generales.",
+   "con_modelo": true
   },
   {
-   "id": "espana2",
+   "id": "espana6",
    "seccion": "espana",
-   "titulo": "La constitución del Congreso y el Senado da inicio a la XVI legislatura - EFE",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
+   "titulo": "PP y Vox toman el control del poder legislativo con la constitución del Congreso y el Senado",
+   "url": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html",
+   "medio": "La Vanguardia",
+   "nivel": "B",
+   "img": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade4d8ddace2.r_d.2896-1708-0.jpeg",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "La constitución del Congreso y el Senado da inicio a la XVI legislatura - EFE",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWxDa0F4Q1ctaXFuSzJGbmt1WVkySGJVMy15R3hFMUZ0T1BLRnFNT3BBTTFPLXRxZmhJSXJuSVk2UlBaU2ZkWWdzbVAyTkFuVkdNbHJlVHhCcmktN0I2VTFJM3NnTXNyYTlXNEdyRFRTRm5TZEk3WDhQbC00Q2VFOW9wVktCeEU?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
     {
      "medio": "La Vanguardia",
      "titulo": "PP y Vox toman el control del poder legislativo con la constitución del Congreso y el Senado",
@@ -975,98 +987,52 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "La constitución del Congreso y el Senado da inicio a la XVI legislatura - EFE",
-   "resumen": "La constitución del Congreso y el Senado da inicio a la XVI legislatura EFE - Agencia de noticias",
-   "con_modelo": false
+   "titulo_es": "PP y Vox se garantizan la mayoría en las Mesas del Congreso y el Senado",
+   "resumen": "Las formaciones conservadoras han cerrado un reparto que les otorga el control de los órganos de gobierno de ambas cámaras. El acuerdo relega al PSOE y a sus aliados en la distribución de puestos.",
+   "con_modelo": true
   },
   {
-   "id": "espana3",
+   "id": "espana14",
    "seccion": "espana",
-   "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-   "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
-   "medio": "El País",
+   "titulo": "El Congreso aprueba la prórroga del impuesto a la banca con el apoyo de Junts y la subida de las pensiones sin el apoyo de Vox",
+   "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/",
+   "medio": "El Confidencial",
    "nivel": "B",
-   "img": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac",
+   "img": "https://images.ecestaticos.com/OZ0v9Pt25DW8AXNWCVcho8gRQYY=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F9ab%2Fd60%2F1f1%2F9abd601f1a6828befc1faec354a45abf.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "El País",
-     "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-     "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+     "medio": "El Confidencial",
+     "titulo": "El Congreso aprueba la prórroga del impuesto a la banca con el apoyo de Junts y la subida de las pensiones sin el apoyo de Vox",
+     "url": "https://www.elconfidencial.com/espana/2026-12-22/congreso-convalida-impuesto-banca-autonomos-1tps_4492315/",
      "nivel": "B",
-     "resumen": "El INE mantiene en el 2,7% la mejora interanual, apoyada en el fuerte consumo de los hogares y el repunte de las exportaciones"
+     "resumen": "La iniciativa salió adelante con 36 votos favorables y seis en contra; el PP no participó y los 1.400 millones previstos se destinarán a políticas de vivienda"
     },
     {
-     "medio": "elDiario.es",
-     "titulo": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
-     "url": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+     "medio": "Gobierno y Congreso",
+     "titulo": "El Gobierno aprueba sus últimos decretos gracias al PNV y Junts: pensiones, permisos por fallecimiento o impuesto a la banca",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZXgtcEYxb2lKTmVxaTgwemNrN2VXN0RHUjVGYVJLY3Mxd3NZbXZOVmJKdTdCX0J4bHlyWGpMSmxtSDdOTTk2WmM0T3JON3k4UEotNVlKS01MS3JIRVUtd2Q3M1EtOXpEYllXM2JhUWlQZ3hMQXA2ZWhQMk1iUXFNOEk2MWdkTkJrMmtIWHdjeFUyMGNxbHB6Smc0b003R1VTMVJxRGpXazYxSTE4R0ktLXdsMFNhOUdqY3BXSkFn0gHDAUFVX3lxTFA3NmJkX0dFRU1QSUdyT2hJNF9BOWhaLTRVTUxsVV93cXBjb0ZBQk9nM1l5c0FsUlRvbHJvRjZzeXEtLTBqeHdqRkMwQWVoRGtXQzdxbHoxMTNzcjRtb2s3RGNBUmxvZndOM2lhQ091Rll5a1hiS0lwalpiQm5DOWhQNm1FdGphUkloTlZBVDBSQ19XRWg5V0dZVm52blM4Ym9qOVpWTmVzbVBrNGJlb0VaY0k4U1BTaE1vdU9sMGlvNWtLZw?oc=5",
      "nivel": "B",
-     "resumen": "El INE revisa una décima al alza la proyección del PIB del tercer trimestre, gracias a la solidez del gasto de los hogares y el vigor del mercado laboral El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encim"
-    },
-    {
-     "medio": "Cinco Días",
-     "titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-     "url": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
-     "nivel": "B",
-     "resumen": "El INE mantiene en el 2,7% la mejora interanual, apoyada en el fuerte consumo de los hogares y el repunte de las exportaciones"
+     "resumen": ""
     }
    ],
    "destacada": false,
-   "denso": true,
-   "titulo_es": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-   "resumen": "El INE mantiene en el 2,7% la mejora interanual, apoyada en el fuerte consumo de los hogares y el repunte de las exportaciones",
-   "con_modelo": false
+   "denso": false,
+   "titulo_es": "El Congreso avala la subida de las pensiones y la prórroga del impuesto a la banca",
+   "resumen": "La Cámara Baja ha convalidado el incremento del 3,5% en las pensiones públicas con el apoyo de la mayoría parlamentaria salvo Vox. Asimismo ha aprobado mantener el gravamen temporal a las entidades bancarias.",
+   "con_modelo": true
   },
   {
-   "id": "espana4",
-   "seccion": "espana",
-   "titulo": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
-   "url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html",
-   "medio": "ABC",
-   "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/22/starship-aterrizaje-RW692kBcflD7f4gxzUgw86O-1200x840@diario_abc.jpg",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "SpaceX recupera por primera vez las dos partes del Starship, un hito aeroespacial - EFE",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVdTX3JCaEZYdkJvdWE5MlJ6WHlHX0hGTXcwZTRuQ1NaOWNKb1IxZTRsWGpoclRnZjFkeEVTU2VueVZmQUNrYlFSYV8wakJTcnpTXzI2SjZ4UGNMOGlEZHFFZ1JtVnFrRnM0alNrM0NnZ2I0Y21pVEwxZGtaOXlSQm92NU9DanJaRUU5YXVUS0RLWlZrY2FDYTZNOXB4QUdwZFJLcXlGcXNBZw?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "RTVE",
-     "titulo": "SpaceX recupera por primera vez las dos partes de la Starship",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXJ2UEhUbFNiRlFPT19tUVJFdm55NVlUSF9IRjhreXJUV2xTQW9iUWQweFRwUWttV1M3ZGVDRnNvT2Fmcm1wSHByX3JsX2V4Q204MzFJR215bUlxMk5CM09sNXA5emFueW4tWTFDUWJud1dmc2l6U2h1SUgxY1AydDRsQXhPbzdMUVpHcjV3Yk55WTRYTzA5QjM4OE5qR250YkE?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "ABC",
-     "titulo": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
-     "url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html",
-     "nivel": "B",
-     "resumen": "SpaceX ha logrado un doblete histórico. La compañía ha conseguido atrapar en el aire las dos etapas de Starship, el megacohete de 123 metros de altura y el más grande del mundo, con los brazos articulados de la torre de lanzamiento de Starbase, en Texas (EE.UU"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
-   "resumen": "SpaceX ha logrado un doblete histórico. La compañía ha conseguido atrapar en el aire las dos etapas de Starship, el megacohete de 123 metros de altura y el más grande del mundo, con los brazos articulados de la torre de lanzamiento de Starbase, en Texas (EE.UU…",
-   "con_modelo": false
-  },
-  {
-   "id": "espana5",
+   "id": "espana2",
    "seccion": "espana",
    "titulo": "Abascal da por hecha la investidura de Feijóo sin pacto con el PP",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkhJQ1A4Z1g4bEVRZTMzTFo0cHV1X3IteHRmM2ZKWFZrczBrbF9zSHdMVjZvamtNMm9QZWVpWUlTQktPcTF4NTNLelAtdEpUS05WaGxHVmxldGVqOTQwUW0tOGV4WkhWSVJieE1YQjhycVo1dG5HRXpuZkhMVVVCcXo2TWZNLXRlMS1qbUkxOTBiSFRxZUJmWWZYNjhrcmUyNlNVemdIeTdiaG1TRWxmbV8zcWpLTUduWFA4VXVmNHk2ZV95ZDAyODJYVGROcHdFc2FxOWt30gHbAUFVX3lxTE5sd056dEtpSkxKazZqVm9UUmVvN3ZWYWFpX2NfbVRpZTZjcE9fd0k3S2xEdnRHcVVweUYwaGlhMWtTVXhvTFItZlJFcV9tam82SS1nMjVKNThxVXNUSFZmQ3IwOHRXS3pnZzFBS2xPTlk4cG52RkxjbER0ZXdKLV94LThyNVhudDZjcndzUmJENGNhc2VBWkxZV2RFR3gxUWhqV2tGQkVvX09HdnV5N1d4bU12LUdJWWtBOTZBZ013MzFDWTBjOGNud1RGZnQwY0twazZ2ZTVmZFl0bw?oc=5",
-   "medio": "Gobierno y Congreso",
+   "medio": "Google News · política",
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "Europa Press",
@@ -1081,6 +1047,13 @@
      "url": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
      "nivel": "A",
      "resumen": "El líder de Vox, Santiago Abascal, ha garantizado este martes el respaldo de su formación a la investidura del presidente del PP, Alberto Núñez Feijóo, y considera que las partes podrían llegar a las consultas con Felipe VI sin haber cerrado el acuerdo program"
+    },
+    {
+     "medio": "Google News · política",
+     "titulo": "Abascal da por hecha la investidura de Feijóo sin pacto con el PP",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkhJQ1A4Z1g4bEVRZTMzTFo0cHV1X3IteHRmM2ZKWFZrczBrbF9zSHdMVjZvamtNMm9QZWVpWUlTQktPcTF4NTNLelAtdEpUS05WaGxHVmxldGVqOTQwUW0tOGV4WkhWSVJieE1YQjhycVo1dG5HRXpuZkhMVVVCcXo2TWZNLXRlMS1qbUkxOTBiSFRxZUJmWWZYNjhrcmUyNlNVemdIeTdiaG1TRWxmbV8zcWpLTUduWFA4VXVmNHk2ZV95ZDAyODJYVGROcHdFc2FxOWt30gHbAUFVX3lxTE5sd056dEtpSkxKazZqVm9UUmVvN3ZWYWFpX2NfbVRpZTZjcE9fd0k3S2xEdnRHcVVweUYwaGlhMWtTVXhvTFItZlJFcV9tam82SS1nMjVKNThxVXNUSFZmQ3IwOHRXS3pnZzFBS2xPTlk4cG52RkxjbER0ZXdKLV94LThyNVhudDZjcndzUmJENGNhc2VBWkxZV2RFR3gxUWhqV2tGQkVvX09HdnV5N1d4bU12LUdJWWtBOTZBZ013MzFDWTBjOGNud1RGZnQwY0twazZ2ZTVmZFl0bw?oc=5",
+     "nivel": "B",
+     "resumen": ""
     },
     {
      "medio": "Gobierno y Congreso",
@@ -1092,76 +1065,165 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Abascal da por hecha la investidura de Feijóo sin pacto con el PP",
-   "resumen": "Abascal da por hecha la investidura de Feijóo sin pacto con el PP Estrella Digital",
-   "con_modelo": false
+   "titulo_es": "Santiago Abascal da por segura la investidura de Feijóo sin requerir un pacto de coalición",
+   "resumen": "El líder de Vox ha señalado que dará su respaldo a la investidura del candidato popular Alberto Núñez Feijóo. Abascal descartó la necesidad de firmar un acuerdo explícito entre ambas formaciones.",
+   "con_modelo": true
   },
   {
-   "id": "espana6",
+   "id": "espana12",
    "seccion": "espana",
-   "titulo": "Spielberg, Hilary Swank o Morgan Freeman despiden a Clint Eastwood: \"Él no era una estrella de cine, era Hollywood\"",
-   "url": "https://www.culturaocio.com/cine/noticia-spielberg-hilary-swank-morgan-freeman-despiden-clint-eastwood-no-era-estrella-cine-era-hollywood-20261223084322.html",
+   "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+   "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
    "medio": "Europa Press",
    "nivel": "A",
-   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261223084322_120.jpg",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261222164217_120.jpg",
    "fiab": "confirmada",
-   "alarma": 2,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "Europa Press",
-     "titulo": "Spielberg, Hilary Swank o Morgan Freeman despiden a Clint Eastwood: \"Él no era una estrella de cine, era Hollywood\"",
-     "url": "https://www.culturaocio.com/cine/noticia-spielberg-hilary-swank-morgan-freeman-despiden-clint-eastwood-no-era-estrella-cine-era-hollywood-20261223084322.html",
+     "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
      "nivel": "A",
-     "resumen": "Tras conocerse la muerte de Clint Eastwood, leyenda del cine gracias a títulos como El bueno, el feo y el malo, Harry el Sucio, Sin perdón, Million Dollar Baby o Gran Torino, numerosas figuras de Hollywood le han rendido tributo. El actor y cineasta, ganador d"
+     "resumen": "El líder del PP y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, ha señalado este martes que \"avanzan\" las negociaciones con Vox para intentar formar Gobierno y ha recalcado que el \"primer hito\" lo han cumplido tras el acuerdo que han sellado s"
     },
     {
-     "medio": "El Mundo",
-     "titulo": "El mundo del cine rinde tributo a la leyenda Clint Eastwood: \"No era solo una estrella, era Hollywood\"",
-     "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html",
-     "nivel": "B",
-     "resumen": "El legendario actor y director estadounidense, ganador de cuatro premios Oscar, murió este martes a los 96 años en su rancho del Carmel, en el estado de California Leer"
+     "medio": "Europa Press Nacional",
+     "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado: \"El primer hito lo hemos cumplido\"",
+     "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
+     "nivel": "A",
+     "resumen": "El líder del PP y candidato a la Presidencia del Gobierno, Alberto Núñez Feijóo, ha señalado este martes que \"avanzan\" las negociaciones con Vox para intentar formar Gobierno y ha recalcado que el \"primer hito\" lo han cumplido tras el acuerdo que han sellado s"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Spielberg, Hilary Swank o Morgan Freeman despiden a Clint Eastwood: \"Él no era una estrella de cine, era Hollywood\"",
-   "resumen": "Tras conocerse la muerte de Clint Eastwood, leyenda del cine gracias a títulos como El bueno, el feo y el malo, Harry el Sucio, Sin perdón, Million Dollar Baby o Gran Torino, numerosas figuras de Hollywood le han rendido tributo. El actor y cineasta, ganador d…",
-   "con_modelo": false
+   "titulo_es": "Alberto Núñez Feijóo afirma que las conversaciones con Vox avanzan según lo previsto",
+   "resumen": "El candidato del PP a la presidencia ha confirmado progresos en los contactos mantenidos con la formación de Santiago Abascal. Feijóo destacó el entendimiento alcanzado para el reparto de la Mesa de las Cortes.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana8",
+   "seccion": "espana",
+   "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+   "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+   "medio": "El País",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El País",
+     "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+     "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+     "nivel": "B",
+     "resumen": "Los sindicatos creen que la estadística del Gobierno, que cifra en 620.000 los huelguistas (3,2% del total), infravalora la protesta pero sí tiene valor comparativo"
+    },
+    {
+     "medio": "Cinco Días",
+     "titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+     "url": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+     "nivel": "B",
+     "resumen": "Los sindicatos creen que la estadística del Gobierno, que cifra en 620.000 los huelguistas (3,2% del total), infravalora la protesta pero sí tiene valor comparativo"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "La patronal sitúa el seguimiento de la huelga por la vivienda en un 3,2%",
+   "resumen": "Las estimaciones oficiales calculan en 620.000 los trabajadores que secundaron la protesta convocada en el sector de la vivienda. Los sindicatos consideran que las cifras del Ejecutivo infravaloran el impacto del paro.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana11",
+   "seccion": "espana",
+   "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
+   "url": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html",
+   "medio": "El País",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/Q5RJPPTPE5NYRGL2QH7UWADPNE.jpg?auth=ba198a0b59083741d14e1ca1f3c19ce8819b9e0a6a9314cb4d88d31315a8c854",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "El País",
+     "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
+     "url": "https://elpais.com/espana/2026-12-23/las-ong-humanitarias-piden-a-sanchez-que-recurra-el-reglamento-europeo-de-retorno-que-permite-deportar-a-migrantes.html",
+     "nivel": "B",
+     "resumen": "El plazo para acudir a los tribunales contra la norma que España rechazó con su voto vence el 29 de este mes"
+    },
+    {
+     "medio": "Google News · inmigración",
+     "titulo": "Las ONG humanitarias piden a Sánchez que recurra el reglamento europeo de retorno que permite deportar a migrantes",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUDcyZ2ZhYUtTWThwbnlOLUJmSnE0Sl9fNmFDZnhGb0VfX2ZZekFKSy1xQ1NJVWhSblpVTHRFbkxNcEZnQVlHRFBvc3JJSTRBTUZaS09LNTF5ZHZmWVIyclpSeDVLLU13aFNrN1UtWGlLNGwwTzkwYjFJRjdIRDF0REpzd09KWW1jeGZEWFlhNG1fN1V5Nl95VnNYUEs5eWtXYjBZaXhDTmwzN01wblo2WmxvbnF0MExzLWxDaUM3aDNOaW83Y0JKaE9vQ0NzWGllRnBYUTg4NjRUUTU0amtnbWJNVjRiaDlqNG9oVdIBgAJBVV95cUxQSVJ5aHgycUdsQlZNQ0c5STNjbXd0aHd3bm83d0c1R3Z4b28tdENjUmw0ckdIWDgzblpFRlN0RV96eGRCSWx1RGE2Ymo1YlE4SkhZNE9SanJ1UzFsdDhOaDdiMFItX2JwbENGeS01RFRVRnd4dzZrdUJORVRoeWJxSkdfcnZVMzVzOTVwNXhqbGNtVy1yZWNQaUVhX3pELUpoYjZhUWM2QU5lOXd5M3phbnBDVU5JNFA2RnlYUEpFX0Iyc0ZhWm1XdGNoVlQyWUx4TzBjQUZVQ2hmT21wekptX2NlamRZbDhuUzM1WTJhOHUyU09xbi1Yem85VmU2bEw1?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Organizaciones humanitarias piden recurrir el reglamento europeo de retorno de migrantes",
+   "resumen": "Diversas ONG han solicitado al Gobierno español que presente un recurso judicial contra la normativa europea de devoluciones. El plazo para impugnar el texto aprobado finaliza en los próximos días.",
+   "con_modelo": true
   },
   {
    "id": "espana7",
    "seccion": "espana",
-   "titulo": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-   "url": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-   "medio": "Europa Press",
-   "nivel": "A",
-   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261223074049_120.jpg",
+   "titulo": "Ayuso no quiere a Vox",
+   "url": "https://www.lavanguardia.com/politica/20261223/11715216/ayuso-quiere-vox.html",
+   "medio": "La Vanguardia",
+   "nivel": "B",
+   "img": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/19/6b2656670bbb5.jpeg",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Europa Press",
-     "titulo": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-     "url": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-     "nivel": "A",
-     "resumen": "La sesión servirá para visualizar el primer pacto entre PP y Vox, que tendrán mayoría absoluta, frente a la alianza de las izquierdas"
+     "medio": "La Vanguardia",
+     "titulo": "Ayuso no quiere a Vox",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715216/ayuso-quiere-vox.html",
+     "nivel": "B",
+     "resumen": "Isabel Díaz Ayuso ha situado a Vox en el centro de su discurso político a pocos meses de la nueva cita electoral de mayo. Sus críticas a la formación de Santiago Abascal se han intensificado y cada desencuentro parece convertirse en una oportunidad para marcar"
     },
     {
-     "medio": "Europa Press Nacional",
-     "titulo": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-     "url": "https://www.europapress.es/nacional/noticia-nuevo-congreso-arranca-xvi-legislatura-diputados-acatando-constitucion-eligiendo-mesa-20261223074049.html",
-     "nivel": "A",
-     "resumen": "La sesión servirá para visualizar el primer pacto entre PP y Vox, que tendrán mayoría absoluta, frente a la alianza de las izquierdas"
+     "medio": "La Vanguardia Política",
+     "titulo": "Ayuso no quiere a Vox",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715216/ayuso-quiere-vox.html",
+     "nivel": "B",
+     "resumen": "Isabel Díaz Ayuso ha situado a Vox en el centro de su discurso político a pocos meses de la nueva cita electoral de mayo. Sus críticas a la formación de Santiago Abascal se han intensificado y cada desencuentro parece convertirse en una oportunidad para marcar"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El nuevo Congreso arranca la XVI Legislatura con los diputados acatando la Constitución y eligiendo a su Mesa",
-   "resumen": "La sesión servirá para visualizar el primer pacto entre PP y Vox, que tendrán mayoría absoluta, frente a la alianza de las izquierdas",
-   "con_modelo": false
+   "titulo_es": "Isabel Díaz Ayuso endurece su estrategia política contra Vox ante las elecciones",
+   "resumen": "La presidenta madrileña ha intensificado sus críticas públicas hacia la formación de Santiago Abascal. El distanciamiento marca la preparación del Partido Popular de cara al ciclo electoral.",
+   "con_modelo": true
   },
   {
-   "id": "espana8",
+   "id": "espana27",
+   "seccion": "espana",
+   "titulo": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
+   "url": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
+   "medio": "Europa Press Nacional",
+   "nivel": "A",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261222211147_120.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Europa Press Nacional",
+     "titulo": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
+     "url": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
+     "nivel": "A",
+     "resumen": "El PP y Vox reclaman al Ejecutivo que actúe \"sin hermetismo y con lealtad\" porque España \"se juega mucho\" en la negociación de la UE"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "El Gobierno transmitirá a PP y Vox el estado de las negociaciones sobre Gibraltar y el Sáhara",
+   "resumen": "El Ejecutivo ha aceptado remitir información a las dos principales fuerzas de la oposición sobre la posición española en la UE. La medida responde a las exigencias de transparencia planteadas por populares y Vox.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana4",
    "seccion": "espana",
    "titulo": "Sentido en seis provincias un terremoto de magnitud 4,7 y epicentro en Cacín (Granada) - EFE",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rQ1hmY0llV3BuT0lOMzdaM1BlNlhGZ3JUNXNCWnc1Um8wZ1RkUS1jTGptajVkNS0wdFhIN0JqWlJ4bFlKMWdFYVhsbDV6UnJzTURpNmU5TkwzQlZsQnhaTVE2MkMwVThkRjA2eGUwajVXZDRaSFE?oc=5",
@@ -1169,7 +1231,7 @@
    "nivel": "A",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "EFE",
@@ -1188,105 +1250,91 @@
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Sentido en seis provincias un terremoto de magnitud 4,7 y epicentro en Cacín (Granada) - EFE",
-   "resumen": "Sentido en seis provincias un terremoto de magnitud 4,7 y epicentro en Cacín (Granada) EFE - Agencia de noticias",
-   "con_modelo": false
+   "titulo_es": "Un terremoto de magnitud 4,7 sacude la provincia de Granada y se percibe en seis provincias",
+   "resumen": "Un movimiento sísmico con epicentro en el municipio de Cacín se ha hecho notar en varias provincias andaluzas y limítrofes. El suceso no ha registrado daños graves según las primeras valoraciones.",
+   "con_modelo": true
   },
   {
-   "id": "espana9",
+   "id": "espana19",
    "seccion": "espana",
-   "titulo": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-   "url": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
+   "titulo": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
+   "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
    "medio": "Europa Press",
    "nivel": "A",
-   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261222211147_120.jpg",
-   "fiab": "confirmada",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261223073109_120.jpg",
+   "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "Europa Press",
-     "titulo": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-     "url": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
+     "titulo": "Desconvocan la huelga de vigilantes del aeropuerto de Barcelona tras un acuerdo entre las partes",
+     "url": "https://www.europapress.es/catalunya/noticia-desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes-20261223073109.html",
      "nivel": "A",
-     "resumen": "El PP y Vox reclaman al Ejecutivo que actúe \"sin hermetismo y con lealtad\" porque España \"se juega mucho\" en la negociación de la UE"
-    },
-    {
-     "medio": "Europa Press Nacional",
-     "titulo": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-     "url": "https://www.europapress.es/nacional/noticia-gobierno-enviara-mas-informacion-pp-vox-conversar-gibraltar-sahara-marco-financiero-plurianual-20261222211147.html",
-     "nivel": "A",
-     "resumen": "El PP y Vox reclaman al Ejecutivo que actúe \"sin hermetismo y con lealtad\" porque España \"se juega mucho\" en la negociación de la UE"
+     "resumen": "La empresa I-SEC y el sindicato CSIF han alcanzado un acuerdo para desconvocar definitivamente la huelga de los vigilantes de seguridad del aeropuerto de Barcelona-El Prat prevista para este miércoles 23, el jueves 24 y el 31 de diciembre, un acuerdo que estab"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El Gobierno enviará información a PP y Vox tras conversar sobre Gibraltar, el Sáhara y Marco Financiero Plurianual",
-   "resumen": "El PP y Vox reclaman al Ejecutivo que actúe \"sin hermetismo y con lealtad\" porque España \"se juega mucho\" en la negociación de la UE",
-   "con_modelo": false
+   "titulo_es": "Desconvocada la huelga del personal de seguridad en el aeropuerto de Barcelona-El Prat",
+   "resumen": "La representación sindical y la empresa adjudicataria han alcanzado un pacto que desactiva los paros programados. Las instalaciones aeroportuarias operarán con normalidad tras archivarse el conflicto laboral.",
+   "con_modelo": true
   },
   {
-   "id": "espana10",
+   "id": "espana29",
    "seccion": "espana",
-   "titulo": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
-   "url": "https://elpais.com/gente/2026-12-23/rauw-alejandro-confirma-que-es-padre-y-muestra-por-primera-vez-a-su-hijo-este-amor-es-por-siempre.html",
-   "medio": "El País",
+   "titulo": "El Ibex busca su quinto rebote consecutivo más allá de los 19.300 puntos",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+   "medio": "Cinco Días",
    "nivel": "B",
-   "img": "https://imagenes.elpais.com/resizer/v2/DZK6MDUATZDUDPYKQZ4H3N6JQY.jpg?auth=9f0108867deaa6aa1b84958cb498149fd8132e76cc00b62b03a1bd068cb476a9",
-   "fiab": "confirmada",
+   "img": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581",
+   "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "El País",
-     "titulo": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
-     "url": "https://elpais.com/gente/2026-12-23/rauw-alejandro-confirma-que-es-padre-y-muestra-por-primera-vez-a-su-hijo-este-amor-es-por-siempre.html",
+     "medio": "Cinco Días",
+     "titulo": "El Ibex busca su quinto rebote consecutivo más allá de los 19.300 puntos",
+     "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
      "nivel": "B",
-     "resumen": "El cantante ha compartido un carrusel de fotos en Instagram junto al bebé y a su pareja, la modelo y ceramista Valeria Alejandra, que también ha publicado fotos familiares en sus redes sociales. “La vida está llena de cambios, pero ninguno tan bonito como el q"
-    },
-    {
-     "medio": "20minutos",
-     "titulo": "Rauw Alejandro anuncia que ya es padre y muestra por primera vez a su hijo: \"Este amor es por siempre\"",
-     "url": "https://www.20minutos.es/gente/rauw-alejandro-anuncia-que-ya-es-padre-muestra-por-primera-vez-su-hijo-junto-su-pareja-este-amor-es-por-siempre_7076966_0.html",
-     "nivel": "B",
-     "resumen": "El artista le dedica a su bebé una emotiva carta en sus redes."
+     "resumen": "Asia cotiza a la baja por culpa de la IA mientras que el petróleo recorta posiciones tras encarecerse un 3% ayer"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Rauw Alejandro confirma que es padre y muestra por primera vez a su hijo: “Este amor es por siempre”",
-   "resumen": "El cantante ha compartido un carrusel de fotos en Instagram junto al bebé y a su pareja, la modelo y ceramista Valeria Alejandra, que también ha publicado fotos familiares en sus redes sociales. “La vida está llena de cambios, pero ninguno tan bonito como el q…",
-   "con_modelo": false
+   "titulo_es": "El Ibex 35 cotiza al alza y trata de superar el nivel de los 19.300 puntos",
+   "resumen": "El principal índice de la bolsa española busca encadenar su quinta jornada consecutiva de subidas. La tendencia contrasta con las caídas registradas en los mercados asiáticos en el sector tecnológico.",
+   "con_modelo": true
   },
   {
-   "id": "espana11",
-   "seccion": "espana",
-   "titulo": "Valoración del ciclo progresista que finaliza: 2018-2026 (II)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHhHQW9XMzBFck1VSGlRLV9CdjlXUHROZ3BFZHNkZjU3RUFYMTlkc195NDBtYkNGN05MVlE1MlVYUGZObXZrcnc5d0FDNUFldlNabE0tLTVsUGEzTWZYa0phaTFzYUFvVUxHZmdrYkhvdUt2RzBlb1paVmtoc2IwYmhPMnNQWlV6ZjRPR2hxZ21zM0RMLXhEZjdRNW9WT2NSY1JzaWktRkVkOGl5OWxjUDVrdUpCbjDSAbwBQVVfeXFMTTFKUjFWcVJYbkVSZHNtY3NBcjFNSmJ6S2pJVnBQZVNsSW1vWE5OdlZncC1oZUFvcXREbnhxUGpfOWRfRHF1ZzJmYTlIZjVfcWxaVl85NnNfRG1UR3ZoU2VKQjZaRklSZE0xTXV0S1J4LXljRExKME8wZUdYY0xERk9RYVZWdDlCNFNlSUNza1B5Qmw3YVFkRUNtTXR5ekR2UUJhODBQVHMtdmMxT2hfSld2b2dOUFBrcks5anY?oc=5",
-   "medio": "Google News · inmigración",
+   "id": "canarias4",
+   "seccion": "canarias",
+   "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
+   "medio": "Google News · Canarias migración",
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 2,
    "versiones": [
     {
-     "medio": "Google News · inmigración",
-     "titulo": "Valoración del ciclo progresista que finaliza: 2018-2026 (II)",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVHhHQW9XMzBFck1VSGlRLV9CdjlXUHROZ3BFZHNkZjU3RUFYMTlkc195NDBtYkNGN05MVlE1MlVYUGZObXZrcnc5d0FDNUFldlNabE0tLTVsUGEzTWZYa0phaTFzYUFvVUxHZmdrYkhvdUt2RzBlb1paVmtoc2IwYmhPMnNQWlV6ZjRPR2hxZ21zM0RMLXhEZjdRNW9WT2NSY1JzaWktRkVkOGl5OWxjUDVrdUpCbjDSAbwBQVVfeXFMTTFKUjFWcVJYbkVSZHNtY3NBcjFNSmJ6S2pJVnBQZVNsSW1vWE5OdlZncC1oZUFvcXREbnhxUGpfOWRfRHF1ZzJmYTlIZjVfcWxaVl85NnNfRG1UR3ZoU2VKQjZaRklSZE0xTXV0S1J4LXljRExKME8wZUdYY0xERk9RYVZWdDlCNFNlSUNza1B5Qmw3YVFkRUNtTXR5ekR2UUJhODBQVHMtdmMxT2hfSld2b2dOUFBrcks5anY?oc=5",
+     "medio": "Google News · Canarias migración",
+     "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
-     "medio": "Economía España",
-     "titulo": "Valoración del ciclo progresista que finaliza: 2018-2026 (I)",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3VnLTVVajdrTjg3N0RnaEtkbzRaMGdVMVZXNWptSDdCamtHcnl3YWcxUGxTUWx5RnpaZElaQzBoeC1VWnhiLWJOWHJjX0QzSUpJSVJ3bEtSeWh2OVY4Yzl6UzUtTi1rOXRSRWcweF9EWm81R3JvRmxuRHhsdHNoODE5UUJYbmo0Ym55d0haY1RsZUkwQjdPZ0lwZGxxdEQ1TTYtTUszSkI0djdNbDBRNEJnV1lNd9IBuwFBVV95cUxOcmhlSFo0VkFJMEtjUnJ6UVRmY2NkT2ZVYjhjRjdZUGdUbFQ0ZS1ZM3diei10TU1nbzk4bF9uYVJVQTQ1SjhMWklBeWZDTjFka21PNkN5RDlKZ0FVVDlWbXZjWXIyWGRwVExiNTVSYVdLVVozVkR3eVA4XzdBLUwyRUVWWDM2U0czNzgxQnJvUHctZTZ5cWRXUXk4blNRVkhhNTNpTE1vZXJoYnRLLS1OaE5fUElNN0ROdkJn?oc=5",
+     "medio": "Canarias cayucos y Salvamento",
+     "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Valoración del ciclo progresista que finaliza: 2018-2026 (II)",
-   "resumen": "Valoración del ciclo progresista que finaliza: 2018-2026 (II) MUNDIARIO",
-   "con_modelo": false
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "Llegan 681 personas a bordo de ocho cayucos a la isla de El Hierro",
+   "resumen": "Un total de ocho cayucos con 681 personas migrantes llegaron este sábado a El Hierro. Las asistencias de emergencia atendieron a los ocupantes a su llegada al puerto.",
+   "con_modelo": true
   },
   {
    "id": "canarias0",
@@ -1297,7 +1345,7 @@
    "nivel": "B",
    "img": "https://static.eldiario.es/clip/51f5aa73-8b0c-4ae4-bd14-883d8508c663_16-9-discover-aspect-ratio_default_0_x831y314.jpg",
    "fiab": "confirmada",
-   "alarma": 0,
+   "alarma": 1,
    "versiones": [
     {
      "medio": "Canarias Ahora",
@@ -1321,43 +1369,43 @@
      "resumen": ""
     }
    ],
-   "destacada": true,
+   "destacada": false,
    "denso": false,
-   "titulo_es": "El Gobierno canario acuerda la renovación del AIEM para garantizar la protección de la producción local entre 2028 y 2034",
-   "resumen": "Se trata de un impuesto estatal que se aplica tanto a determinados productos importados como a productos fabricados en Canarias, cuyo régimen permite establecer exenciones o reducciones para determinadas productos obtenidos y fabricados en las islas, con el ob…",
-   "con_modelo": false
+   "titulo_es": "El Gobierno de Canarias acuerda renovar el régimen del AIEM hasta 2034",
+   "resumen": "El Ejecutivo autonómico ha pactado la renovación del impuesto AIEM para el periodo 2028-2034. La medida mantiene exenciones y reducciones fiscales destinadas a proteger la producción industrial local.",
+   "con_modelo": true
   },
   {
-   "id": "canarias1",
+   "id": "canarias11",
    "seccion": "canarias",
-   "titulo": "Gobierno de Canarias y cabildos firman el nuevo FDCAN, dotado con 2.600 millones para diez años",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDMxeWpTb2Q1SERGZjVEdVE1RzJhQzJuWVhGV1Izdm5jZGU2TS1XUFNWYmpWdHZucGw3aEpZcmJHc3pNY0Q3aWUzMkl5bklJLWtrQU1BSzJ0SHJDeHhZM0xqdWtCdVMyTHA2aWhfOG9VT1M2TXhZTWladVh4WUJyOFo2ZE5TeWc?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
+   "titulo": "CC y Primero Canarias ya tienen grupo propio en el Congreso con el PNV",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcENjaUtDanFmZVZpOGJUcGhnZDhEV005YVVWRm90Unl1SWVpby1Vd3M1b2Y0M1RuNm8tVUtPNVgxTVQwY2ZoWHBhaGV0SXRfU3c3cXMzLTcwV2tOOHRXbkRkTjJuQmNZZjVuWDdDcEN0R045STNwRXU2eENMUDlLR09WTld5ci1YdC1NUVhxbkE0TFhMSG1scGdBNNIBoAFBVV95cUxPdUFrWEU4Zkg1SElDbFJLeU56dlNXRHhma1lMLVZaWHFiS051SXEtRHhZWEZMQzVST29YM2lNM1hVcnA1cm1Cbm9jZUZfSWdmcGkyU292SmpDbFVvZ1FDSDd4NXEwMjI3eUZxbGVwQlZ0TjRGR2dNcG1FVmlnNXdIcExDbnNRV1JIa0NSTHZwLXpDRzNfRlFmQUtMRlRkWXhf?oc=5",
+   "medio": "La Provincia",
+   "nivel": "B",
    "img": "",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "RTVC",
-     "titulo": "Gobierno de Canarias y cabildos firman el nuevo FDCAN, dotado con 2.600 millones para diez años",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDMxeWpTb2Q1SERGZjVEdVE1RzJhQzJuWVhGV1Izdm5jZGU2TS1XUFNWYmpWdHZucGw3aEpZcmJHc3pNY0Q3aWUzMkl5bklJLWtrQU1BSzJ0SHJDeHhZM0xqdWtCdVMyTHA2aWhfOG9VT1M2TXhZTWladVh4WUJyOFo2ZE5TeWc?oc=5",
-     "nivel": "A",
+     "medio": "La Provincia",
+     "titulo": "CC y Primero Canarias ya tienen grupo propio en el Congreso con el PNV",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcENjaUtDanFmZVZpOGJUcGhnZDhEV005YVVWRm90Unl1SWVpby1Vd3M1b2Y0M1RuNm8tVUtPNVgxTVQwY2ZoWHBhaGV0SXRfU3c3cXMzLTcwV2tOOHRXbkRkTjJuQmNZZjVuWDdDcEN0R045STNwRXU2eENMUDlLR09WTld5ci1YdC1NUVhxbkE0TFhMSG1scGdBNNIBoAFBVV95cUxPdUFrWEU4Zkg1SElDbFJLeU56dlNXRHhma1lMLVZaWHFiS051SXEtRHhZWEZMQzVST29YM2lNM1hVcnA1cm1Cbm9jZUZfSWdmcGkyU292SmpDbFVvZ1FDSDd4NXEwMjI3eUZxbGVwQlZ0TjRGR2dNcG1FVmlnNXdIcExDbnNRV1JIa0NSTHZwLXpDRzNfRlFmQUtMRlRkWXhf?oc=5",
+     "nivel": "B",
      "resumen": ""
     },
     {
-     "medio": "Canarias Ahora",
-     "titulo": "El Gobierno canario y los cabildos firman este miércoles los convenios del nuevo Fondo de Desarrollo, dotado con 2.600 millones hasta 2037",
-     "url": "https://www.eldiario.es/canariasahora/politica/gobierno-canario-cabildos-convenios-nuevo-fondo-desarrollo-2037_1_13754111.html",
+     "medio": "Google News · Canarias política",
+     "titulo": "PNV y Coalición Canaria-Municipalistas Primero Canarias acuerdan formar un grupo parlamentario propio en el Congreso",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQ1B3NEY0QzItaTNSak5vZ2hLLW5xMXpCMjBkMVVpN25EeldFMXhmdFM1NmRpc2QwWnlhQ1ZBcVRxd216N2J5eFc3RzdmMWM4cVV2aVNSWHdBNzhaYmxpcExsbmFxWXNyaHFOSDUzbGtiWE5OVDN5cmJEdWYtSzYwVlNkU082THJyZ2tFZ1A3dTkyeWdvdnF6cmNHYUlWZmFzdmU5MU8zMWRGVlVBNUxBM2FjMzNOdmdMZloteTVGdVVuZDVBWGdGV2JNVFJGaFdEMW5Qd0xreUVSTkFUYldOZDJjeTdsdWhGbmh2LVJMeVBDdHV6Ry1nUmFFcEgtemlRb0VYUXktbGnSAY4CQVVfeXFMUHREd04yM21GYktyVE9ENEFfZ2hSdHhrTkQ5R3d1ZjlwRXhfUFZkVGZIaVo4M0xPWVNzOVh1R1FnNTNvRzl5Um1NOXh0X19lQWdadk8xdklmSHE5aHZYVXc5aGRaZmF2SlVpUVlRRkZiekdzVUdCeGRuZnNjVjh0ZDB5WGcyYnAzYVQyZlRuZm5pX1VHZFRPVEpVeXhXZHBraTMxWE9WOUhfTjBNNmttSDJ4Y3Atc2htQTd3dVR6dEdPVkN1OUN2RDRuUEx5c1gxNHd4WUV5dkZJRUk5NDRIeTNPTDJ5UWIycjdTUi1KTHp3NkgybGd4ZFROQS0zSW9RQVNDelpIZDNLOXUzZ01B?oc=5",
      "nivel": "B",
-     "resumen": "El acuerdo no implica compromisos económicos inmediatos, sino que establece la estructura organizativa, procedimental y de cooperación interinstitucional necesaria para articular las futuras inversiones de forma consensuada Canarias prorroga las medidas fiscal"
+     "resumen": ""
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Gobierno de Canarias y cabildos firman el nuevo FDCAN, dotado con 2.600 millones para diez años",
-   "resumen": "Gobierno de Canarias y cabildos firman el nuevo FDCAN, dotado con 2.600 millones para diez años Radio Televisión Canaria",
-   "con_modelo": false
+   "titulo_es": "CC y Primero Canarias forman grupo propio en el Congreso junto al PNV",
+   "resumen": "Coalición Canaria y Primero Canarias se han integrado junto al PNV para disponer de grupo parlamentario propio en el Congreso. El acuerdo les permitirá aumentar su iniciativa legislativa y visibilidad.",
+   "con_modelo": true
   },
   {
    "id": "canarias2",
@@ -1386,10 +1434,42 @@
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "Aena licita por 580 millones la remodelación integral del aeropuerto de Tenerife Sur",
-   "resumen": "Aena licita por 580 millones la remodelación integral del aeropuerto de Tenerife Sur Radio Televisión Canaria",
-   "con_modelo": false
+   "denso": true,
+   "titulo_es": "Aena saca a licitación la remodelación de Tenerife Sur por 580 millones",
+   "resumen": "El gestor aeroportuario Aena ha licitado las obras para la remodelación integral de la terminal de Tenerife Sur. La inversión prevista asciende a 580 millones de euros.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias9",
+   "seccion": "canarias",
+   "titulo": "Dreamland reclama al Cabildo de Gran Canaria “transparencia, seguridad jurídica y responsabilidad institucional” con una batería de documentos",
+   "url": "https://www.eldiario.es/canariasahora/politica/dreamland-reclama-cabildo-gran-canaria-proyecto-documentos_1_13754793.html",
+   "medio": "Canarias Ahora",
+   "nivel": "B",
+   "img": "https://static.eldiario.es/clip/a8ea9264-dc47-4d76-aa19-affd17ba259c_16-9-discover-aspect-ratio_default_0.jpg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Canarias Ahora",
+     "titulo": "Dreamland reclama al Cabildo de Gran Canaria “transparencia, seguridad jurídica y responsabilidad institucional” con una batería de documentos",
+     "url": "https://www.eldiario.es/canariasahora/politica/dreamland-reclama-cabildo-gran-canaria-proyecto-documentos_1_13754793.html",
+     "nivel": "B",
+     "resumen": "La promotora insta al Gobierno de la isla a revisar la declaración de caducidad de su Proyecto de Interés Insular El Cabildo de Gran Canaria alega falta de documentación para poner fin a la tramitación de Dreamland Studios Dreamland Studios Canarias SL ha rech"
+    },
+    {
+     "medio": "Google News · Canarias actualidad",
+     "titulo": "Dreamland reclama al Cabildo de Gran Canaria “transparencia, seguridad jurídica y responsabilidad institucional” con una batería de documentos",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZC1abUF4ZUFydFlhZnVmVWdaX1ZTbDBPYW1yTk1sMml2TVJFWVBNTGFMMzlsWFdVbkhCWmN5WkdEN3hHZ1djc0drQjYyWW1PR21Fc1FEREg5R19LTW84a1FhU1BxVnNzcENPYW4wenlBbG52ZldUWVNQRnVna2xXU1FyN0RKYUpIWV9DMEZCTkR2VVRPVE1wc0VJUVRQTERkSHJvYnBnYnViUmdKV3o1QmtJVDZTcjRZNG5DVmZn0gHDAUFVX3lxTE81dkdaRS1yMEg0aVh3QlFKLWpMMVV3NGVCQWhSV2tfcDZsVlB1TXhOWUZmdFB2U2pUSW93WXZtZWVzS3FKd0R5eHRkcllKNWF5Sk52WW53aDhQaGFObGhhNExNbFFfeWJDbkVtcjJqNTdZcFRrcXB1d1NWLVNpclNHdThSaFdCMmNrVldKUTBQMFE3ajhjY29VQURGVm1JRWNGNVNXTnVpQkxJVk92N2hwbjdGOFNrTDhYckV1RVVyNWlrRQ?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Dreamland pide revisar la caducidad de su proyecto insular en Gran Canaria",
+   "resumen": "La promotora de Dreamland ha solicitado al Cabildo de Gran Canaria transparencia respecto al estado administrativo del expediente. Por su parte, el gobierno insular alega falta de documentación.",
+   "con_modelo": true
   },
   {
    "id": "canarias3",
@@ -1400,117 +1480,178 @@
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Google News · Canarias migración",
-     "titulo": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdNIBhAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdA?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "Canarias cayucos y Salvamento",
-     "titulo": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdNIBhAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdA?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio",
-   "resumen": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio Libertad Digital",
-   "con_modelo": false
-  },
-  {
-   "id": "canarias4",
-   "seccion": "canarias",
-   "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
-   "medio": "Google News · Canarias migración",
-   "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
      "medio": "Google News · Canarias migración",
-     "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
+     "titulo": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdNIBhAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdA?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
      "medio": "Canarias cayucos y Salvamento",
-     "titulo": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2dTVjN5dUNGTVJTMUJIc2Z1Ml9KWEpMYUdHT2dTT0pwbEtnWE5Rb05uYzRFbGZ4ZUQ3VlNQSHIwWWE5a2I0NC1jSU1jdjJ0YTI4aTc1YmZUcEQwdExaazhvV1Y1MGFWc19Hb0tNanppMUpCZjdES2M5QmFJS1RpQm1SeWE0MHY1?oc=5",
+     "titulo": "Multimillonarias ayudas a Senegal chocan con el relato de pobreza del Gobierno de Sánchez y su ministerio",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdNIBhAJBVV95cUxNYWhjVjFLNk9zdXNfRlV2ekpheDRCTk54aFc5MkJBWTloRzh4Zm9Hb1I0c3E4N1FLSXFITTc1VklZOE5vNVRudzZ4bE5oYlA3ZTBvQXc0YkdXQmN5RzZ1QTZDd01GRlBuZGRYMjdGTkpPc2RsSEFDN3JhUG9MNzFfTEtXYWc1X1hZbVpXWmJ2aGI0LV9pYkdoWXpCRVRTVTdEUVA2alB2WXcwUkpTeTRZQ1lEc29QcGYwdGgySWZTb3F5TlRkOGYycVhOaFRJaHBicXQwREROYTl6Q1FlTkNjZXAxalBzcl9UaG9zX3VRazZyLXN4b0RERXFmenRXLUxuVUZzdA?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro",
-   "resumen": "Ocho cayucos con 681 personas llegaron este sábado a El Hierro El Hierro Hoy",
-   "con_modelo": false
+   "titulo_es": "Controversia política en las islas por las cuantías destinadas a Senegal",
+   "resumen": "Las asignaciones económicas hacia Senegal han generado debate en relación con las actuaciones frente a la ruta migratoria. Diversos grupos parlamentarios han cuestionado la gestión de estos fondos.",
+   "con_modelo": true
   },
   {
-   "id": "canarias5",
-   "seccion": "canarias",
-   "titulo": "Luto en el Colegio Heidelberg de Gran Canaria por el fallecimiento del profesor Daniel Díaz Rodríguez",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFGUXRLUFBwRVNpTElaTWs0b0wteEwweVUyX3ZEUzBQVEFCYW9zTnJmd3dCWENINURaNWxad2Fvb0FVNUhkY0laRTgyYTVfckRyZjN6eGdyR1Q5a1NFRkV5YTljRXYzLWtDVFkzUlVLcUx5QWl5UUJHMzZYcjEzdTlRbzJwTThwNEFlbVR2WHVZU1NwU0RlOFpVbENCRTTSAaQBQVVfeXFMTV9YTEd1bkFFaW81cENBQkxxaVA3NUZXemxEamdJc3k3NWhZVkp0SFVndm1ROEhyWmtIamFQeFlUV3ZLODVEdTVXOVJKOWZUZTdzM0NTVlNia0VjUEVMQWFwV3VjM0VWWnFpM3JxemJHXy1zTHNVeU0yeklVMTJpTENoai1nS3ROT19vbEZKM1Q4bzNEUzFMT0dIVFc3Tmt2Wm5PbzI?oc=5",
-   "medio": "La Provincia",
+   "id": "motion10",
+   "seccion": "motion",
+   "titulo": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+   "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+   "medio": "Codrops",
    "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 2,
+   "img": "https://tympanus.net/codrops/wp-content/uploads/2026/12/the-spark-cover-4x3-1.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
    "versiones": [
     {
-     "medio": "La Provincia",
-     "titulo": "Luto en el Colegio Heidelberg de Gran Canaria por el fallecimiento del profesor Daniel Díaz Rodríguez",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFGUXRLUFBwRVNpTElaTWs0b0wteEwweVUyX3ZEUzBQVEFCYW9zTnJmd3dCWENINURaNWxad2Fvb0FVNUhkY0laRTgyYTVfckRyZjN6eGdyR1Q5a1NFRkV5YTljRXYzLWtDVFkzUlVLcUx5QWl5UUJHMzZYcjEzdTlRbzJwTThwNEFlbVR2WHVZU1NwU0RlOFpVbENCRTTSAaQBQVVfeXFMTV9YTEd1bkFFaW81cENBQkxxaVA3NUZXemxEamdJc3k3NWhZVkp0SFVndm1ROEhyWmtIamFQeFlUV3ZLODVEdTVXOVJKOWZUZTdzM0NTVlNia0VjUEVMQWFwV3VjM0VWWnFpM3JxemJHXy1zTHNVeU0yeklVMTJpTENoai1nS3ROT19vbEZKM1Q4bzNEUzFMT0dIVFc3Tmt2Wm5PbzI?oc=5",
+     "medio": "Codrops",
+     "titulo": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+     "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
      "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "Luto en el Colegio Heidelberg de Gran Canaria por el fallecimiento del profesor Daniel Díaz Rodríguez",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlFGUXRLUFBwRVNpTElaTWs0b0wteEwweVUyX3ZEUzBQVEFCYW9zTnJmd3dCWENINURaNWxad2Fvb0FVNUhkY0laRTgyYTVfckRyZjN6eGdyR1Q5a1NFRkV5YTljRXYzLWtDVFkzUlVLcUx5QWl5UUJHMzZYcjEzdTlRbzJwTThwNEFlbVR2WHVZU1NwU0RlOFpVbENCRTTSAaQBQVVfeXFMTV9YTEd1bkFFaW81cENBQkxxaVA3NUZXemxEamdJc3k3NWhZVkp0SFVndm1ROEhyWmtIamFQeFlUV3ZLODVEdTVXOVJKOWZUZTdzM0NTVlNia0VjUEVMQWFwV3VjM0VWWnFpM3JxemJHXy1zTHNVeU0yeklVMTJpTENoai1nS3ROT19vbEZKM1Q4bzNEUzFMT0dIVFc3Tmt2Wm5PbzI?oc=5",
-     "nivel": "B",
-     "resumen": ""
+     "resumen": "Rebuilding The Monolith's composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it."
     }
    ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Luto en el Colegio Heidelberg de Gran Canaria por el fallecimiento del profesor Daniel Díaz Rodríguez",
-   "resumen": "Luto en el Colegio Heidelberg de Gran Canaria por el fallecimiento del profesor Daniel Díaz Rodríguez La Provincia",
-   "con_modelo": false
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "Reconstruyen un sistema de partículas composible utilizando WebGPU",
+   "resumen": "El equipo de The Monolith ha rediseñado su sistema de partículas composible basándose en computación WebGPU y TSL. La arquitectura responde a las necesidades técnicas requeridas para la producción de un cortometraje interactivo.",
+   "con_modelo": true
   },
   {
-   "id": "motion0",
+   "id": "motion7",
    "seccion": "motion",
-   "titulo": "Fable Lets You Marry Multiple People, but Divorce Costs Your Gold",
-   "url": "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold/",
+   "titulo": "The First Legend of Zelda Movie Trailer Takes Us to Live Action Hyrule",
+   "url": "https://80.lv/articles/the-first-legend-of-zelda-movie-trailer-takes-us-to-live-action-hyrule/",
    "medio": "80 Level",
    "nivel": "B",
-   "img": "https://cdn.80.lv/api/upload/post/42743/images/6b2b7432c412f/cover_800x800.jpg",
+   "img": "https://cdn.80.lv/api/upload/post/42740/images/6b2ac07c2ab0d/cover_800x800.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "80 Level",
-     "titulo": "Fable Lets You Marry Multiple People, but Divorce Costs Your Gold",
-     "url": "https://80.lv/articles/fable-lets-you-marry-multiple-people-but-divorce-costs-your-gold/",
+     "titulo": "The First Legend of Zelda Movie Trailer Takes Us to Live Action Hyrule",
+     "url": "https://80.lv/articles/the-first-legend-of-zelda-movie-trailer-takes-us-to-live-action-hyrule/",
      "nivel": "B",
-     "resumen": "Playground Games creators explain how Fable's relationship system works."
+     "resumen": "The Legend of Zelda movie will reunite director Wes Ball with the VFX team behind Planet of the Apes."
     }
    ],
-   "destacada": true,
+   "destacada": false,
    "denso": false,
-   "titulo_es": "Fable Lets You Marry Multiple People, but Divorce Costs Your Gold",
-   "resumen": "Playground Games creators explain how Fable's relationship system works.",
-   "con_modelo": false
+   "titulo_es": "El director de Planet of the Apes asumirá los VFX de la película de Zelda",
+   "resumen": "El primer avance de la adaptación cinematográfica de acción real de The Legend of Zelda confirma a Wes Ball como director. La producción contará con el mismo equipo de efectos visuales de la saga Planet of the Apes.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion2",
+   "seccion": "motion",
+   "titulo": "POV Budapest: Kinetic Brand Identity by CM.SUPPLY",
+   "url": "https://abduzeedo.com/pov-budapest-kinetic-brand-identity-cmsupply/",
+   "medio": "Abduzeedo",
+   "nivel": "B",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pov-budapest-back-third-edition-identity-made-brand-identity.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Abduzeedo",
+     "titulo": "POV Budapest: Kinetic Brand Identity by CM.SUPPLY",
+     "url": "https://abduzeedo.com/pov-budapest-kinetic-brand-identity-cmsupply/",
+     "nivel": "B",
+     "resumen": "CM.SUPPLY evolves the POV Budapest brand identity for its third edition with translucent red-orange layers and variable Gravity type. Founded by local studios CM.SUPPLY and COMET, Hungary’s first desi..."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "POV Budapest estrena identidad de marca cinética con tipografía variable",
+   "resumen": "El estudio CM.SUPPLY ha diseñado la gráfica para la tercera edición de POV Budapest. La propuesta combina capas en tonos rojo y naranja con la tipografía variable Gravity.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion13",
+   "seccion": "motion",
+   "titulo": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+   "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+   "medio": "Colossal",
+   "nivel": "B",
+   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/dormoy-4.gif",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Colossal",
+     "titulo": "Christopher Dormoy’s ‘Round and Round’ Timelapse Embraces the Cyclical Seasons",
+     "url": "https://www.thisiscolossal.com/2026/12/christopher-dormoy-round-and-round-timelapse-ice-video/",
+     "nivel": "B",
+     "resumen": "Some of the shots were created by leaving a camera running continuously for more than a week. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Chri"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Christopher Dormoy presenta un timelapse de larga exposición sobre el paso del tiempo",
+   "resumen": "El realizador Christopher Dormoy ha creado la pieza 'Round and Round' para documentar los ciclos naturales. El proceso incluyó tomas con cámaras grabando de forma ininterrumpida durante más de una semana.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion3",
+   "seccion": "motion",
+   "titulo": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
+   "url": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
+   "medio": "Abduzeedo",
+   "nivel": "B",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_dnco-s-warm-70th-anniversary-identity-kettle-creative-boom.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Abduzeedo",
+     "titulo": "DNCO’s 70th Anniversary Graphic Design for Kettle’s Yard",
+     "url": "https://abduzeedo.com/dncos-70th-anniversary-graphic-design-kettles-yard/",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "DNCO diseña piezas gráficas y bucles animados para Kettle's Yard",
+   "resumen": "La agencia DNCO ha creado la identidad del 70 aniversario de la galería Kettle's Yard. El proyecto utiliza patrones circulares, etiquetas perforadas y bucles de vídeo a cámara lenta.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion8",
+   "seccion": "motion",
+   "titulo": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
+   "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+   "medio": "Colossal",
+   "nivel": "B",
+   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/teal-960x1280.gif",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Colossal",
+     "titulo": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
+     "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+     "nivel": "B",
+     "resumen": "\"I see glass as an extension of the digital screen,\" says Carson Teal. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Carson Teal’s Stained-Glass"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Carson Teal explora la relación entre pantallas y naturaleza con esculturas de vidrio",
+   "resumen": "El artista Carson Teal produce esculturas de cristal concebidas como una extensión de las pantallas digitales. Sus obras examinan los vínculos visuales entre los soportes tecnológicos y los paisajes naturales.",
+   "con_modelo": true
   },
   {
    "id": "motion1",
@@ -1533,134 +1674,34 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Pizza Hut, Cracker Barrel and Sprite show us why food brands shouldn't chase trends",
-   "resumen": "Design icons should look to their heritage.",
-   "con_modelo": false
+   "titulo_es": "Expertos aconsejan a las marcas no modificar su imagen según modas efímeras",
+   "resumen": "Un informe sobre diseño corporativo analiza las decisiones gráficas de empresas de alimentación. El texto sugiere respaldar la identidad en la herencia de la marca antes que seguir tendencias publicitarias pasajeras.",
+   "con_modelo": true
   },
   {
-   "id": "motion2",
+   "id": "motion11",
    "seccion": "motion",
-   "titulo": "You Can Do Everything Right and Your Indie Game Can Still Fail",
-   "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
-   "medio": "80 Level",
+   "titulo": "Packaging: Luso Brand Identity by Bulletproof",
+   "url": "https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/",
+   "medio": "Abduzeedo",
    "nivel": "B",
-   "img": "https://cdn.80.lv/api/upload/post/42742/images/6b2aed914cd50/cover_800x800.jpg",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/luso-hero-1600.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "80 Level",
-     "titulo": "You Can Do Everything Right and Your Indie Game Can Still Fail",
-     "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
+     "medio": "Abduzeedo",
+     "titulo": "Packaging: Luso Brand Identity by Bulletproof",
+     "url": "https://abduzeedo.com/packaging-luso-brand-identity-bulletproof/",
      "nivel": "B",
-     "resumen": "After 12 years in games, a marketer turned indie publisher reflects on launch flops, Steam wishlists that didn’t translate into sales, and what makes a game worth another shot."
+     "resumen": "The Luso brand identity by Bulletproof brings back Pureza as guardian of care for Portuguese mineral water drawn from the Bussaco forest. For 173 years, Luso has flowed through Portuguese life, its wa..."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "You Can Do Everything Right and Your Indie Game Can Still Fail",
-   "resumen": "After 12 years in games, a marketer turned indie publisher reflects on launch flops, Steam wishlists that didn’t translate into sales, and what makes a game worth another shot.",
-   "con_modelo": false
-  },
-  {
-   "id": "motion3",
-   "seccion": "motion",
-   "titulo": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
-   "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
-   "medio": "Colossal",
-   "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/hu-9.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Colossal",
-     "titulo": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
-     "url": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
-     "nivel": "B",
-     "resumen": "\"I find natural environments particularly conducive to this process of letting go of thoughts and expectations, or what I think of as self-emptying,\" Hu says. Do stories and artists like this matter to you? Become a Colossal Member today and support independen"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Wander Through Zhongwen Hu’s Meditative, Dreamlike Landscape Paintings",
-   "resumen": "\"I find natural environments particularly conducive to this process of letting go of thoughts and expectations, or what I think of as self-emptying,\" Hu says. Do stories and artists like this matter to you? Become a Colossal Member today and support independen…",
-   "con_modelo": false
-  },
-  {
-   "id": "motion4",
-   "seccion": "motion",
-   "titulo": "We Have Met the Gods and They Are Ours",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1dpWW1IbldFNlJPU1J2ZWdYalRWQlR2aHFMbzlOWEtPanYwMnpjeFBlcEJNcnhNRkFFZHA0UHNtaV82MnZYMDlLQXNLRTFOaUlyRnpjVUJxb0NEdWlHdmVKdElzXzJib3h5SWZLdzJxRVJqeEpsdTA3U3V0NFkzT0FDeWk?oc=5",
-   "medio": "SuperRare",
-   "nivel": "B",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "SuperRare",
-     "titulo": "We Have Met the Gods and They Are Ours",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1dpWW1IbldFNlJPU1J2ZWdYalRWQlR2aHFMbzlOWEtPanYwMnpjeFBlcEJNcnhNRkFFZHA0UHNtaV82MnZYMDlLQXNLRTFOaUlyRnpjVUJxb0NEdWlHdmVKdElzXzJib3h5SWZLdzJxRVJqeEpsdTA3U3V0NFkzT0FDeWk?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "We Have Met the Gods and They Are Ours",
-   "resumen": "We Have Met the Gods and They Are Ours SuperRare",
-   "con_modelo": false
-  },
-  {
-   "id": "motion6",
-   "seccion": "motion",
-   "titulo": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
-   "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
-   "medio": "Colossal",
-   "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/teal-960x1280.gif",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Colossal",
-     "titulo": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
-     "url": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
-     "nivel": "B",
-     "resumen": "\"I see glass as an extension of the digital screen,\" says Carson Teal. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Carson Teal’s Stained-Glass"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Carson Teal’s Stained-Glass Sculptures Illuminate Ties Between Nature and Technology",
-   "resumen": "\"I see glass as an extension of the digital screen,\" says Carson Teal. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Carson Teal’s Stained-Glass…",
-   "con_modelo": false
-  },
-  {
-   "id": "motion7",
-   "seccion": "motion",
-   "titulo": "6 benefits of building a website with WordPress",
-   "url": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress",
-   "medio": "Creative Bloq",
-   "nivel": "B",
-   "img": "https://cdn.mos.cms.futurecdn.net/u8CBDYcUTNKwTVDsZgaGcj-1920-80.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Creative Bloq",
-     "titulo": "6 benefits of building a website with WordPress",
-     "url": "https://www.creativebloq.com/features/6-benefits-of-building-a-website-with-wordpress",
-     "nivel": "B",
-     "resumen": "From creative freedom to resources and cost, WordPress.org still has some clear advantages."
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "6 benefits of building a website with WordPress",
-   "resumen": "From creative freedom to resources and cost, WordPress.org still has some clear advantages.",
-   "con_modelo": false
+   "titulo_es": "Bulletproof renueva el empaquetado y la imagen de las aguas Luso",
+   "resumen": "La consultora de diseño Bulletproof ha presentado la nueva identidad visual de las aguas minerales Luso. La propuesta recupera el personaje de Pureza como guardián de los recursos del bosque de Bussaco.",
+   "con_modelo": true
   },
   {
    "id": "curiosa0",
@@ -1669,7 +1710,7 @@
    "url": "https://github.com/tiann/iDroid",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/7ba421ab2838ae555c32d31ca5cb289b870730beb723f9ebe1ab71a318f9524a/tiann/iDroid",
+   "img": "https://opengraph.githubassets.com/9e2a8836f95dab74a0bfbd7e57de045bea9c8e30c10bac2a1d74812cae85130e/tiann/iDroid",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1678,14 +1719,64 @@
      "titulo": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
      "url": "https://github.com/tiann/iDroid",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (GPL-3.0) con 19355 estrellas, tema android. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
+     "resumen": "Repositorio de código abierto (GPL-3.0) con 19307 estrellas, tema android. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-   "resumen": "Repositorio de código abierto (GPL-3.0) con 19355 estrellas, tema android. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
-   "con_modelo": false
+   "titulo_es": "iDroid permite ejecutar sistemas de Apple de forma nativa en Android",
+   "resumen": "Se ha publicado el proyecto de código abierto iDroid para ejecutar iOS, iPadOS y macOS en dispositivos Android. Funciona como una aplicación ordinaria sin necesidad de emulación ni permisos de root.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa11",
+   "seccion": "curiosa",
+   "titulo": "4 Raspberry Pi projects that finally make sense with suspend to RAM",
+   "url": "https://www.howtogeek.com/4-raspberry-pi-projects-that-finally-make-sense-with-suspend-to-ram/",
+   "medio": "How-To Geek",
+   "nivel": "B",
+   "img": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/raspberry-pi-5-honeycomb-case.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "How-To Geek",
+     "titulo": "4 Raspberry Pi projects that finally make sense with suspend to RAM",
+     "url": "https://www.howtogeek.com/4-raspberry-pi-projects-that-finally-make-sense-with-suspend-to-ram/",
+     "nivel": "B",
+     "resumen": "From pocket cyberdecks to handhelds, instant resume could make battery-powered Pi builds far more practical."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "La suspensión a RAM optimiza proyectos portátiles con Raspberry Pi",
+   "resumen": "La integración de la función de suspensión en memoria RAM permite un reanudado instantáneo en placas Raspberry Pi. Esta mejora resulta especialmente útil en proyectos de consolas portátiles y dispositivos con batería.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa6",
+   "seccion": "curiosa",
+   "titulo": "This Raspberry Pi Zero 2 W project adds a visualizer to your favorite vinyl records",
+   "url": "https://www.xda-developers.com/this-raspberry-pi-zero-2-w-project-adds-a-visualizer-to-your-favorite-vinyl-records/",
+   "medio": "XDA",
+   "nivel": "B",
+   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/vinyl-visualizer-pi-featured.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "XDA",
+     "titulo": "This Raspberry Pi Zero 2 W project adds a visualizer to your favorite vinyl records",
+     "url": "https://www.xda-developers.com/this-raspberry-pi-zero-2-w-project-adds-a-visualizer-to-your-favorite-vinyl-records/",
+     "nivel": "B",
+     "resumen": "A little extra for your collection."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Crean un visualizador de audio para reproductores de vinilo con Raspberry Pi Zero 2 W",
+   "resumen": "Un proyecto de hardware abierto utiliza la placa Raspberry Pi Zero 2 W para añadir efectos visuales a tocadiscos. El sistema genera patrones gráficos adaptados a la música reproducida.",
+   "con_modelo": true
   },
   {
    "id": "curiosa1",
@@ -1703,39 +1794,14 @@
      "titulo": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40",
      "url": "https://github.com/INK-Q/agy-fast",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 6218 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
+     "resumen": "Repositorio de código abierto (MIT) con 6217 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40",
-   "resumen": "Repositorio de código abierto (MIT) con 6218 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
-   "con_modelo": false
-  },
-  {
-   "id": "curiosa2",
-   "seccion": "curiosa",
-   "titulo": "pierridotite/mobile-agent-testers: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitH",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "medio": "GitHub",
-   "nivel": "C",
-   "img": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "GitHub",
-     "titulo": "pierridotite/mobile-agent-testers: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitH",
-     "url": "https://github.com/pierridotite/mobile-agent-testers",
-     "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 5247 estrellas, tema android. AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and acc"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "pierridotite/mobile-agent-testers: AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitH",
-   "resumen": "Repositorio de código abierto (MIT) con 5247 estrellas, tema android. AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and acc…",
-   "con_modelo": false
+   "titulo_es": "Lanzan el plugin agy-fast para acelerar peticiones en Google Antigravity",
+   "resumen": "El complemento agy-fast optimiza el uso de peticiones MCP en la plataforma Google Antigravity. Reduce en un 34% los turnos de respuesta de los modelos y disminuye el tráfico de datos enviado.",
+   "con_modelo": true
   },
   {
    "id": "curiosa3",
@@ -1765,84 +1831,34 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "3D printing a proper ride-on train",
-   "resumen": "Jenny List at Hackaday has written up a 3D printed railway truck from J.T Engineering, built for the ride-on scale. The truck is the part that carries the rail wheels and the suspension, and this one is for 7.25 inch gauge track. It’s strong enough to take the…",
-   "con_modelo": false
+   "titulo_es": "Diseñan e imprimen en 3D un chasis ferroviario capaz de llevar pasajeros",
+   "resumen": "Un desarrollo de ingeniería ha conseguido imprimir en 3D la estructura de soporte de un vagón de tren a escala real. El diseño incluye el chasis, las ruedas de raíl y el sistema de suspensión.",
+   "con_modelo": true
   },
   {
-   "id": "curiosa4",
+   "id": "curiosa8",
    "seccion": "curiosa",
-   "titulo": "Aurora Beta brings native Linux and Steam gaming to M6 Macs and the MacBook Neo",
-   "url": "https://www.xda-developers.com/aurora-beta-brings-native-linux-and-steam-gaming-to-m6-macs-and-the-macbook-neo/",
+   "titulo": "HWiNFO 8.70 lets you monitor your PC’s temps from any device on your local network",
+   "url": "https://www.xda-developers.com/hwinfo-870-lets-you-monitor-your-pcs-temps-from-any-device-on-your-local-network/",
    "medio": "XDA",
    "nivel": "B",
-   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/03/macbook-neo-header-final.jpg",
+   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/11/featured-img-lifestyle-hwinfo.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "XDA",
-     "titulo": "Aurora Beta brings native Linux and Steam gaming to M6 Macs and the MacBook Neo",
-     "url": "https://www.xda-developers.com/aurora-beta-brings-native-linux-and-steam-gaming-to-m6-macs-and-the-macbook-neo/",
+     "titulo": "HWiNFO 8.70 lets you monitor your PC’s temps from any device on your local network",
+     "url": "https://www.xda-developers.com/hwinfo-870-lets-you-monitor-your-pcs-temps-from-any-device-on-your-local-network/",
      "nivel": "B",
-     "resumen": "It's still a work in progress, though"
+     "resumen": "It's ready to download right now."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Aurora Beta brings native Linux and Steam gaming to M6 Macs and the MacBook Neo",
-   "resumen": "It's still a work in progress, though",
-   "con_modelo": false
-  },
-  {
-   "id": "curiosa5",
-   "seccion": "curiosa",
-   "titulo": "Android Auto looks blurry in most cars and you can change that in one shot",
-   "url": "https://www.xda-developers.com/android-auto-looks-blurry-change-that-in-one-shot/",
-   "medio": "XDA",
-   "nivel": "B",
-   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/android-auto-display-sharpening.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "XDA",
-     "titulo": "Android Auto looks blurry in most cars and you can change that in one shot",
-     "url": "https://www.xda-developers.com/android-auto-looks-blurry-change-that-in-one-shot/",
-     "nivel": "B",
-     "resumen": "Because it defaults to a handshake, but there are other options"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Android Auto looks blurry in most cars and you can change that in one shot",
-   "resumen": "Because it defaults to a handshake, but there are other options",
-   "con_modelo": false
-  },
-  {
-   "id": "radar0",
-   "seccion": "radar",
-   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "medio": "GitHub",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/e8d76e8f4ee091a3624b61bcf10e76ea6f384a9d33d1ef1e4dc1e642aca15064/walidboulanouar/freefall",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "GitHub",
-     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
-     "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 40770 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-    }
-   ],
-   "destacada": true,
-   "denso": false,
-   "titulo_es": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "resumen": "Repositorio de código abierto (MIT) con 40770 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "con_modelo": false
+   "titulo_es": "HWiNFO 8.70 permite controlar temperaturas del PC desde la red local",
+   "resumen": "La actualización HWiNFO 8.70 añade la opción de monitorizar los datos de rendimiento y temperatura del ordenador a través de la red local. Se puede acceder a la lectura desde cualquier dispositivo conectado.",
+   "con_modelo": true
   },
   {
    "id": "radar1",
@@ -1851,7 +1867,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/d3cdd4680b3e323b6da9a4accb60790150f28c527a32bc77a8eba6cc42209f85/wrong-nebula/sculta",
+   "img": "https://opengraph.githubassets.com/236674eddeb8f5eb654e4ee9658068633eaab4ab7ee2688d3357c9b50e3deba2/wrong-nebula/sculta",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1860,14 +1876,14 @@
      "titulo": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
      "url": "https://github.com/wrong-nebula/sculta",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (GPL-3.0) con 36379 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+     "resumen": "Repositorio de código abierto (GPL-3.0) con 36348 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     }
    ],
-   "destacada": false,
+   "destacada": true,
    "denso": false,
-   "titulo_es": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "resumen": "Repositorio de código abierto (GPL-3.0) con 36379 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "con_modelo": false
+   "titulo_es": "Sculta: motor de modelado 3D de 1,2 MB en Rust diseñado para agentes de IA",
+   "resumen": "Sculta es un motor de modelado 3D ligero escrito en Rust pensado como alternativa a Blender en entornos automatizados. Ofrece arquitectura B-rep, interfaz CLI y servidor MCP integrado.",
+   "con_modelo": true
   },
   {
    "id": "radar2",
@@ -1876,7 +1892,7 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/90cbb945162c5b482e6289893fdf557fa5baed63055841c7f8800cc0fae218fc/LewisOrton/tailremote",
+   "img": "https://opengraph.githubassets.com/b6ed70cfbbc3be553e67f9055d5bbb67c575d57143dafc7bced30bf38e62c34a/LewisOrton/tailremote",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1885,39 +1901,64 @@
      "titulo": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
      "url": "https://github.com/LewisOrton/tailremote",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (AGPL-3.0) con 13760 estrellas, tema windows. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN."
+     "resumen": "Repositorio de código abierto (AGPL-3.0) con 13727 estrellas, tema windows. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "resumen": "Repositorio de código abierto (AGPL-3.0) con 13760 estrellas, tema windows. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-   "con_modelo": false
+   "titulo_es": "Tailremote ofrece un cliente de escritorio remoto ligero para Tailscale",
+   "resumen": "Tailremote es una herramienta de control remoto de 0,5 MB multiplataforma para Windows, macOS y Linux. Funciona con baja latencia en redes locales y conexiones sobre Tailscale.",
+   "con_modelo": true
   },
   {
-   "id": "radar3",
+   "id": "radar9",
    "seccion": "radar",
-   "titulo": "Show HN: A web browser for going down rabbit holes",
-   "url": "https://news.ycombinator.com/item?id=50975131",
-   "medio": "Show HN",
+   "titulo": "SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available as a Release Candidate",
+   "url": "https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/",
+   "medio": "gHacks",
+   "nivel": "B",
+   "img": "https://www.ghacks.net/wp-content/uploads/2026/12/svt-av2-open-source-av2-encoder-release-candidate-alt-1.webp",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "gHacks",
+     "titulo": "SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available as a Release Candidate",
+     "url": "https://www.ghacks.net/2026/12/22/svt-av2-open-source-av2-encoder-release-candidate/",
+     "nivel": "B",
+     "resumen": "SVT-AV2, an open-source encoder for the AV2 video format, is now available as a release candidate from the Alliance for Open Media (AOMedia). Thank you for being a Ghacks reader. The post SVT-AV2, an Open-Source AV2 Video Encoder From AOMedia, Is Now Available"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "AOMedia publica la primera versión preliminar del codificador SVT-AV2",
+   "resumen": "La Alliance for Open Media ha lanzado la versión Release Candidate del codificador de código abierto SVT-AV2. El proyecto sienta las bases para la adopción del nuevo formato de vídeo AV2.",
+   "con_modelo": true
+  },
+  {
+   "id": "radar0",
+   "seccion": "radar",
+   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "medio": "GitHub",
    "nivel": "C",
-   "img": "",
+   "img": "https://opengraph.githubassets.com/239d9af5eaf76287a0db02b439642c8ea049cc9d8a1ff8f6872e5f5742b075d9/walidboulanouar/freefall",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Show HN",
-     "titulo": "Show HN: A web browser for going down rabbit holes",
-     "url": "https://news.ycombinator.com/item?id=50975131",
+     "medio": "GitHub",
+     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "url": "https://github.com/walidboulanouar/freefall",
      "nivel": "C",
-     "resumen": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://ca"
+     "resumen": "Repositorio de código abierto (MIT) con 40680 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Show HN: A web browser for going down rabbit holes",
-   "resumen": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://ca…",
-   "con_modelo": false
+   "titulo_es": "Freefall: alternativa abierta a OpenAI Skydive para control por voz y pantalla",
+   "resumen": "Freefall es un agente de código abierto que permite interactuar con el sistema mediante comandos de voz y lectura de pantalla. Es compatible con cualquier modelo de inteligencia artificial.",
+   "con_modelo": true
   },
   {
    "id": "radar4",
@@ -1940,15 +1981,15 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-   "resumen": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 424 # Comments: 122",
-   "con_modelo": false
+   "titulo_es": "Chonk.cpp optimiza la ejecución de modelos grandes en GPUs de consumo",
+   "resumen": "El proyecto chonk.cpp logra rendimientos de 107 tokens por segundo ejecutando el modelo Mistral 5 Nano sobre una tarjeta gráfica Nvidia RTX 3090.",
+   "con_modelo": true
   },
   {
-   "id": "radar5",
+   "id": "radar3",
    "seccion": "radar",
-   "titulo": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "titulo": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
    "medio": "Show HN",
    "nivel": "C",
    "img": "",
@@ -1957,67 +1998,67 @@
    "versiones": [
     {
      "medio": "Show HN",
-     "titulo": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-     "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+     "titulo": "Show HN: A web browser for going down rabbit holes",
+     "url": "https://news.ycombinator.com/item?id=50975131",
      "nivel": "C",
-     "resumen": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are requi"
+     "resumen": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://ca"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-   "resumen": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting on EU and UK stock market data. Under MiFIR and the older MiFID II rules stock exchanges in the EU and the UK are requi…",
-   "con_modelo": false
+   "titulo_es": "Canvas Browser propone un navegador web estructurado en un lienzo infinito",
+   "resumen": "Canvas Browser plantea una interfaz gráfica basada en lienzos para sustituir la navegación convencional por pestañas. Permite organizar fuentes e información en un mismo espacio de trabajo.",
+   "con_modelo": true
   },
   {
-   "id": "radar6",
+   "id": "radar13",
    "seccion": "radar",
-   "titulo": "Osaurus for iPhone and iPad",
-   "url": "https://www.producthunt.com/products/osaurus",
-   "medio": "Product Hunt",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Product Hunt",
-     "titulo": "Osaurus for iPhone and iPad",
-     "url": "https://www.producthunt.com/products/osaurus",
-     "nivel": "C",
-     "resumen": "Companion app for the AI agents on your Mac or PC Discussion | Link"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Osaurus for iPhone and iPad",
-   "resumen": "Companion app for the AI agents on your Mac or PC Discussion | Link",
-   "con_modelo": false
-  },
-  {
-   "id": "radar7",
-   "seccion": "radar",
-   "titulo": "I Tried Strava's New Chatbot, and I’m Pleasantly Surprised",
-   "url": "https://lifehacker.com/health/i-tried-stravas-new-chatbot?utm_medium=RSS",
-   "medio": "Lifehacker",
+   "titulo": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
+   "url": "https://itsfoss.com/news/document-foundation-statutes-update/",
+   "medio": "It's FOSS",
    "nivel": "B",
-   "img": "https://lifehacker.com/imagery/articles/01MAFQ0ZSAYHX32F183EE2CPAR/hero-image.png",
+   "img": "https://itsfoss.com/content/images/2026/12/the-document-foundation-libreoffice-banner.png",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Lifehacker",
-     "titulo": "I Tried Strava's New Chatbot, and I’m Pleasantly Surprised",
-     "url": "https://lifehacker.com/health/i-tried-stravas-new-chatbot?utm_medium=RSS",
+     "medio": "It's FOSS",
+     "titulo": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
+     "url": "https://itsfoss.com/news/document-foundation-statutes-update/",
      "nivel": "B",
-     "resumen": "My expectations were low, but at least they were exceeded!"
+     "resumen": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears. Two of its own board members voted against the change."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "I Tried Strava's New Chatbot, and I’m Pleasantly Surprised",
-   "resumen": "My expectations were low, but at least they were exceeded!",
-   "con_modelo": false
+   "titulo_es": "LibreOffice reitera que el software continuará siendo de código abierto",
+   "resumen": "The Document Foundation ha confirmado que la suite LibreOffice mantendrá su licencia abierta. El comunicado desmiente los rumores surgidos tras cambios en la redacción sobre la gratuidad del producto.",
+   "con_modelo": true
+  },
+  {
+   "id": "radar12",
+   "seccion": "radar",
+   "titulo": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+   "url": "https://itsfoss.com/news/own-your-phone-initiative/",
+   "medio": "It's FOSS",
+   "nivel": "B",
+   "img": "https://itsfoss.com/content/images/2026/12/own-your-phone-banner.png",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "It's FOSS",
+     "titulo": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+     "url": "https://itsfoss.com/news/own-your-phone-initiative/",
+     "nivel": "B",
+     "resumen": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "KDE apoya la iniciativa europea para exigir el desbloqueo de bootloaders",
+   "resumen": "La comunidad KDE se ha adherido al movimiento 'Own Your Phone' en la Unión Europea. La propuesta busca regular el derecho a desbloquear los gestores de arranque en dispositivos móviles.",
+   "con_modelo": true
   }
  ]
 }

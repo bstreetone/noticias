@@ -363,7 +363,7 @@ def main():
     def llamar(secs):
         return gemini([c for c in cands if c["seccion"] in secs], {k: cfg["cupos"][k] for k in secs}, cfg["perfil"], extra_buenas if secs[0] in BUENAS else "")
     res = {}
-    with cf.ThreadPoolExecutor(3) as ex:
+    with cf.ThreadPoolExecutor(2) as ex:  # buenas va detrás: tres a la vez saturan Gemini
         for parte in ex.map(llamar, partes):
             res.update(parte)
     elegidas = []
