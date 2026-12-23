@@ -25,6 +25,12 @@ STOP = set("""el la los las un una unos unas de del al y o u en con por para que
 a e ni no sí si como más pero sobre entre tras ante hasta desde este esta estos estas ese esa the of to in on for and a an is are
 was were be by at as with from that this it its after over new says say will""".split())
 
+# pestaña «Buenas noticias»: una sección en la página, tres bloques por dentro
+BUENAS = {"bmundo": "Mundo", "bespana": "España", "bcanarias": "Canarias"}
+# preselección de titulares positivos en los medios que ya se recogen (Gemini filtra después)
+BUENA = re.compile(r"r[eé]cord|logra|consigue|pionero|recupera|salva|avance|mejora|descubr|premia|galardon|inaugura|solidari|"
+                   r"por primera vez|curaci|esperanza|reduce|baja el paro", re.I)
+
 
 def get(url, timeout=20, cab=None):
     req = urllib.request.Request(url, headers={**UA, **(cab or {})})
@@ -96,7 +102,7 @@ def parsear(xml, f):
         if len(titulo) >= 20 and enlace:  # descarta títulos vacíos o de portada
             pts = re.search(r"Points:\s*(\d+)", desc)
             out.append({"titulo": titulo, "url": enlace.strip(), "extracto": desc[:600], "fecha": d,
-                        "img": img, "fuente": f["id"], "medio": f["n"], "nivel": f["nivel"],
+                        "img": img, "fuente": f["id"], "medio": (f.get("medio_gn") and limpio(texto(it, "source"))) or f["n"], "nivel": f["nivel"],
                         "seccion": f["s"], "verif": bool(f.get("verif")),
                         "puntos": int(pts.group(1)) if pts else 0})
     return out
@@ -116,7 +122,7 @@ def bajar(f):
         items = parsear(get(url_fuente(f)), f)
     except Exception as e:
         return f, [], str(e)[:60]
-    edad = {"motion": 240, "curiosa": 240, "radar": 120}.get(f["s"], MAX_EDAD_H)  # estas secciones publican menos
+    edad = {"motion": 240, "curiosa": 240, "radar": 120, "bmundo": 96, "bespana": 240}.get(f["s"], MAX_EDAD_H)  # estas secciones publican menos
     items = [i for i in items if not i["fecha"] or AHORA - i["fecha"] < timedelta(hours=edad)]
     items.sort(key=lambda i: i["fecha"] or AHORA, reverse=True)
     return f, items[: f.get("max", 25)], None
@@ -247,13 +253,15 @@ FAMOSOS = re.compile(r"alfombra roja|famos[oa]|celebrity|premiere|estreno|pel[i�
 
 def descartada(it):
     t = it["titulo"] + " " + it["url"]
+    if it["titulo"].startswith("Good News in History"):
+        return True
     if DEPORTE.search(t) or re.search(r"/(deportes|sport|futbol|football)/", it["url"]):
         return True
-    return it["seccion"] in ("mundo", "espana", "canarias") and bool(FAMOSOS.search(it["titulo"]))
+    return it["seccion"] in ("mundo", "espana", "canarias", "bespana", "bcanarias") and bool(FAMOSOS.search(it["titulo"]))
 
 
 # ---------- selección y resumen con Gemini (capa gratuita) ----------
-def gemini(cands, cupos, perfil):
+def gemini(cands, cupos, perfil, extra=""):
     """Una sola llamada: elige las noticias que encajan con el perfil y las resume. Devuelve {id: {titulo, resumen}} en orden."""
     clave = os.environ.get("GEMINI_API_KEY")
     if not clave or not cands:
@@ -270,7 +278,7 @@ def gemini(cands, cupos, perfil):
         "Ucrania/Rusia, Oriente Medio, EE. UU./China/UE, Gobierno-Congreso-partidos y economía; no repitas el mismo hecho dos veces. "
         "Para cada elegida devuelve {\"id\":..,\"titulo\":..,\"resumen\":..,\"alarma\":0-3}: título en español claro (traduce si hace falta, "
         "máx. 100 caracteres, directo, sin sensacionalismo) y resumen de 2-3 frases con solo hechos del texto dado, sin adjetivos "
-        "ni opinión, sin inventar. \"alarma\" (solo en ia, mundo, espana y canarias; 0 en el resto) mide la gravedad para la gente: 0 = normal, 1 = relevante, 2 = grave (decisión oficial importante, conflicto, crisis, daños), 3 = muy grave (muertes, ataque, emergencia, riesgo inmediato); no la subas por dramatismo del titular. Responde SOLO con un array JSON.\n\nCUPOS: " + json.dumps(cupos) +
+        "ni opinión, sin inventar. \"alarma\" (solo en ia, mundo, espana y canarias; 0 en el resto) mide la gravedad para la gente: 0 = normal, 1 = relevante, 2 = grave (decisión oficial importante, conflicto, crisis, daños), 3 = muy grave (muertes, ataque, emergencia, riesgo inmediato); no la subas por dramatismo del titular. Responde SOLO con un array JSON." + extra + "\n\nCUPOS: " + json.dumps(cupos) +
         "\n\nCANDIDATAS: " + json.dumps(cands, ensure_ascii=False))
     cuerpo = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                          "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
@@ -315,6 +323,9 @@ def main():
     todos += github_radar(TEMAS_RECURSOS, "curiosa")
     print("Fuentes:", estado)
 
+    todos += [{**i, "seccion": "b" + i["seccion"]} for i in todos
+              if i["seccion"] in ("espana", "canarias") and not i["verif"] and BUENA.search(i["titulo"])]
+
     verifs = [i for i in todos if i["verif"]]
     for v in verifs:
         v["_tk"] = tokens(v["titulo"])
@@ -329,11 +340,11 @@ def main():
         pun = sorted(((puntuar(g), g) for g in grupos), key=lambda x: -x[0][0])
         lista, usados = [], {}
         for (p, mejor), g in pun:
-            if usados.get(mejor["fuente"], 0) >= (4 if sec in ("mundo", "espana") else 3):
+            if usados.get(mejor["fuente"], 0) >= (8 if sec in BUENAS else 4 if sec in ("mundo", "espana") else 3):
                 continue
             usados[mejor["fuente"]] = usados.get(mejor["fuente"], 0) + 1
             lista.append((mejor, g))
-            if len(lista) >= max(10, cfg["cupos"][sec] * (3 if sec in ("mundo", "espana") else 2)):  # el doble del cupo para que Gemini tenga de dónde elegir
+            if len(lista) >= (20 if sec in BUENAS else max(10, cfg["cupos"][sec] * (3 if sec in ("mundo", "espana") else 2))):  # el doble del cupo para que Gemini tenga de dónde elegir
                 break
         for k, (mejor, g) in enumerate(lista):
             cid = f"{sec}{k}"
@@ -342,19 +353,29 @@ def main():
                           "medios": len({i["fuente"] for i in g["items"]})})
 
     print("Candidatas por sección:", {s: sum(1 for c in cands if c["seccion"] == s) for s in cfg["cupos"]})
-    # dos llamadas en paralelo (política y el resto): más rápidas y Gemini rellena mejor los cupos
-    partes = [("mundo", "espana"), ("ia", "canarias", "motion", "curiosa", "radar")]
+    # tres llamadas en paralelo (política, el resto y buenas noticias): más rápidas y Gemini rellena mejor los cupos
+    partes = [("mundo", "espana"), ("ia", "canarias", "motion", "curiosa", "radar"), tuple(BUENAS)]
+    extra_buenas = (" EXCEPCIÓN para las secciones bmundo, bespana y bcanarias (BUENAS NOTICIAS), que manda sobre lo anterior: "
+                    "elige SOLO hechos ya ocurridos que sean claramente buenos para la gente o el planeta (ciencia, salud, medio "
+                    "ambiente, derechos, economía, cultura, solidaridad). Fuera promesas, anuncios políticos, publicidad, premios de "
+                    "empresa, loterías, sucesos y malas noticias con un lado amable. bespana: solo de España; bcanarias: solo de "
+                    "Canarias. No hace falta llenar el cupo: es mejor dejar huecos que colar algo dudoso.")
     def llamar(secs):
-        return gemini([c for c in cands if c["seccion"] in secs], {k: cfg["cupos"][k] for k in secs}, cfg["perfil"])
+        return gemini([c for c in cands if c["seccion"] in secs], {k: cfg["cupos"][k] for k in secs}, cfg["perfil"], extra_buenas if secs[0] in BUENAS else "")
     res = {}
-    with cf.ThreadPoolExecutor(2) as ex:
+    with cf.ThreadPoolExecutor(3) as ex:
         for parte in ex.map(llamar, partes):
             res.update(parte)
     elegidas = []
     for sec, cupo in cfg["cupos"].items():
         ids = [c["id"] for c in cands if c["seccion"] == sec]
         # si la llamada de Gemini de esta sección falló, van las mejores sin resumir (nunca sección vacía)
-        orden = [i for i in res if i in ids][:cupo] or ids[:cupo]
+        orden = [i for i in res if i in ids][:cupo]
+        if sec in BUENAS:  # sin Gemini solo pasan las fuentes especializadas; si respondió, un bloque vacío se respeta
+            if not any(k.startswith(tuple(BUENAS)) for k in res):
+                orden = [i for i in ids if grupos_sec[i][0]["fuente"].startswith("bn_")][:cupo]
+        else:
+            orden = orden or ids[:cupo]
         for n, cid in enumerate(orden):
             mejor, g = grupos_sec[cid]
             versiones, vistos = [], set()
@@ -369,7 +390,7 @@ def main():
             elegidas.append({"id": cid, "seccion": sec, "titulo": mejor["titulo"], "url": mejor["url"],
                              "medio": mejor["medio"], "nivel": mejor["nivel"], "img": mejor["img"],
                              "fiab": valorar(g, verifs), "alarma": 0,
-                             "versiones": versiones, "destacada": n == 0,
+                             "versiones": versiones, "destacada": n == 0 and sec not in ("bespana", "bcanarias"),
                              "denso": n >= 3 and sec in ("ia", "mundo", "espana", "canarias"),
                              "titulo_es": (r or {}).get("titulo") or mejor["titulo"],
                              "resumen": (r or {}).get("resumen") or (ext[:260] + ("…" if len(ext) > 260 else "")),
@@ -408,7 +429,7 @@ ETQ_FIAB = {"confirmada": "Confirmada", "una sola fuente": "Una sola fuente", "r
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
 COLOR = {"ia": "#d7f23a", "mundo": "#ff6a3d", "espana": "#ffd23f", "canarias": "#57d6c8", "motion": "#c6a8ff",
-         "curiosa": "#8ec5ff", "radar": "#ff9ec7"}
+         "curiosa": "#8ec5ff", "radar": "#ff9ec7", "buenas": "#8fe388"}
 SIGLA = {"ia": "IA", "mundo": "MUNDO", "espana": "ESPAÑA", "canarias": "CANARIAS", "motion": "MOTION", "radar": "RADAR"}
 
 
@@ -451,18 +472,22 @@ def pagina(datos, cfg):
     palabras = sum(len((e["titulo_es"] + " " + e["resumen"]).split()) for e in datos["noticias"])
     secs, num = "", 0
     for sec, nombre in cfg["secciones"].items():
-        es = [e for e in datos["noticias"] if e["seccion"] == sec]
+        bloques = tuple(BUENAS) if sec == "buenas" else (sec,)
+        es = [e for b in bloques for e in datos["noticias"] if e["seccion"] == b]
         if not es:
             continue
-        cards = ""
+        cards, bloque = "", ""
         for e in es:
             num += 1
+            if sec == "buenas" and e["seccion"] != bloque:
+                bloque = e["seccion"]
+                cards += f'<h4 class="sub">{BUENAS[bloque]}</h4>'
             cards += tarjeta(e, num)
         secs += (f'<section id="{sec}" data-sec="{sec}"><header class="sh"><h2>{html.escape(nombre)}</h2>'
                  f'<span class="cnt">{len(es):02d}</span></header><div class="rejilla">{cards}</div></section>')
     filtros = '<button class="tab on" data-f="todas">Todas</button>' + "".join(
         f'<button class="tab" data-f="{s}" style="--c:{COLOR[s]}">{n}</button>' for s, n in cfg["secciones"].items()
-        if any(e["seccion"] == s for e in datos["noticias"]))
+        if any(e["seccion"] == s or (s == "buenas" and e["seccion"] in BUENAS) for e in datos["noticias"]))
     caidas = [k for k, v in datos["estado_fuentes"].items() if not isinstance(v, int) or v == 0]
     nota = f'<p class="nota">Fuentes sin respuesta hoy: {html.escape(", ".join(caidas))}.</p>' if caidas else ""
     d = {"{{DIA}}": f"{DIAS[g.weekday()]}", "{{FECHA}}": f"{g.day} {MESES[g.month-1]} {g.year}",
@@ -496,6 +521,7 @@ nav{position:sticky;top:0;z-index:9;background:var(--paper);display:flex;flex-wr
 .sh h2{margin:0;font:700 clamp(34px,5.5vw,72px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.035em;text-transform:uppercase}
 .cnt{font:400 12px "IBM Plex Mono",monospace;color:var(--mu)}
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:0 56px}
+.sub{grid-column:1/-1;margin:34px 0 12px;font:500 13px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--mu)}
 .card{border-top:1px solid var(--ink);padding:26px 0 38px;display:grid;grid-template-columns:1fr 148px;gap:0 26px;align-content:start}
 .card.sinfoto{grid-template-columns:1fr}
 .card.hero{grid-column:1/-1;grid-template-columns:1.2fr 1fr;gap:0 48px;padding:34px 0 56px}

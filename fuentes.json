@@ -1,5 +1,8 @@
 {
  "cupos": {
+  "bmundo": 4,
+  "bespana": 3,
+  "bcanarias": 3,
   "ia": 6,
   "mundo": 12,
   "espana": 12,
@@ -9,6 +12,7 @@
   "radar": 8
  },
  "secciones": {
+  "buenas": "Buenas noticias",
   "ia": "IA y tecnología",
   "mundo": "Mundo",
   "espana": "España",
@@ -18,6 +22,17 @@
   "radar": "Radar gratis"
  },
  "fuentes": [
+  {"id": "bn_ggg", "n": "Good Good Good", "nivel": "B", "s": "bmundo", "u": "https://www.goodgoodgood.co/articles/rss.xml"},
+  {"id": "bn_gnn", "n": "Good News Network", "nivel": "B", "s": "bmundo", "u": "https://www.goodnewsnetwork.org/feed/"},
+  {"id": "bn_optimist", "n": "Optimist Daily", "nivel": "B", "s": "bmundo", "u": "https://www.optimistdaily.com/feed/"},
+  {"id": "bn_rtbc", "n": "Reasons to be Cheerful", "nivel": "B", "s": "bmundo", "u": "https://reasonstobecheerful.world/feed/"},
+  {"id": "bn_ftn", "n": "Fix The News", "nivel": "B", "s": "bmundo", "u": "https://fixthenews.com/feed"},
+  {"id": "bn_squirrel", "n": "Squirrel News", "nivel": "B", "s": "bmundo", "u": "https://squirrel-news.net/feed/"},
+  {"id": "bn_eco", "n": "Ecoinventos", "nivel": "B", "s": "bmundo", "u": "https://www.ecoinventos.com/feed/"},
+  {"id": "bn_positivas", "n": "Noticias Positivas", "nivel": "B", "s": "bmundo", "u": "https://noticiaspositivas.org/feed/"},
+  {"id": "bn_cuentame", "n": "Cuéntame algo bueno", "nivel": "B", "s": "bespana", "u": "https://cuentamealgobueno.com/feed/"},
+  {"id": "gn_bespana", "n": "Google News", "nivel": "B", "s": "bespana", "q": "España (récord OR logra OR pionero OR recupera) -lotería", "medio_gn": true, "max": 40},
+  {"id": "gn_bcanarias", "n": "Google News", "nivel": "B", "s": "bcanarias", "q": "Canarias (récord OR logra OR pionero OR recupera) -lotería", "medio_gn": true, "max": 40},
   {
    "id": "elpais",
    "n": "El País",
