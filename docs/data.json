@@ -1,28 +1,28 @@
 {
- "generado": "2027-01-01T08:28:38.447860+00:00",
+ "generado": "2027-01-02T07:47:36.318490+00:00",
  "estado_fuentes": {
-  "Good Good Good": 5,
-  "Good News Network": 22,
+  "Good Good Good": 4,
+  "Good News Network": 21,
   "Optimist Daily": 10,
   "Reasons to be Cheerful": 1,
   "Fix The News": 0,
-  "Squirrel News": 2,
+  "Squirrel News": 1,
   "Ecoinventos": 10,
   "Noticias Positivas": 0,
   "Cuéntame algo bueno": 2,
   "Google News": 40,
   "El País": 25,
-  "El Mundo": 24,
-  "ABC": 25,
+  "El Mundo": 21,
+  "ABC": 24,
   "elDiario.es": 25,
   "EFE": 25,
   "RTVE": 25,
-  "Maldita.es": 25,
-  "Newtral": 10,
+  "Maldita.es": 17,
+  "Newtral": 2,
   "BBC": 25,
   "The Guardian": 25,
   "Al Jazeera": 25,
-  "DW": 25,
+  "DW": 24,
   "NYT": 25,
   "AP": 25,
   "Reuters": 25,
@@ -32,26 +32,26 @@
   "OpenAI": 0,
   "Anthropic": 0,
   "Google AI": 0,
-  "Simon Willison": 1,
-  "Ars Technica": 6,
-  "Hacker News": 8,
+  "Simon Willison": 2,
+  "Ars Technica": 8,
+  "Hacker News": 14,
   "Motionographer": 1,
-  "Colossal": 6,
+  "Colossal": 3,
   "Creative Applications": 0,
   "Art of the Title": 0,
-  "Show HN": 7,
+  "Show HN": 9,
   "Hackaday": 7,
   "Cool Tools": 9,
   "Booooooom": 4,
   "Creative Boom": 0,
-  "Codrops": 6,
+  "Codrops": 5,
   "80 Level": 10,
-  "CG Channel": 0,
+  "CG Channel": 10,
   "fxguide": 0,
-  "Abduzeedo": 0,
-  "Awwwards": 1,
+  "Abduzeedo": 15,
+  "Awwwards": "FALLA <urlopen error [Errno 101] Network is unreachable>",
   "Creative Bloq": 25,
-  "Product Hunt": 10,
+  "Product Hunt": 9,
   "gHacks": 25,
   "It's FOSS": 6,
   "Lifehacker": 15,
@@ -59,43 +59,43 @@
   "Wired": 15,
   "Canarias Ahora": 15,
   "Diario de Avisos": 20,
-  "Google News · Canarias migración": 17,
+  "Google News · Canarias migración": 11,
   "Google News · Canarias política": 25,
   "Google News · Canarias actualidad": 25,
   "Google News · inmigración": 25,
   "Google News · política": 25,
-  "SuperRare": 7,
+  "SuperRare": 8,
   "France 24": 24,
   "Politico Europe": "FALLA HTTP Error 403: Forbidden",
   "Euronews": 25,
-  "Foreign Policy": 12,
-  "El País Internacional": 18,
+  "Foreign Policy": 7,
+  "El País Internacional": 15,
   "Ucrania y Rusia": 25,
   "Oriente Medio": 25,
   "EE. UU. y China": 25,
-  "Unión Europea": 7,
-  "El Confidencial": 12,
+  "Unión Europea": 9,
+  "El Confidencial": 10,
   "20minutos": 25,
   "La Vanguardia": 25,
   "Europa Press": 10,
-  "Cinco Días": 25,
+  "Cinco Días": 20,
   "Gobierno y Congreso": 25,
-  "Economía España": 25,
+  "Economía España": 16,
   "Blender Nation": 10,
   "Adafruit": 25,
   "XDA": 10,
   "How-To Geek": 10,
   "Toolfarm": "FALLA HTTP Error 403: Forbidden",
-  "La Vanguardia Política": 15,
-  "Europa Press Nacional": 9,
-  "Canarias cayucos y Salvamento": 12,
-  "Gobierno de Canarias": 13,
-  "Canarias vivienda y turismo": 3,
-  "Canarias avisos": 5
+  "La Vanguardia Política": 13,
+  "Europa Press Nacional": 10,
+  "Canarias cayucos y Salvamento": 16,
+  "Gobierno de Canarias": 8,
+  "Canarias vivienda y turismo": 1,
+  "Canarias avisos": 7
  },
  "noticias": [
   {
-   "id": "bmundo3",
+   "id": "bmundo14",
    "seccion": "bmundo",
    "titulo": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
    "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
@@ -116,36 +116,36 @@
    "destacada": true,
    "denso": false,
    "titulo_es": "Los árboles absorben hoy un 25% más de carbono que hace un siglo",
-   "resumen": "Un análisis que abarca cien años revela que diversas especies arbóreas mundiales han aumentado su eficiencia fotosintética desde 1901. La investigación midió la capacidad de las hojas para capturar dióxido de carbono y constató una mayor absorción a nivel global.",
+   "resumen": "Un análisis histórico de cien años constata que las especies arbóreas mundiales han mejorado su eficiencia en la fotosíntesis desde 1901. La medición de hojas y tejidos confirma un aumento notable en la captación de dióxido de carbono respecto al siglo pasado.",
    "con_modelo": true
   },
   {
-   "id": "bmundo1",
+   "id": "bmundo0",
    "seccion": "bmundo",
-   "titulo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
-   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "titulo": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
    "medio": "Good News Network",
    "nivel": "B",
-   "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+   "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "Good News Network",
-     "titulo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
-     "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+     "titulo": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+     "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
      "nivel": "B",
-     "resumen": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it "
+     "resumen": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year. The young cats were spotted by trail cameras in the Forest of Selwood"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Propietarios en Sudáfrica ceden tierras para crear nuevas áreas protegidas",
-   "resumen": "Propietarios privados han comprometido voluntariamente sus terrenos para conformar una red de reservas naturales en el reino floral sudafricano. La medida busca preservar un ecosistema donde el 70% de sus casi 9.500 especies vegetales son endémicas.",
+   "titulo_es": "El gato montés vuelve a reproducirse en Inglaterra un siglo después",
+   "resumen": "Varios ejemplares de gato montés europeo han criado en libertad en los bosques de Somerset por primera vez en más de cien años. El nacimiento de las camadas se produce tras la liberación de 36 animales en la zona durante el año pasado.",
    "con_modelo": true
   },
   {
-   "id": "bmundo12",
+   "id": "bmundo19",
    "seccion": "bmundo",
    "titulo": "Period tax scrapped in Pakistan: what the ruling means for women",
    "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
@@ -165,62 +165,62 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Pakistán elimina los impuestos a los productos de higiene femenina",
-   "resumen": "Una resolución oficial ha suprimido las tasas aplicadas a los productos menstruales en Pakistán. La medida responde a una prolongada demanda para garantizar derechos básicos de salud e higiene a las mujeres.",
+   "titulo_es": "Pakistán suprime los impuestos a los productos de higiene menstrual",
+   "resumen": "Una resolución oficial eliminó la carga impositiva aplicada a los productos menstruales en Pakistán. La medida responde a reclamos de organizaciones civiles para garantizar el acceso básico a estos artículos esenciales.",
    "con_modelo": true
   },
   {
-   "id": "bmundo11",
+   "id": "bmundo13",
    "seccion": "bmundo",
-   "titulo": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
-   "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
-   "medio": "Optimist Daily",
+   "titulo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+   "medio": "Good News Network",
    "nivel": "B",
-   "img": "https://www.optimistdaily.com/wp-content/uploads/12-4.png",
+   "img": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Optimist Daily",
-     "titulo": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
-     "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+     "medio": "Good News Network",
+     "titulo": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+     "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
      "nivel": "B",
-     "resumen": "BY THE OPTIMIST DAILY EDITORIAL TEAM Around the world, 2026 was a year when people pushed hard for change and, in many places, got it. Voters turned out in force and reshaped political maps, including in the United States, where the midterms produced one of th"
+     "resumen": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth. Scientists call it "
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Escocia obliga a instalar cajas nido para vencejos en todas las viviendas nuevas",
-   "resumen": "Escocia se ha convertido en la primera nación del Reino Unido en legislar el uso de ladrillos nido integrados en edificios residenciales de obra nueva. La normativa busca frenar la pérdida de hábitats y proteger las poblaciones de aves urbanas.",
+   "titulo_es": "Fincas privadas en Sudáfrica se unen a la conservación de su flora única",
+   "resumen": "Propietarios particulares han comprometido de manera voluntaria sus terrenos para crear una red de reservas protegidas en la región floral sudafricana. El enclave alberga unas 9.500 especies vegetales, de las cuales el 70% no existen en ningún otro lugar.",
    "con_modelo": true
   },
   {
-   "id": "bespana13",
+   "id": "bespana10",
    "seccion": "bespana",
-   "titulo": "Bellvitge logra operar en 2026 tumores de páncreas \"inoperables\" con una técnica pionera en España",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMy1uRmh4QnVGXzMxMnFzQTJZM3NwaC0zTEZuUmZVVlRLUURnb0RVbmw1bW43N1dqZE5IZ0pKdkZkdGhvc0xTNmw0ZWh4V05DUWprQmJFcnQ1X3JKZ1NGb2tnb2swcVlHeUJIc0t4eGFSQ1pGS3g0VFdKQVJxNzlMbkljTF9YQTB5VGZMVWlhdF9RU2tLMEhvMDlzNnJPSm5jU0xPSkJCckRTQWRERDdEWEl3b0J0YVlZQTNTaFFjZFZ4SHllekI0UEdHZjhJTkNmelBHcWFsQjlUeldqcFFKNW9R?oc=5",
-   "medio": "VilaPress",
+   "titulo": "Calidad del aire Madrid 2026: la contaminación baja un 37% y marca récord histórico",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmpURjVtemxPQ1VueXJCUHpwanZGMGJoWjBVSHpjY0RGOWFiNElyX0tINTZpVnI1a3RjTlFJaU5fbXk4T0xzRUkyN2RVWldaeTNmVWx1ZVpONmpIYkZ2bGF6UEJUMmhya2dHdjJnTkNXbFpudmh2TllmcE9HQy02UQ?oc=5",
+   "medio": "MONCLOA.COM",
    "nivel": "B",
    "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "VilaPress",
-     "titulo": "Bellvitge logra operar en 2026 tumores de páncreas \"inoperables\" con una técnica pionera en España",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMy1uRmh4QnVGXzMxMnFzQTJZM3NwaC0zTEZuUmZVVlRLUURnb0RVbmw1bW43N1dqZE5IZ0pKdkZkdGhvc0xTNmw0ZWh4V05DUWprQmJFcnQ1X3JKZ1NGb2tnb2swcVlHeUJIc0t4eGFSQ1pGS3g0VFdKQVJxNzlMbkljTF9YQTB5VGZMVWlhdF9RU2tLMEhvMDlzNnJPSm5jU0xPSkJCckRTQWRERDdEWEl3b0J0YVlZQTNTaFFjZFZ4SHllekI0UEdHZjhJTkNmelBHcWFsQjlUeldqcFFKNW9R?oc=5",
+     "medio": "MONCLOA.COM",
+     "titulo": "Calidad del aire Madrid 2026: la contaminación baja un 37% y marca récord histórico",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmpURjVtemxPQ1VueXJCUHpwanZGMGJoWjBVSHpjY0RGOWFiNElyX0tINTZpVnI1a3RjTlFJaU5fbXk4T0xzRUkyN2RVWldaeTNmVWx1ZVpONmpIYkZ2bGF6UEJUMmhya2dHdjJnTkNXbFpudmh2TllmcE9HQy02UQ?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "El hospital de Bellvitge interviene con éxito tumores de páncreas antes inoperables",
-   "resumen": "El centro sanitario ha logrado extirpar quirúrgicamente tumores pancreáticos complejos mediante la aplicación de una técnica pionera en España. El procedimiento ha permitido tratar casos que hasta ahora no contaban con opción operatoria.",
+   "titulo_es": "La contaminación en Madrid baja un 37% y marca su mínimo histórico",
+   "resumen": "Los registros de calidad del aire en la capital española reflejan un descenso interanual del 37% en los niveles de polución durante 2026. La cifra constituye el dato más bajo de contaminación medido en la ciudad desde que hay registros.",
    "con_modelo": true
   },
   {
-   "id": "bespana15",
+   "id": "bespana19",
    "seccion": "bespana",
    "titulo": "Forbes encumbra al Trineo de Viento como uno de los mayores logros científicos de 2026",
    "url": "https://www.cuentamealgobueno.com/2026/12/forbes-encumbra-al-trineo-de-viento-como-uno-de-los-mayores-logros-cientificos-de-2026/",
@@ -240,137 +240,144 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Forbes reconoce el Trineo de Viento español entre los grandes logros de 2026",
-   "resumen": "La publicación ha seleccionado el vehículo polar diseñado por Ramón Larramendi como uno de los hitos científicos y de exploración más importantes del año. El proyecto permite realizar investigaciones científicas en las zonas polares con cero emisiones aprovechando la energía eólica.",
+   "titulo_es": "Forbes incluye al Trineo de Viento español entre los grandes hitos de 2026",
+   "resumen": "La publicación incluyó el vehículo eco-diseñado por el explorador Ramón Larramendi en su balance de los avances científicos más destacados del año. La expedición española comparte reconocimiento con misiones espaciales como el programa Artemis II.",
    "con_modelo": true
   },
   {
-   "id": "bespana3",
+   "id": "bespana14",
    "seccion": "bespana",
-   "titulo": "España cierra 2026 con récord de 5.033M€ en startups",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPci1yUWNuaEZZQWVTb2JCbjB3cFp0blNNd2xsSmd5Rmlpd0p3QkFXc3pmMFdOZWFBZkdoMGtDMlZoTTBBX1VpV1FZSEhLVk9Wb2syN19HU2MyeG1OQm54dTF4RUI5UkRPZEtCQ01lSjFzeVcycG1qcG9PcnJxaHFDYnlqcGN1RDNLMGZn?oc=5",
-   "medio": "El Ecosistema Startup",
+   "titulo": "El Camino de Santiago batió récord con más de medio millón de peregrinos en 2026 #1Ene",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRU1TN2lXZlZCYnF0Q1l6Ni1iSlozVDZHZ1NiLUNDZGt6WUlCeHVuR3daTHhvOW5lS1FfWm9fSGVUeE8wb0FvM0hDZVdTa0ZVV1EtX2JhdGs3N2JKQy1jR21FbTVwbWlZLWh4dWxndUZFakIzZDRDUHVYSTVfYXpRcjdiSjBBQnhSYUJZSVJmd0dWTWlLMTczVWN4eXVQeURjczJVLXZpV1VYWG5sT0kxbnZEa2EwdnBNZG43MWw3OVY?oc=5",
+   "medio": "El Impulso",
    "nivel": "B",
    "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "El Ecosistema Startup",
-     "titulo": "España cierra 2026 con récord de 5.033M€ en startups",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPci1yUWNuaEZZQWVTb2JCbjB3cFp0blNNd2xsSmd5Rmlpd0p3QkFXc3pmMFdOZWFBZkdoMGtDMlZoTTBBX1VpV1FZSEhLVk9Wb2syN19HU2MyeG1OQm54dTF4RUI5UkRPZEtCQ01lSjFzeVcycG1qcG9PcnJxaHFDYnlqcGN1RDNLMGZn?oc=5",
+     "medio": "El Impulso",
+     "titulo": "El Camino de Santiago batió récord con más de medio millón de peregrinos en 2026 #1Ene",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRU1TN2lXZlZCYnF0Q1l6Ni1iSlozVDZHZ1NiLUNDZGt6WUlCeHVuR3daTHhvOW5lS1FfWm9fSGVUeE8wb0FvM0hDZVdTa0ZVV1EtX2JhdGs3N2JKQy1jR21FbTVwbWlZLWh4dWxndUZFakIzZDRDUHVYSTVfYXpRcjdiSjBBQnhSYUJZSVJmd0dWTWlLMTczVWN4eXVQeURjczJVLXZpV1VYWG5sT0kxbnZEa2EwdnBNZG43MWw3OVY?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "España alcanza un nuevo récord de 5.033 millones de euros de inversión en 'startups'",
-   "resumen": "El ecosistema emprendedor español completó el ejercicio superando por primera vez la barrera de los 5.000 millones de euros en financiación captada. La cifra marca el máximo histórico registrado hasta la fecha para las empresas emergentes del país.",
+   "titulo_es": "El Camino de Santiago supera por primera vez el medio millón de peregrinos",
+   "resumen": "La ruta jacobea completó 2026 con un récord histórico de afluencia al sobrepasar los 500.000 participantes registrados. La cifra consolida la recuperación y crecimiento continuado de caminantes a lo largo del último ejercicio.",
    "con_modelo": true
   },
   {
-   "id": "bcanarias13",
+   "id": "bcanarias11",
    "seccion": "bcanarias",
-   "titulo": "Las Raíces vuelve a vivir una jornada de solidaridad con la donación de ropa de abrigo a las personas migrantes",
-   "url": "https://www.eldiario.es/canariasahora/migraciones/raices-vuelve-vivir-jornada-solidaridad-donacion-ropa-abrigo-personas-migrantes_1_13768612.html",
-   "medio": "Canarias Ahora",
+   "titulo": "La Palma bate récord: 220 cruceros y 13 barcos nuevos en su puerto",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DV0sxZEFTYkhFSWtuN3pUTWEyU2N5R3AtamxSZVdJVXZybzZFNmVzVmtTaXZHbkh4dHdiMDVIZVR3bDVjNWJBX09zUG1LU0NiYzhGUnh2OHBQLVRlRFBrbGxOcTRpTDdza29hRFlSeHVicmc3ajlHSw?oc=5",
+   "medio": "estenerife.com",
    "nivel": "B",
-   "img": "https://static.eldiario.es/clip/3c35b4bb-aa9c-4941-8c0f-a91dd07d496c_16-9-discover-aspect-ratio_default_0_x1053y249.jpg",
+   "img": "",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Canarias Ahora",
-     "titulo": "Las Raíces vuelve a vivir una jornada de solidaridad con la donación de ropa de abrigo a las personas migrantes",
-     "url": "https://www.eldiario.es/canariasahora/migraciones/raices-vuelve-vivir-jornada-solidaridad-donacion-ropa-abrigo-personas-migrantes_1_13768612.html",
+     "medio": "estenerife.com",
+     "titulo": "La Palma bate récord: 220 cruceros y 13 barcos nuevos en su puerto",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DV0sxZEFTYkhFSWtuN3pUTWEyU2N5R3AtamxSZVdJVXZybzZFNmVzVmtTaXZHbkh4dHdiMDVIZVR3bDVjNWJBX09zUG1LU0NiYzhGUnh2OHBQLVRlRFBrbGxOcTRpTDdza29hRFlSeHVicmc3ajlHSw?oc=5",
      "nivel": "B",
-     "resumen": "El campamento, ubicado en el municipio tinerfeño de La Laguna, ha adquirido este jueves un carácter especial con la participación de la ONG Hay Raíces, y también de particulares, quienes intentan visitar de manera regular los exteriores de la que es la mayor i"
+     "resumen": ""
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Vecinos y ONG entregan ropa de abrigo en el campamento de Las Raíces en Tenerife",
-   "resumen": "La ONG Hay Raíces y ciudadanos particulares organizaron una jornada solidaria para donar prendas de invierno a las personas acogidas en el centro de La Laguna. La iniciativa buscó atender de forma inmediata las necesidades de protección frente al frío en las instalaciones.",
-   "con_modelo": true
-  },
-  {
-   "id": "ia0",
-   "seccion": "ia",
-   "titulo": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "https://opengraph.githubassets.com/a2a6bf215ffc108ce53f4a77eb7850a2c9e383d801f42a6f919946961a91bad4/DavidBellamy/claude-sift-beacon-evidence",
-   "fiab": "rumor",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Claude Sift Beacon Evidence",
-     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-     "nivel": "C",
-     "resumen": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and location data erroneously"
-    }
-   ],
-   "destacada": true,
-   "denso": false,
-   "titulo_es": "Claude Desktop envió títulos de chats a un rastreador externo sin cifrar",
-   "resumen": "Investigadores detectaron que la aplicación de escritorio de Claude transmitió títulos de conversaciones en texto plano a la firma de rastreo Sift mediante un subdominio camuflado. El hallazgo provocó críticas en la comunidad técnica respecto a la privacidad de los datos en herramientas de productividad con IA.",
-   "con_modelo": true
-  },
-  {
-   "id": "ia2",
-   "seccion": "ia",
-   "titulo": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "url": "https://news.ycombinator.com/item?id=51139671",
-   "medio": "Hacker News",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Hacker News",
-     "titulo": "Tell HN: Opus 5.5 is aggressively checking licenses",
-     "url": "https://news.ycombinator.com/item?id=51139671",
-     "nivel": "C",
-     "resumen": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still ha"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Claude Opus 5.5 bloquea el uso de código con restricciones de licencia geográfica",
-   "resumen": "Usuarios reportan que el modelo Opus 5.5 ha comenzado a verificar licencias de software de forma estricta, negándose a procesar proyectos con cláusulas territoriales específicas como las de Minimax h3. Este cambio impide la interacción con repositorios que excluyan su uso dentro de Estados Unidos.",
+   "titulo_es": "El puerto de La Palma cierra el año con un récord de 220 escalas de cruceros",
+   "resumen": "La Autoridad Portuaria contabilizó 220 escalas de buques turísticos a lo largo del año en la isla. La cifra incluye el atraque de trece barcos que recalaron por primera vez en las instalaciones palmeras.",
    "con_modelo": true
   },
   {
    "id": "ia11",
    "seccion": "ia",
-   "titulo": "2026’s biggest power play",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "titulo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
    "medio": "The Verge",
    "nivel": "B",
-   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
    "fiab": "una sola fuente",
-   "alarma": 1,
+   "alarma": 2,
    "versiones": [
     {
      "medio": "The Verge",
-     "titulo": "2026’s biggest power play",
-     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "titulo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
      "nivel": "B",
-     "resumen": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands "
+     "resumen": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent"
+    }
+   ],
+   "destacada": true,
+   "denso": false,
+   "titulo_es": "Anthropic envió por error títulos de chats y ubicaciones de usuarios a una firma externa",
+   "resumen": "Anthropic confirmó que transmitió involuntariamente títulos de conversaciones de Claude y datos de ubicación a la plataforma de prevención de fraude Sift durante más de dos años. La compañía detalló este envío de información en una actualización de seguridad.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia7",
+   "seccion": "ia",
+   "titulo": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "medio": "The Verge",
+   "nivel": "B",
+   "img": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+   "fiab": "una sola fuente",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "The Verge",
+     "titulo": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "nivel": "B",
+     "resumen": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Pl"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "El centro de datos de Meta en Luisiana triplica la demanda eléctrica de Nueva Orleans",
-   "resumen": "La infraestructura proyectada por Meta para entrenar modelos de IA requerirá el triple de la electricidad que consume anualmente toda la ciudad de Nueva Orleans. La compañía eléctrica local Entergy debe rediseñar el suministro ante el impacto energético de los macrocomplejos de computación.",
+   "titulo_es": "Plaud reporta una brecha de seguridad con posible acceso a grabaciones privadas y resúmenes",
+   "resumen": "El fabricante de dispositivos de grabación Plaud anunció un incidente de seguridad que pudo permitir el acceso de terceros a audios almacenados, transcripciones y resúmenes generados por inteligencia artificial. La empresa notificó a los usuarios sobre la posible exposición de sus datos.",
    "con_modelo": true
   },
   {
-   "id": "ia1",
+   "id": "ia2",
+   "seccion": "ia",
+   "titulo": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "medio": "Simon Willison",
+   "nivel": "B",
+   "img": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Simon Willison",
+     "titulo": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "nivel": "B",
+     "resumen": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying"
+    },
+    {
+     "medio": "Hacker News",
+     "titulo": "2026 in LLMs: The year of tools in a loop",
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "nivel": "C",
+     "resumen": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 198 # Comments: 90"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "El desarrollo de modelos de lenguaje consolida el uso de agentes autónomos y herramientas",
+   "resumen": "El ecosistema de modelos de lenguaje avanzó hacia la integración de agentes y cadenas de ejecución dentro de los entornos de desarrollo de software. Este esquema ha modificado los procesos de programación y consolidado nuevos modelos de negocio en las empresas del sector.",
+   "con_modelo": true
+  },
+  {
+   "id": "ia0",
    "seccion": "ia",
    "titulo": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
@@ -385,165 +392,119 @@
      "titulo": "River-1-Base: 2.66T-parameter open-weight model",
      "url": "https://river.ai/river-1-base",
      "nivel": "C",
-     "resumen": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 810 # Comments: 193"
+     "resumen": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 1107 # Comments: 267"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Presentan River-1-Base, un modelo de pesos abiertos de 2,66 billones de parámetros",
-   "resumen": "El laboratorio River AI ha publicado River-1-Base, un modelo masivo de lenguaje bajo esquema de pesos abiertos con 2,66 billones de parámetros. El lanzamiento ha generado un amplio debate técnico sobre los requisitos de cómputo necesarios para su ejecución local.",
+   "titulo_es": "Publican River-1-Base, un modelo de lenguaje de pesos abiertos con 2,66 billones de parámetros",
+   "resumen": "Se ha presentado públicamente River-1-Base, un modelo base con arquitectura de pesos abiertos compuesto por 2,66 billones de parámetros. El desarrollo está orientado a la comunidad investigadora y técnica de inteligencia artificial.",
    "con_modelo": true
   },
   {
-   "id": "ia6",
+   "id": "ia1",
    "seccion": "ia",
-   "titulo": "Grok 5 and River-1-Base",
-   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-   "medio": "Simon Willison",
-   "nivel": "B",
+   "titulo": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "medio": "Hacker News",
+   "nivel": "C",
    "img": "",
-   "fiab": "una sola fuente",
+   "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Simon Willison",
-     "titulo": "Grok 5 and River-1-Base",
-     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-     "nivel": "B",
-     "resumen": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just ann"
+     "medio": "Hacker News",
+     "titulo": "What if the bottleneck is software demand, not supply?",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "nivel": "C",
+     "resumen": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 571 # Comments: 500"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Lanzamiento simultáneo de los modelos Grok 5 y River-1-Base",
-   "resumen": "SpaceX Super Intelligence y River AI han publicado sus nuevos desarrollos de gran escala antes del cierre de año. Ambas propuestas amplían la oferta de arquitecturas masivas para entornos de trabajo avanzados.",
+   "titulo_es": "Debate sobre el impacto del avance de la IA en la oferta y demanda de software",
+   "resumen": "Un análisis técnico evalúa si el verdadero límite en la evolución del sector informático radica en la demanda efectiva de software por parte del mercado y no en la velocidad de generación asistida por modelos de lenguaje.",
    "con_modelo": true
   },
   {
-   "id": "ia9",
+   "id": "ia3",
    "seccion": "ia",
-   "titulo": "2026: a year in art on The Verge",
-   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-   "medio": "The Verge",
-   "nivel": "B",
+   "titulo": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "medio": "Hacker News",
+   "nivel": "C",
    "img": "",
-   "fiab": "una sola fuente",
+   "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "The Verge",
-     "titulo": "2026: a year in art on The Verge",
-     "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-     "nivel": "B",
-     "resumen": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story ab"
+     "medio": "Hacker News",
+     "titulo": "Ask HN: What career will you switch to when AI replaces developers?",
+     "url": "https://news.ycombinator.com/item?id=51146328",
+     "nivel": "C",
+     "resumen": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 520 # Comments: 1029"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Balance tecnológico de 2026: controversias por centros de datos y giros en IA",
-   "resumen": "El resumen anual de The Verge repasa el creciente rechazo ciudadano al impacto energético de los centros de datos y los continuos cambios en la industria de la inteligencia artificial. También aborda el rumbo del sector creativo frente a las nuevas herramientas generativas.",
+   "titulo_es": "Debate en la comunidad tecnológica sobre la reconversión laboral ante la automatización",
+   "resumen": "Programadores e ingenieros de software intercambian perspectivas sobre profesiones alternativas ante la acelerada automatización de tareas técnicas mediante herramientas de inteligencia artificial.",
    "con_modelo": true
   },
   {
    "id": "mundo1",
    "seccion": "mundo",
-   "titulo": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-   "medio": "AP",
-   "nivel": "A",
-   "img": "",
+   "titulo": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+   "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+   "medio": "France 24",
+   "nivel": "B",
+   "img": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
    "fiab": "confirmada",
-   "alarma": 2,
+   "alarma": 3,
    "versiones": [
     {
-     "medio": "BBC",
-     "titulo": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-    },
-    {
      "medio": "DW",
-     "titulo": "US: Trump signs bill banning Chinese cars until 2042",
-     "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+     "titulo": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+     "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
      "nivel": "A",
-     "resumen": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests."
+     "resumen": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran."
     },
     {
      "medio": "AP",
-     "titulo": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+     "titulo": "The US and Israel launch new joint strikes on Iran, Tehran fires missiles, and other Mideast news",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
      "nivel": "A",
      "resumen": ""
     },
     {
-     "medio": "France 24",
-     "titulo": "Trump signs bill banning Chinese car sales in US for 15 years",
-     "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
+     "medio": "Al Jazeera",
+     "titulo": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
      "nivel": "B",
-     "resumen": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing."
+     "resumen": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran."
+    },
+    {
+     "medio": "France 24",
+     "titulo": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+     "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+     "nivel": "B",
+     "resumen": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escala"
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "EE. UU. prohíbe los coches chinos durante al menos 15 años",
-   "resumen": "El presidente Donald Trump firmó una ley que veta la importación de vehículos chinos en el mercado estadounidense por un plazo de 15 años. La medida busca beneficiar y proteger a los fabricantes locales de automóviles.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo2",
-   "seccion": "mundo",
-   "titulo": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-   "medio": "NYT",
-   "nivel": "B",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-    },
-    {
-     "medio": "DW",
-     "titulo": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-     "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran."
-    },
-    {
-     "medio": "NYT",
-     "titulo": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-     "nivel": "B",
-     "resumen": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
-    },
-    {
-     "medio": "France 24",
-     "titulo": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
-     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
-     "nivel": "B",
-     "resumen": "Iran's top diplomat on Thursday warned Tehran was \"loaded and locked\" after reports that US President Donald Trump was considering a fresh wave of attacks against the country. Foreign Minister Abbas Araghchi said Iran, which fired thousands of drones and missi"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Irán se declara preparado para la guerra ante la opción de nuevos ataques de EE. UU.",
-   "resumen": "El ministro de Exteriores iraní, Abbas Araghchi, afirmó que su país está listo ante una eventual escalada bélica. Sus declaraciones responden a las informaciones sobre posibles acciones militares que baraja el presidente Donald Trump.",
+   "titulo_es": "EE. UU. e Israel atacan Irán a gran escala y Teherán responde con misiles",
+   "resumen": "Estados Unidos e Israel lanzaron una ola coordinada de bombardeos sobre varios puntos de Irán este viernes. El Gobierno iraní respondió con el lanzamiento de misiles hacia territorio israelí, lo que obligó al cierre del espacio aéreo en la región.",
    "con_modelo": true
   },
   {
    "id": "mundo16",
    "seccion": "mundo",
-   "titulo": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-   "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+   "titulo": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+   "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
    "medio": "France 24",
    "nivel": "B",
-   "img": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg",
+   "img": "https://s.france24.com/media/display/f186f84e-0628-11f2-8193-dda51d11c6f2/w:1024/p:16x9/AFP-20270101-E3TA8KG-v1-MidRes-UkraineRussiaConflictWarNewYear.jpg",
    "fiab": "confirmada",
    "alarma": 2,
    "versiones": [
@@ -556,133 +517,69 @@
     },
     {
      "medio": "France 24",
-     "titulo": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-     "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+     "titulo": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
      "nivel": "B",
-     "resumen": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding desp"
+     "resumen": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Rusia y Ucrania canjean 700 prisioneros en el primer día de la tregua de Año Nuevo",
-   "resumen": "Ambos países intercambiaron 350 prisioneros de guerra por bando al inicio de un alto el fuego de 48 horas. Se trata de uno de los mayores intercambios desde el inicio de la invasión, pese a acusaciones cruzadas de incumplimientos del cese el fuego.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo6",
-   "seccion": "mundo",
-   "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "medio": "BBC",
-   "nivel": "A",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-   "fiab": "confirmada",
-   "alarma": 2,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-    },
-    {
-     "medio": "The Guardian",
-     "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "nivel": "B",
-     "resumen": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reignitin"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Trump incrementa los aranceles a los automóviles procedentes de Canadá",
-   "resumen": "La administración estadounidense elevó los gravámenes a las importaciones del sector de automoción canadiense dentro de su disputa comercial. Especialistas advierten de que las tarifas amenazan con alterar el mercado automovilístico de Norteamérica.",
+   "titulo_es": "Rusia y Ucrania se acusan de romper el alto el fuego de Año Nuevo",
+   "resumen": "Ambos países denunciaron miles de violaciones de la tregua acordada para el inicio del año mediante ataques con proyectiles y drones. A pesar de los cruces de acusaciones, no se registraron bombardeos aéreos masivos durante las 48 horas del pacto.",
    "con_modelo": true
   },
   {
    "id": "mundo0",
    "seccion": "mundo",
-   "titulo": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "titulo": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "medio": "BBC",
    "nivel": "A",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
    "fiab": "confirmada",
    "alarma": 3,
    "versiones": [
     {
      "medio": "BBC",
-     "titulo": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
      "nivel": "A",
-     "resumen": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+     "resumen": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
-     "medio": "DW",
-     "titulo": "India news: Dozens dead after avalanche buries Kashmir village",
-     "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "medio": "AP",
+     "titulo": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
      "nivel": "A",
-     "resumen": "More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region."
+     "resumen": ""
     },
     {
-     "medio": "The Guardian",
-     "titulo": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-     "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "medio": "France 24",
+     "titulo": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
      "nivel": "B",
-     "resumen": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the hea"
+     "resumen": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn "
     },
     {
-     "medio": "NYT",
-     "titulo": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-     "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+     "medio": "Euronews",
+     "titulo": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
      "nivel": "B",
-     "resumen": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community."
+     "resumen": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account."
     }
    ],
    "destacada": false,
-   "denso": true,
-   "titulo_es": "Más de 30 muertos y decenas de desaparecidos por una avalancha en Cachemira",
-   "resumen": "Un alud de grandes dimensiones sepultó por completo una aldea remota en el valle de Gurez. Los equipos de rescate continúan las labores de búsqueda en la nieve mientras las autoridades prevén que la cifra de fallecidos aumente.",
+   "denso": false,
+   "titulo_es": "Ataques del ejército israelí dejan al menos 20 fallecidos en Gaza",
+   "resumen": "Nuevos bombardeos sobre la Franja de Gaza acabaron con la vida de una veintena de palestinos según fuentes sanitarias locales. Las ofensivas militares continúan registrándose casi a diario sobre el enclave.",
    "con_modelo": true
   },
   {
-   "id": "mundo17",
+   "id": "mundo3",
    "seccion": "mundo",
-   "titulo": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-   "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-   "medio": "NYT",
-   "nivel": "B",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-sudan-strike-tzbp/31int-sudan-strike-tzbp-mediumSquareAt3X.jpg",
-   "fiab": "confirmada",
-   "alarma": 3,
-   "versiones": [
-    {
-     "medio": "BBC",
-     "titulo": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "nivel": "A",
-     "resumen": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-    },
-    {
-     "medio": "NYT",
-     "titulo": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-     "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-     "nivel": "B",
-     "resumen": "Eltayib Hassan, a cameraman, was among three civilians killed in drone strikes, as clashes between Sudan and Ethiopia risk a wider conflict between the two countries."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Un ataque con drones mata a un cámara de Al Jazeera en un hotel de Sudán",
-   "resumen": "El reportero gráfico Eltayib Hassan falleció junto a dos civiles tras un ataque con aeronaves no tripuladas. La acción se produce en medio de choques entre Sudán y Etiopía que amenazan con desatar un conflicto regional más amplio.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo4",
-   "seccion": "mundo",
-   "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "titulo": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
    "medio": "Al Jazeera",
    "nivel": "B",
    "img": "",
@@ -690,190 +587,272 @@
    "alarma": 2,
    "versiones": [
     {
-     "medio": "AP",
-     "titulo": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5",
+     "medio": "DW",
+     "titulo": "Storm Eric disrupts New Year travel, cuts power across France",
+     "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
      "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "The Guardian",
-     "titulo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-     "nivel": "B",
-     "resumen": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted"
+     "resumen": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity."
     },
     {
      "medio": "Al Jazeera",
-     "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "titulo": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
      "nivel": "B",
-     "resumen": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Trump recurre a una ley de la Guerra Fría para restringir los vínculos con Cuba",
-   "resumen": "El mandatario estadounidense activó la Ley de Control Comunista de 1954 mediante un memorando presidencial. El texto encomienda al fiscal general fijar los mecanismos para aplicar la norma sobre las relaciones con el país caribeño.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo20",
-   "seccion": "mundo",
-   "titulo": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-   "medio": "AP",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "AP",
-     "titulo": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "China propone controles estrictos para frenar riesgos extremos de la inteligencia artificial",
-   "resumen": "El gobierno chino presentó un proyecto legislativo enfocado en contener contingencias graves vinculadas al desarrollo de la IA. La propuesta prevé la instauración de límites rigurosos para la industria tecnológica en el país.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo34",
-   "seccion": "mundo",
-   "titulo": "Lituania asume la presidencia de la UE con el objetivo de reforzar la defensa para conjurar la amenaza rusa",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEFIYmxSQjNFUWxvZ282RkhNaEhFM0wyWUFMS2NqVmlsTXhYRGw4eUhEWGJ6b3Btd3ZLSUt6M3dPNEdpZ191cFlPRDhBbnhEY1JxMEcwNzFLT1hldGFjYXIyNGZZVExyajNyTW9NQVpiRXhnZTNjVkNjQ2lkTkFHS0RVSUpVMFVlUHlzVG84OHZ2YmM0N3A4RThvZDJNYW5mbzF1VEJFU3BWZkVOSEdMeXdsVTVqMTFQcTZlR3prRjdmNHY0eG9FZFhn?oc=5",
-   "medio": "Unión Europea",
-   "nivel": "B",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Unión Europea",
-     "titulo": "Lituania asume la presidencia de la UE con el objetivo de reforzar la defensa para conjurar la amenaza rusa",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdEFIYmxSQjNFUWxvZ282RkhNaEhFM0wyWUFMS2NqVmlsTXhYRGw4eUhEWGJ6b3Btd3ZLSUt6M3dPNEdpZ191cFlPRDhBbnhEY1JxMEcwNzFLT1hldGFjYXIyNGZZVExyajNyTW9NQVpiRXhnZTNjVkNjQ2lkTkFHS0RVSUpVMFVlUHlzVG84OHZ2YmM0N3A4RThvZDJNYW5mbzF1VEJFU3BWZkVOSEdMeXdsVTVqMTFQcTZlR3prRjdmNHY0eG9FZFhn?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Lituania asume la presidencia de la UE centrada en la defensa frente a Rusia",
-   "resumen": "El país báltico toma el liderazgo semestral del Consejo de la Unión Europea con el refuerzo de la seguridad comunitaria como eje prioritario. Su objetivo institucional pasa por blindar el flanco este frente a la amenaza de Moscú.",
-   "con_modelo": true
-  },
-  {
-   "id": "mundo13",
-   "seccion": "mundo",
-   "titulo": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-   "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
-   "medio": "Euronews",
-   "nivel": "B",
-   "img": "https://images.euronews.com/articles/stories/10/05/45/31/696x392_cmsv2_ef7efb26-6885-526c-95e8-e78f77b3dd38-10054531.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "France 24",
-     "titulo": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-     "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-     "nivel": "B",
-     "resumen": ""
+     "resumen": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
     },
     {
-     "medio": "Euronews",
-     "titulo": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
-     "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+     "medio": "France 24",
+     "titulo": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
      "nivel": "B",
-     "resumen": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027."
+     "resumen": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Emmanuel Macron ofrece su último discurso de Año Nuevo antes de dejar el Elíseo",
-   "resumen": "El mandatario francés aseguró que la historia juzgará su etapa de gobierno iniciada en 2017 y renovada en 2022. Macron cederá el poder a su sucesor tras las elecciones presidenciales programadas para abril de 2027.",
+   "titulo_es": "El temporal Eric deja sin electricidad a 550.000 hogares en Francia",
+   "resumen": "Fuertes vientos, lluvias intensas y nevadas causaron cortes de luz masivos en territorio francés. Las autoridades informaron de tres personas heridas, dos de ellas de gravedad, como consecuencia del clima extremo.",
    "con_modelo": true
   },
   {
    "id": "mundo31",
    "seccion": "mundo",
-   "titulo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-   "medio": "The Guardian",
+   "titulo": "31 killed in Colombian military strike on drug-trafficking group",
+   "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+   "medio": "Euronews",
    "nivel": "B",
-   "img": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=140&quality=85&auto=format&fit=max&s=67544d45da4d09bf2b736b95b7c69be9",
+   "img": "https://images.euronews.com/articles/stories/10/05/54/79/696x392_cmsv2_2788584b-3acc-58c1-ac18-0644de892cc9-10055479.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 3,
+   "versiones": [
+    {
+     "medio": "Euronews",
+     "titulo": "31 killed in Colombian military strike on drug-trafficking group",
+     "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+     "nivel": "B",
+     "resumen": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Un bombardeo militar del Gobierno colombiano deja al menos 31 muertos",
+   "resumen": "Fuerzas militares colombianas atacaron posiciones de una organización dedicada al tráfico de drogas en una ofensiva avalada por el presidente Abelardo De La Espriella. La acción forma parte del plan de seguridad respaldado por la administración de Donald Trump.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo27",
+   "seccion": "mundo",
+   "titulo": "Cuba marks revolution anniversary amid questions over US strikes",
+   "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+   "medio": "DW",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "DW",
+     "titulo": "Cuba marks revolution anniversary amid questions over US strikes",
+     "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+     "nivel": "A",
+     "resumen": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Cuba denuncia ataques estadounidenses a instalaciones de defensa en la isla",
+   "resumen": "El Gobierno cubano afirmó que las instalaciones alcanzadas por bombardeos estadounidenses producían aeronaves no tripuladas para fines defensivos. Informes de inteligencia de EE. UU. sostienen que el recinto recibió apoyo chino y ruso, sin constatar preparativos de agresión.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo20",
+   "seccion": "mundo",
+   "titulo": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "medio": "Reuters",
+   "nivel": "A",
+   "img": "",
    "fiab": "una sola fuente",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "The Guardian",
-     "titulo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-     "nivel": "B",
-     "resumen": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. However, some experts have warned that de"
+     "medio": "Reuters",
+     "titulo": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+     "nivel": "A",
+     "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Reino Unido aprueba aranceles a las importaciones con alta huella de carbono",
-   "resumen": "Las nuevas tasas británicas penalizarán compras exteriores de aluminio, cemento, fertilizantes, hidrógeno, hierro y acero según sus emisiones. La medida busca equilibrar la competencia comercial frente a los fabricantes locales.",
+   "titulo_es": "La escalada militar en Oriente Medio impulsa al alza el precio del crudo",
+   "resumen": "Los nuevos ataques contra infraestructuras iraníes han reactivado la presión compradora sobre los precios del petróleo en los mercados globales. Analistas advierten del riesgo de interrupciones logísticas e impacto directo en los costes de la energía.",
    "con_modelo": true
   },
   {
-   "id": "mundo18",
+   "id": "mundo8",
    "seccion": "mundo",
-   "titulo": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-   "medio": "NYT",
+   "titulo": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+   "medio": "Reuters",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "Reuters",
+     "titulo": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "Al Jazeera",
+     "titulo": "US-Israel strikes target Iran’s supreme leader and other officials",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+     "nivel": "B",
+     "resumen": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Israel intentó abatir al líder supremo de Irán en los últimos ataques",
+   "resumen": "Informaciones del portal Axios señalan que la ofensiva israelí tuvo como objetivo directo la eliminación de Mojtaba Jamenei. Las autoridades de Teherán no han confirmado variaciones en el mando estatal tras las incursiones.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo22",
+   "seccion": "mundo",
+   "titulo": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+   "medio": "Reuters",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Reuters",
+     "titulo": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Inteligencia de EE. UU. alerta de que Irán acelera su plan de armas químicas",
+   "resumen": "Informes de la comunidad de inteligencia estadounidense apuntan a una aceleración de Teherán en el desarrollo de armamento químico. La advertencia se produce de forma paralela a los bombardeos lanzados sobre el país.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo9",
+   "seccion": "mundo",
+   "titulo": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+   "medio": "AP",
+   "nivel": "A",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 2,
+   "versiones": [
+    {
+     "medio": "AP",
+     "titulo": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    },
+    {
+     "medio": "Al Jazeera",
+     "titulo": "California hit by flash floods on New Year’s Day",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "nivel": "B",
+     "resumen": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Un fuerte temporal causa inundaciones y cortes de servicio en California",
+   "resumen": "Lluvias torrenciales, nevadas en cotas altas y tornados azotaron amplias zonas del estado de California durante el arranque del año. Los daños provocaron cortes eléctricos y forzaron la cancelación o aplazamiento de eventos públicos.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo25",
+   "seccion": "mundo",
+   "titulo": "Congress is getting younger after Democratic victories, AP analysis shows",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckVPWU11alNCUzVyaFdZVVQxM2hwOEZmeTVwTG93SjlVVFNFZ1AwRElBTmxZbVpIbC1UYmhQNC1RUWpSVWhDUUVNcHNEblBhMjZkdjZ2LVBpZGt4SzgybUxGNkdnc0tOV3Rwc0Y0c3hmSy1XU25KVjQwMG1NM1dPTkRFN2MtbGQ3WEc1Z2FURS1iVVFEZVREb0R3?oc=5",
+   "medio": "AP",
+   "nivel": "A",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "AP",
+     "titulo": "Congress is getting younger after Democratic victories, AP analysis shows",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckVPWU11alNCUzVyaFdZVVQxM2hwOEZmeTVwTG93SjlVVFNFZ1AwRElBTmxZbVpIbC1UYmhQNC1RUWpSVWhDUUVNcHNEblBhMjZkdjZ2LVBpZGt4SzgybUxGNkdnc0tOV3Rwc0Y0c3hmSy1XU25KVjQwMG1NM1dPTkRFN2MtbGQ3WEc1Z2FURS1iVVFEZVREb0R3?oc=5",
+     "nivel": "A",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "El Congreso de EE. UU. reduce su media de edad tras las elecciones",
+   "resumen": "El análisis demográfico de los resultados electorales indica un rejuvenecimiento significativo de las cámaras legislativas de Estados Unidos. Las victorias de representantes demócratas han impulsado la entrada de cargos más jóvenes.",
+   "con_modelo": true
+  },
+  {
+   "id": "mundo4",
+   "seccion": "mundo",
+   "titulo": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "medio": "France 24",
    "nivel": "B",
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-germany-merz-vplg/31int-germany-merz-vplg-mediumSquareAt3X.jpg",
+   "img": "https://s.france24.com/media/display/348c548e-05f4-11f2-ace7-595a5dbdf734/w:1024/p:16x9/EN-20270101-150418-150632-CS.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "DW",
-     "titulo": "Germany 2027: A fateful year for Chancellor Merz?",
-     "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
-     "nivel": "A",
-     "resumen": "It's been a tough year for Chancellor Friedrich Merz. The far-right AfD has long overtaken his CDU and more elections await in 2027, as does renewed infighting in his coalition government with the SPD."
+     "medio": "The Guardian",
+     "titulo": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+     "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+     "nivel": "B",
+     "resumen": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new yea"
     },
     {
-     "medio": "NYT",
-     "titulo": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-     "url": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+     "medio": "France 24",
+     "titulo": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+     "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
      "nivel": "B",
-     "resumen": "A politically weakened Chancellor Friedrich Merz used his New Year’s speech to call for patience and national pride."
+     "resumen": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have "
+    },
+    {
+     "medio": "Euronews",
+     "titulo": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+     "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+     "nivel": "B",
+     "resumen": "The fire at Le Constellation bar broke out in the early hours of 1 January 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year."
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El canciller alemán Friedrich Merz pide paciencia y cohesión en su mensaje de Año Nuevo",
-   "resumen": "Friedrich Merz pronunció su tradicional discurso ante la ciudadanía en un contexto de debilidad política para su gobierno. El canciller reclamó calma a la población y apeló al orgullo colectivo para afrontar los retos económicos y bélicos.",
+   "titulo_es": "Suiza conmemora el primer año del incendio mortal en Crans-Montana",
+   "resumen": "Supervivientes y familiares de las víctimas se reunieron en la estación de esquí para rendir tributo a las 41 personas fallecidas en un bar. La conmemoración incluyó una vigilia mientras continúan abiertas las pesquisas sobre el suceso.",
    "con_modelo": true
   },
   {
-   "id": "espana1",
+   "id": "espana2",
    "seccion": "espana",
    "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
    "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
-   "medio": "Europa Press",
+   "medio": "Europa Press Nacional",
    "nivel": "A",
-   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261231180716_120_v2.jpg",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261231180716_1200_v2.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
-    {
-     "medio": "Europa Press",
-     "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
-     "url": "https://www.europapress.es/nacional/noticia-psoe-pnv-upn-acudiran-ronda-feijoo-mientras-erc-bng-compromis-le-plantan-20261231180716.html",
-     "nivel": "A",
-     "resumen": "Junts dice que no acudirá presencial, Adelante Andalucía no lo ha decidido y CC sí irá, mientras que Frente Amplio lo está estudiando"
-    },
     {
      "medio": "Europa Press Nacional",
      "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
@@ -883,8 +862,8 @@
     },
     {
      "medio": "Google News · política",
-     "titulo": "El PSOE irá a la ronda con Feijóo pero duda qué tratarán sin acuerdo con Vox",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGs1bXZZUl9nQ0JfYUJZa19qb2VJb3IycUlqWF9GbHktbXJwbnNZSFZNREo5Nm1HakFQSnVGemNvRWtVaXNxRUptSmdXbzliU1J0VVlsUEF1cTl6aFdoRUt4MHNxa3Rrc01hOThVdWl1MTFfNElhNTZlS3RoN18xLVBtckNBNmpjcjZHNE1tRVZBUlpOYVAzQ3AxbjlsUFF4R1h0Q0tvNXlZRlBabGl4dVpyWDBSaXozcGUzQTB6YjFnVkdtUDZYNXZscnJkdlXSAdQBQVVfeXFMTV9QRW5xSWpBcVNPaDZtNTllS1VMRlVub3k2YjZKZ2lUaDZ6RDVIQXJoZjdoemk3c1ctM1NHNF8wd1dJa0F5M1U5T19EdmVYelRuUE8yTjV2WDgwX2Rza3dJLXRFV200NmNNS0o5Q2hMemlUN0Q2NFk2MU5RNDF1SWpHNDZLN0VUWG5jZXEzMUNsdTFQbmtlaW5UbTFid1FRUXRCOUhIRnV1bXBISUp2T0JSbE1yRjlwRVc4UG1lcUlQUjZRZ0s5ZjMwZFRyMzJMNENMSlo?oc=5",
+     "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC rechazan la reunión",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZUJwanctZnJvQURyczZnR3lDVWdiRVZYRGVOZk9aUVY4T0dPZzZSeTJMRmtaQVBvbnBld2ZBbjYwSndmaHNDZENpQThRUU9vNzBWZnFiRHJQY3cyWEhFTGdoWlVJNjRPSk04ZHlSN3RBQXlqVmNveDFUYkZLclNLRUdacVk5Yjl3WGs4bTljWVgtM09yYjZoQWhxMGpFRVJjSF96N9IBqgFBVV95cUxPMFhTTVlLNUpfZXZrMThaX0R3Q1BTM3phM1h5WlF6dFB3UTdiVklzRnlSQmIxcmp0N2NzZWNmUlFvTWFSc2Q0cmFuY3hROWJuUklCRS1MY3VWZ3RLQ1hYdFFyZ2oxTnJvbl9obWNHeFF6T3FaT293TmdNUldyRjVHUjhjNVR6UTJDZHE0UktiVEFiTHVhZ3FTWWRMWkdLZE91RGwzbTZUc29TQQ?oc=5",
      "nivel": "B",
      "resumen": ""
     },
@@ -898,52 +877,116 @@
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "PSOE, PNV y UPN irán a la ronda de Feijóo, que rechazan ERC, BNG y Compromís",
-   "resumen": "Alberto Núñez Feijóo mantiene los contactos con las fuerzas parlamentarias con vistas a articular apoyos para su investidura. Mientras socialistas, nacionalistas vascos y regionalistas navarros acudirán a la cita, las formaciones soberanistas han declinado participar.",
+   "titulo_es": "PSOE, PNV y UPN confirman su asistencia a la ronda de contactos de Feijóo",
+   "resumen": "Las formaciones parlamentarias han fijado su postura ante la ronda previa a la investidura convocada por Alberto Núñez Feijóo. Mientras estos partidos han confirmado reuniones presenciales, ERC, BNG y Compromís han descartado participar y Junts declinó acudir en persona.",
    "con_modelo": true
   },
   {
-   "id": "espana34",
+   "id": "espana14",
    "seccion": "espana",
-   "titulo": "Las pensiones suben en enero tras aprobarse su revalorización antes de Año Nuevo",
-   "url": "https://www.abc.es/economia/cuentas-corrientes/queda-subida-pensiones-2027-espana-tras-revalorizacion-20270101063000-nt.html",
+   "titulo": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+   "url": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+   "medio": "Europa Press",
+   "nivel": "A",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20270101122950_120.jpg",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Europa Press",
+     "titulo": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+     "url": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+     "nivel": "A",
+     "resumen": "El Congreso sigue avanzando en su organización interna para la XVI Legislatura y empezará el año aprobando la constitución de los grupos parlamentarios y la distribución de los escaños del hemiciclo, dos asuntos que tienen que quedar resueltos antes de la cele"
+    },
+    {
+     "medio": "Europa Press Nacional",
+     "titulo": "El Congreso se prepara para la investidura con la constitución de grupos y la distribución de escaños en el hemiciclo",
+     "url": "https://www.europapress.es/nacional/noticia-congreso-prepara-investidura-constitucion-grupos-distribucion-escanos-hemiciclo-20270101122950.html",
+     "nivel": "A",
+     "resumen": "El Congreso sigue avanzando en su organización interna para la XVI Legislatura y empezará el año aprobando la constitución de los grupos parlamentarios y la distribución de los escaños del hemiciclo, dos asuntos que tienen que quedar resueltos antes de la cele"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "El Congreso inicia los trámites de grupos y escaños de cara a la investidura",
+   "resumen": "La Cámara Baja arranca la XVI Legislatura tramitando la constitución oficial de los grupos parlamentarios y el reparto de asientos en el hemiciclo. El proceso busca dejar cerrada la estructura interna previa a los debates parlamentarios.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana6",
+   "seccion": "espana",
+   "titulo": "Catalunya, Euskadi y Navarra se alían para preservar sus políticas de vivienda",
+   "url": "https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html",
+   "medio": "La Vanguardia",
+   "nivel": "B",
+   "img": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/31/6b3671304dc01.jpeg",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "La Vanguardia",
+     "titulo": "Catalunya, Euskadi y Navarra se alían para preservar sus políticas de vivienda",
+     "url": "https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html",
+     "nivel": "B",
+     "resumen": "El objetivo es mantener la protección que ofrecen las zonas tensionadas si decae la ley estatal"
+    },
+    {
+     "medio": "La Vanguardia Política",
+     "titulo": "Catalunya, Euskadi y Navarra se alían para preservar sus políticas de vivienda",
+     "url": "https://www.lavanguardia.com/politica/20270102/11720346/catalunya-euskadi-navarra-alian-preservar-politicas-vivienda.html",
+     "nivel": "B",
+     "resumen": "El objetivo es mantener la protección que ofrecen las zonas tensionadas si decae la ley estatal"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Cataluña, Euskadi y Navarra sellan una alianza para blindar sus leyes de vivienda",
+   "resumen": "Las tres comunidades autónomas acordaron estrategias conjuntas para preservar la regulación de zonas de alquiler tensionadas. El objetivo pasa por mantener las coberturas legales autonómicas aunque decaiga la normativa estatal de vivienda.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana27",
+   "seccion": "espana",
+   "titulo": "El año arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+   "url": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html",
    "medio": "ABC",
    "nivel": "B",
-   "img": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/11/26/pensionistas--758x531.jpg",
+   "img": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/SanchezBegonayPSOE-RHgYOthPVtxIaCMM5BoyjrJ-1200x840@diario_abc.JPG",
    "fiab": "una sola fuente",
    "alarma": 1,
    "versiones": [
     {
      "medio": "ABC",
-     "titulo": "Las pensiones suben en enero tras aprobarse su revalorización antes de Año Nuevo",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/queda-subida-pensiones-2027-espana-tras-revalorizacion-20270101063000-nt.html",
+     "titulo": "El año arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+     "url": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html",
      "nivel": "B",
-     "resumen": "La diputación permanente dio a finales de diciembre el último paso para la revalorización de las pensiones aprobada por el Gobierno el pasado mes de noviembre. El dato de la inflación confirmó que la subida para 2027 es del 3,5%. De acuerdo a lo que marca la L"
+     "resumen": "El PSOE está a punto de salir del Gobierno tras el resultado electoral que dio como triunfador al popular Alberto Núñez Feijóo, pero las investigaciones por casos de corrupción que afectan a quienes estuvieron al lado de Pedro Sánchez durante su liderazgo prot"
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "Las pensiones suben en enero tras completarse su revalorización legal",
-   "resumen": "El incremento de las pensiones entra en vigor con el arranque de año tras su aprobación final en la Diputación Permanente. La cuantía definitiva de la subida queda fijada tomando como referencia la evolución anual del IPC.",
+   "denso": true,
+   "titulo_es": "El año arranca con el juicio a Begoña Gómez y causas judiciales sobre el PSOE",
+   "resumen": "Los tribunales iniciarán en los próximos meses el juicio oral sobre Begoña Gómez derivado de las pesquisas por presunta corrupción. De forma paralela, prosiguen las investigaciones que valoran la posible imputación de miembros de la dirección socialista.",
    "con_modelo": true
   },
   {
-   "id": "espana7",
+   "id": "espana16",
    "seccion": "espana",
-   "titulo": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
-   "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html",
-   "medio": "La Vanguardia",
+   "titulo": "Inmigración España UE: el giro a la línea dura de Bruselas que afecta ya a las llegadas irregulares",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhdXAwOTJqaFRGenNNUHZHdEJTRUNHLU9LQWV1bnVzSlUzMUdJOHoxNVlOTXNhVXRucmhNekk0ZW1QOXBvY1lRTUlOd1V1M2FVdVBfNGNjSlpQRXpId0ZCcGlVY2ZRa29NSEV2WGFCTl8?oc=5",
+   "medio": "Google News · inmigración",
    "nivel": "B",
-   "img": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36795d24ac3.r_d.3364-2243-667.jpeg",
+   "img": "",
    "fiab": "confirmada",
-   "alarma": 2,
+   "alarma": 1,
    "versiones": [
     {
-     "medio": "La Vanguardia",
-     "titulo": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
-     "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html",
+     "medio": "Google News · inmigración",
+     "titulo": "Inmigración España UE: el giro a la línea dura de Bruselas que afecta ya a las llegadas irregulares",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhdXAwOTJqaFRGenNNUHZHdEJTRUNHLU9LQWV1bnVzSlUzMUdJOHoxNVlOTXNhVXRucmhNekk0ZW1QOXBvY1lRTUlOd1V1M2FVdVBfNGNjSlpQRXpId0ZCcGlVY2ZRa29NSEV2WGFCTl8?oc=5",
      "nivel": "B",
-     "resumen": "En el 2026 subieron todas las vías de acceso irregular con repunte de la ruta canaria"
+     "resumen": ""
     },
     {
      "medio": "La Vanguardia Política",
@@ -954,169 +997,137 @@
     }
    ],
    "destacada": false,
-   "denso": false,
-   "titulo_es": "España asume la línea dura europea de migración ante el repunte de llegadas irregulares",
-   "resumen": "El Ejecutivo se coordina con las políticas de mayor contención de la Unión Europea tras registrarse alzas en todas las entradas no autorizadas durante 2026. La ruta hacia las Islas Canarias experimentó un repunte destacado en este periodo.",
+   "denso": true,
+   "titulo_es": "El giro restrictivo de la UE en política migratoria incide en las llegadas a España",
+   "resumen": "La línea de mayor control promovida por las instituciones comunitarias en Bruselas ha comenzado a aplicarse sobre las rutas habituales de acceso. Las nuevas directrices buscan reducir el número de entradas irregulares en los países de frontera exterior.",
    "con_modelo": true
   },
   {
-   "id": "espana3",
+   "id": "espana15",
    "seccion": "espana",
-   "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro - EFE",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1UydmtTMXhTNjk2RDJIZ1BVVmhicFZQNUhMeEZoaml0MGxnRVIwQ3g2Z3UxSnIwNmxpalBPbG54TURXRk03WmRHb1EyVFBVZWlVaWItbkFIa0hrT0ZHTllYTWdESmpPODRNSEZnekhjWGl5ZG9BdXRWbW16NlRhMlU0bUF0aFNRNGVLSGhmNXB5SWxOc1ZqcHROTmdkZlZodjQyb01Xb3owN2JNOXBQZkhvNGFrWDMwNVFEUlpnc2o?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
+   "titulo": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+   "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html",
+   "medio": "La Vanguardia Política",
+   "nivel": "B",
+   "img": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/09/01/6a96a23ac1f3f.r_d.1759-1173-1276.jpeg",
    "fiab": "confirmada",
    "alarma": 2,
    "versiones": [
     {
-     "medio": "EFE",
-     "titulo": "Rescatan a 155 personas de un cayuco a la deriva y sin combustible al sur de El Hierro - EFE",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1UydmtTMXhTNjk2RDJIZ1BVVmhicFZQNUhMeEZoaml0MGxnRVIwQ3g2Z3UxSnIwNmxpalBPbG54TURXRk03WmRHb1EyVFBVZWlVaWItbkFIa0hrT0ZHTllYTWdESmpPODRNSEZnekhjWGl5ZG9BdXRWbW16NlRhMlU0bUF0aFNRNGVLSGhmNXB5SWxOc1ZqcHROTmdkZlZodjQyb01Xb3owN2JNOXBQZkhvNGFrWDMwNVFEUlpnc2o?oc=5",
-     "nivel": "A",
+     "medio": "Google News · inmigración",
+     "titulo": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMGhXNzZ2TnZ3WmE1S3V6X3c4TjVla29fZGJIZGdTQjE2WjZPVXhhaU5SZVl5QU42TDZuT1lHTDZHZnM1YlpUQTlISGxEcnA1NHlhVnZwVHFyX0UxdzFndXMteWRyUHRld29SckJ5YkJMNnVTSkZ1SFBscjY2bGZvNHpYTmFzSmdXUjEyS2FKS2FDNF9TZW5HUnZWRkdqMDBfLWNXa0ViQ3JhTmxz0gGyAUFVX3lxTE9YTmg5X1hocmgyaks5TTZjZHlCSTRoWlRhR25HLUVjOG1oaUw1cDV5WHJnX3dJNFd1RXRlOVBzdjVkNWN5bEtXWkVqV0VXYnliUDlOejNOUTVDZXRnWEVhVTFPLXlIYUxiaTg0VXVodFR4VTl0OTJLTnY1RWJUUHBWU3g1dWdTR3FVNENhLU1NWkh6VmVvc2pFVExJeDR2dDlrZzdCdThTT2VwMDgyVXo5WGc?oc=5",
+     "nivel": "B",
      "resumen": ""
     },
     {
-     "medio": "RTVE",
-     "titulo": "Rescatan a 155 migrantes de un cayuco a la deriva y sin combustible a 12 millas de El Hierro",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGh5STN6anJoVkZTX3RkRXl4b2wtUmNNRV9SR1ZzTEJhN0kxZFVnMWtNdFV3SG1qTlFHdXA4UEp0UXFXdjRhV0h1bTUzWGFGMmFxTlFNZUNRQUsxYk9IcmxkTGx4d2R3dmtCb3FaQ2RENEFING8yTzQ5Z2hGTjVOcTMxM040OExuNFAxQlJOdVhFWEI5azB6VFlTdnBKUlI3M1BQSVVSdUw0MkxnTEdFaklFRHhja05qLTI1LUpsVQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
+     "medio": "La Vanguardia Política",
+     "titulo": "Dos vigilantes heridos en Ceuta tras un motín en un centro de acogida de 300 mujeres migrantes",
+     "url": "https://www.lavanguardia.com/politica/20270101/11720733/dos-vigilantes-heridos-ceuta-motin-centro-acogida-300-mujeres-migrantes.html",
+     "nivel": "B",
+     "resumen": "Uno de ellos ha padecido contusiones por varios golpes y otro ha sido mordido en una pierna"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Rescatan a 155 ocupantes de un cayuco a la deriva cerca de El Hierro",
-   "resumen": "Efectivos de salvamento auxiliaron al sur de la isla canaria a una barcaza que navegaba sin combustible con 155 personas a bordo. Todos los integrantes del grupo fueron trasladados a puerto para su atención humanitaria y sanitaria.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana14",
-   "seccion": "espana",
-   "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
-   "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html",
-   "medio": "Europa Press",
-   "nivel": "A",
-   "img": "https://img.europapress.es/fotoweb/fotonoticia_20261231110000_120.jpg",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "Europa Press",
-     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
-     "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html",
-     "nivel": "A",
-     "resumen": "La Audiencia Nacional monopolizará los casos más mediáticos, mientras el Supremo se centrará en 'Alvise' y en resolver la 'ley de nietos'"
-    },
-    {
-     "medio": "Europa Press Nacional",
-     "titulo": "Los tribunales en 2027: de las declaraciones de Zapatero y Cerdán al juicio de Begoña Gómez con jurado popular",
-     "url": "https://www.europapress.es/nacional/noticia-tribunales-2027-declaraciones-zapatero-cerdan-juicio-begona-gomez-jurado-popular-20261231110000.html",
-     "nivel": "A",
-     "resumen": "La Audiencia Nacional monopolizará los casos más mediáticos, mientras el Supremo se centrará en 'Alvise' y en resolver la 'ley de nietos'"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "La Audiencia Nacional y el Supremo fijan un calendario judicial clave en 2027",
-   "resumen": "Los tribunales tramitarán causas mediáticas que incluyen comparecencias de figuras políticas como José Luis Rodríguez Zapatero y Santos Cerdán. El Supremo resolverá sobre la situación procesal de 'Alvise' mientras avanza el juicio a Begoña Gómez.",
+   "titulo_es": "Dos vigilantes heridos durante un motín en un centro de migrantes de Ceuta",
+   "resumen": "Incidentes violentos en unas instalaciones de acogida de mujeres migrantes en Ceuta terminaron con dos empleados de seguridad con lesiones. Uno de los afectados presentó policontusiones y otro precisó atención médica por mordeduras en una pierna.",
    "con_modelo": true
   },
   {
    "id": "espana11",
    "seccion": "espana",
-   "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-   "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
-   "medio": "El País",
-   "nivel": "B",
-   "img": "https://imagenes.elpais.com/resizer/v2/7A4SSSCXZNO65KSZH4RBTKMBGE.jpg?auth=8cd5f4be28bab2fe2fd4fcf47cd0e49774f933182b9a09c5c9d3458ea558997a",
+   "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+   "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html",
+   "medio": "Europa Press",
+   "nivel": "A",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20270101173326_120.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "El País",
-     "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-     "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
-     "nivel": "B",
-     "resumen": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector"
+     "medio": "Europa Press",
+     "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+     "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html",
+     "nivel": "A",
+     "resumen": "El presidente de Vox, Santiago Abascal, ha llamado a \"recuperar\" la Ciudad Autónoma de Ceuta porque, en su opinión, ha sido \"abandonada\" por el presidente del Gobierno en funciones, Pedro Sánchez tras la entrada de más de 80.000 personas desde Marruecos a fina"
     },
     {
-     "medio": "Cinco Días",
-     "titulo": "Los repartidores a domicilio vuelven a la huelga en Año Nuevo para reclamar mejores condiciones laborales",
-     "url": "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html",
-     "nivel": "B",
-     "resumen": "CC OO llama a parar a unos 27.000 trabajadores de las plataformas y denuncia que la precariedad persiste pese a la regularización del sector"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Los repartidores de plataformas van a la huelga por la precariedad laboral",
-   "resumen": "CC OO convocó un paro de reparto en Año Nuevo que involucra a cerca de 27.000 trabajadores en toda España. La organización sindical reclama mejoras retributivas y denuncia que los abusos contractuales continúan pese a la regulación del sector.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana22",
-   "seccion": "espana",
-   "titulo": "El aceite de oliva, de España en especial, se beneficia en enero del arancel reducido en China - EFE",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qR2pTOHhMck5jOC1tRXhrLTZ1Uk9COURIYlY1aTM4ZEhfOHFmTV9pTEJQbDhvM0ZVcXdnNGY4Rm1Sa1R6Ui1DX3hISFhMQUN0TnRlZVIyNG9WWFpyUU9vTzNtaUZmQ0RSWHBjTWpBY1o3NWc?oc=5",
-   "medio": "EFE",
-   "nivel": "A",
-   "img": "",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "EFE",
-     "titulo": "El aceite de oliva, de España en especial, se beneficia en enero del arancel reducido en China - EFE",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qR2pTOHhMck5jOC1tRXhrLTZ1Uk9COURIYlY1aTM4ZEhfOHFmTV9pTEJQbDhvM0ZVcXdnNGY4Rm1Sa1R6Ui1DX3hISFhMQUN0TnRlZVIyNG9WWFpyUU9vTzNtaUZmQ0RSWHBjTWpBY1o3NWc?oc=5",
+     "medio": "Europa Press Nacional",
+     "titulo": "Santiago Abascal llama a \"recuperar\" Ceuta tras haber sido \"abandonada por Sánchez\"",
+     "url": "https://www.europapress.es/nacional/noticia-santiago-abascal-llama-recuperar-ceuta-haber-sido-abandonada-sanchez-20270101173326.html",
      "nivel": "A",
-     "resumen": ""
+     "resumen": "El presidente de Vox, Santiago Abascal, ha llamado a \"recuperar\" la Ciudad Autónoma de Ceuta porque, en su opinión, ha sido \"abandonada\" por el presidente del Gobierno en funciones, Pedro Sánchez tras la entrada de más de 80.000 personas desde Marruecos a fina"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El aceite de oliva español se beneficia de la rebaja arancelaria de China",
-   "resumen": "Las autoridades aduaneras chinas aplicarán en enero un gravamen reducido a la entrada de aceite de oliva extranjero. El sector exportador español es uno de los principales favorecidos por esta disminución de tarifas comerciales.",
+   "titulo_es": "Abascal reclama recuperar Ceuta y critica la gestión gubernamental en la zona",
+   "resumen": "El presidente de Vox defendió la necesidad de reforzar la presencia estatal en la ciudad autónoma de Ceuta. En sus declaraciones, señaló que las decisiones del Ejecutivo central han desatendido la seguridad de este territorio.",
    "con_modelo": true
   },
   {
-   "id": "espana19",
+   "id": "espana18",
    "seccion": "espana",
-   "titulo": "Armengol no espera ni a la investidura: el PSOE convierte la prudencia de Feijóo en su nuevo argumento de desgaste",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkRZMFNDY01tUjZVU0h2SzlQeFN2RktHakcwX2hHUGY2djVnU2VzMGNVcTg3OUpMcXhXQmhZblBQdkNDaWJ1bmh0d2lpZ0pzbWVrcDdYTmJxUHpqamh0MnoxSVl3N2x4UnUxVWNIOGlyREhBRzJQdzlrQmJEZGpONUl3YWZ2Mm1NUmlpcDBaOHdyZHZQbHJxOVFYTm1Ia0loc25lVHBXRjV1ZjZVRVdzX3dkTnl2Y3BtWFNLUGFkd2ZMTXJMbGVtWV91Y0wxY1czX0xr0gHYAUFVX3lxTE1kOG1YNERWY2xsQUhqVTViQnotc0dqdnlsT3VjY1lHdVBhTDhhRnJBR2kzdXJxWmg4eXdWVlpWTXRmcXZvdkZCLWRfNDE4RVBCLXJ0T1dpRWJSbmEtd2NoNHdvQ0toZzZuOVd3UG9mTU9tZENUaGNtZjczQVlVU19KNDdtTEtjUWdqOFJEVHB4V2ZKWkxfcVJEbmdpd2dMSGZXZjVRYVUzU3EwU1d0anpSR0hmNGJyLXc2MFhrN2RIeVRDVFA0akRSSlBFUUpEZi0xVmRPT0RNaA?oc=5",
+   "titulo": "El PSOE se arriesga a perder un puesto en la Mesa del Congreso si Armengol acaba sucediendo a Sánchez",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm1uaEYxSVRLUklId2lObmxrQWZJeEZhS3pBbGNOdV9ZVzZTcmwxTGlFVGUtYS1sZDJEVllCUWlUVUZzTmNRbU9GQ3E5MzZseTZ2a3dvdU14MDhqMWJheUlkYmFITGtna3FiWE0zQnlOTXNDVXY5RWF0Sy1Xa1U1NkdaWEhUaVVidlRPczRvRmFpWGFMcVJhMHp6WVJxbUh6VmtfaWF5dkNvN3hQVVd5UnpfWW9xd3ZVbFFMTHJkT1Vqbldaa1NnT3NicW5LcGNUa3JwRmg1UzVzMnlMR2Vqc0dB0gHnAUFVX3lxTE95azF0cmZfd1A0dWZLV2tHcVFDZEYxc1hrSy13MnpkVXNWTmd5eHlCaEM5Qlgtd1lDck54ZVhvS0NCUzFIUjBuempFOVpxQUNsWkFkZV9faW9OUTdJTkZzSnk0d2dmdlRwMUF4cXBqWGdOdkszZUxSNzJvaGlMREVEZDdxQ3NDMk8xcmxxZEczTzFHZ0U5azdsQ3pZcXk0NFVIZFJEVWRZeVpmaWd6TTBfSFhXMF95ZkRUb2djdmR3MmRBNlFObmFpcUhaanhlMXBoRHpoYkZzNVV5alp0ZjdXY1htUndVWQ?oc=5",
    "medio": "Google News · política",
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
-   "alarma": 1,
+   "alarma": 0,
    "versiones": [
     {
      "medio": "Google News · política",
-     "titulo": "Armengol no espera ni a la investidura: el PSOE convierte la prudencia de Feijóo en su nuevo argumento de desgaste",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkRZMFNDY01tUjZVU0h2SzlQeFN2RktHakcwX2hHUGY2djVnU2VzMGNVcTg3OUpMcXhXQmhZblBQdkNDaWJ1bmh0d2lpZ0pzbWVrcDdYTmJxUHpqamh0MnoxSVl3N2x4UnUxVWNIOGlyREhBRzJQdzlrQmJEZGpONUl3YWZ2Mm1NUmlpcDBaOHdyZHZQbHJxOVFYTm1Ia0loc25lVHBXRjV1ZjZVRVdzX3dkTnl2Y3BtWFNLUGFkd2ZMTXJMbGVtWV91Y0wxY1czX0xr0gHYAUFVX3lxTE1kOG1YNERWY2xsQUhqVTViQnotc0dqdnlsT3VjY1lHdVBhTDhhRnJBR2kzdXJxWmg4eXdWVlpWTXRmcXZvdkZCLWRfNDE4RVBCLXJ0T1dpRWJSbmEtd2NoNHdvQ0toZzZuOVd3UG9mTU9tZENUaGNtZjczQVlVU19KNDdtTEtjUWdqOFJEVHB4V2ZKWkxfcVJEbmdpd2dMSGZXZjVRYVUzU3EwU1d0anpSR0hmNGJyLXc2MFhrN2RIeVRDVFA0akRSSlBFUUpEZi0xVmRPT0RNaA?oc=5",
+     "titulo": "El PSOE se arriesga a perder un puesto en la Mesa del Congreso si Armengol acaba sucediendo a Sánchez",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm1uaEYxSVRLUklId2lObmxrQWZJeEZhS3pBbGNOdV9ZVzZTcmwxTGlFVGUtYS1sZDJEVllCUWlUVUZzTmNRbU9GQ3E5MzZseTZ2a3dvdU14MDhqMWJheUlkYmFITGtna3FiWE0zQnlOTXNDVXY5RWF0Sy1Xa1U1NkdaWEhUaVVidlRPczRvRmFpWGFMcVJhMHp6WVJxbUh6VmtfaWF5dkNvN3hQVVd5UnpfWW9xd3ZVbFFMTHJkT1Vqbldaa1NnT3NicW5LcGNUa3JwRmg1UzVzMnlMR2Vqc0dB0gHnAUFVX3lxTE95azF0cmZfd1A0dWZLV2tHcVFDZEYxc1hrSy13MnpkVXNWTmd5eHlCaEM5Qlgtd1lDck54ZVhvS0NCUzFIUjBuempFOVpxQUNsWkFkZV9faW9OUTdJTkZzSnk0d2dmdlRwMUF4cXBqWGdOdkszZUxSNzJvaGlMREVEZDdxQ3NDMk8xcmxxZEczTzFHZ0U5azdsQ3pZcXk0NFVIZFJEVWRZeVpmaWd6TTBfSFhXMF95ZkRUb2djdmR3MmRBNlFObmFpcUhaanhlMXBoRHpoYkZzNVV5alp0ZjdXY1htUndVWQ?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
      "medio": "Gobierno y Congreso",
-     "titulo": "Armengol no espera ni a la investidura: el PSOE convierte la prudencia de Feijóo en su nuevo argumento de desgaste",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkRZMFNDY01tUjZVU0h2SzlQeFN2RktHakcwX2hHUGY2djVnU2VzMGNVcTg3OUpMcXhXQmhZblBQdkNDaWJ1bmh0d2lpZ0pzbWVrcDdYTmJxUHpqamh0MnoxSVl3N2x4UnUxVWNIOGlyREhBRzJQdzlrQmJEZGpONUl3YWZ2Mm1NUmlpcDBaOHdyZHZQbHJxOVFYTm1Ia0loc25lVHBXRjV1ZjZVRVdzX3dkTnl2Y3BtWFNLUGFkd2ZMTXJMbGVtWV91Y0wxY1czX0xr0gHYAUFVX3lxTE1kOG1YNERWY2xsQUhqVTViQnotc0dqdnlsT3VjY1lHdVBhTDhhRnJBR2kzdXJxWmg4eXdWVlpWTXRmcXZvdkZCLWRfNDE4RVBCLXJ0T1dpRWJSbmEtd2NoNHdvQ0toZzZuOVd3UG9mTU9tZENUaGNtZjczQVlVU19KNDdtTEtjUWdqOFJEVHB4V2ZKWkxfcVJEbmdpd2dMSGZXZjVRYVUzU3EwU1d0anpSR0hmNGJyLXc2MFhrN2RIeVRDVFA0akRSSlBFUUpEZi0xVmRPT0RNaA?oc=5",
+     "titulo": "El PSOE se arriesga a perder un puesto en la Mesa del Congreso si Armengol acaba sucediendo a Sánchez",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSm1uaEYxSVRLUklId2lObmxrQWZJeEZhS3pBbGNOdV9ZVzZTcmwxTGlFVGUtYS1sZDJEVllCUWlUVUZzTmNRbU9GQ3E5MzZseTZ2a3dvdU14MDhqMWJheUlkYmFITGtna3FiWE0zQnlOTXNDVXY5RWF0Sy1Xa1U1NkdaWEhUaVVidlRPczRvRmFpWGFMcVJhMHp6WVJxbUh6VmtfaWF5dkNvN3hQVVd5UnpfWW9xd3ZVbFFMTHJkT1Vqbldaa1NnT3NicW5LcGNUa3JwRmg1UzVzMnlMR2Vqc0dB0gHnAUFVX3lxTE95azF0cmZfd1A0dWZLV2tHcVFDZEYxc1hrSy13MnpkVXNWTmd5eHlCaEM5Qlgtd1lDck54ZVhvS0NCUzFIUjBuempFOVpxQUNsWkFkZV9faW9OUTdJTkZzSnk0d2dmdlRwMUF4cXBqWGdOdkszZUxSNzJvaGlMREVEZDdxQ3NDMk8xcmxxZEczTzFHZ0U5azdsQ3pZcXk0NFVIZFJEVWRZeVpmaWd6TTBfSFhXMF95ZkRUb2djdmR3MmRBNlFObmFpcUhaanhlMXBoRHpoYkZzNVV5alp0ZjdXY1htUndVWQ?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El PSOE intensifica el desgaste a Feijóo por los tiempos de su investidura",
-   "resumen": "La presidenta del Congreso, Francina Armengol, y la cúpula socialista han centrado sus críticas en la gestión del calendario por parte del líder del PP. El PSOE utiliza la cautela del candidato popular como argumento de confrontación antes del debate.",
+   "titulo_es": "El PSOE prevé ajustes en la Mesa del Congreso ante posibles cambios internos",
+   "resumen": "El grupo parlamentario socialista analiza la reorganización de sus puestos en la Mesa de la Cámara ante eventuales relevos de cargos institucionales. Un movimiento de asientos clave podría comprometer la cuota de representación del partido en el órgano de gobierno.",
    "con_modelo": true
   },
   {
-   "id": "espana4",
+   "id": "espana33",
    "seccion": "espana",
-   "titulo": "Debate migratorio 2027: \"remigración\", retornos y \"prioridad nacional\" en foco",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFctX014SjAxZGFtZ1RZY25rMUIxazlBVU1HcGVkOHJKQ2ktWUNwNVdPUW1PaDJ2bzBWSjlDVnJ1OUJ3Y29PS0xITExaN1N1aUlJMVN5Q21janl2SWZkaldoWWZna2o0Rm43NHVSNkptVW1pZ0E4UUVRV0FSRTByaUhjeFMxd2JZZXhSdkRIVkdvNEg2VFpsNkliYVpWX29mcTA0d1d2OXpLVlViSXg1MUt0bEQtVVZNbEJZekdfWGxoVUpWR2tTbjFlMnNUeFBJVWfSAdcBQVVfeXFMTTVnWVk5Tk1TTmZ4b0dzUHZyeGxoUWpSYkdjOXBMZzZDck5udzB6ZnF1SUNYM3BGQy1fRTQtUld6YVhjTHRkWmdjUU9NX1NkZVpYLUtZbFh5TUZmREhjWGxxeWJvT0xvV3IzZHBNcXJQRlFONmJjRXlPRFc1LVJHdmV5OWFsNXJ6bjhSSTR6Wk90cFZTLTVrSTFXMVNfeTBkZlY3UExRVklKUmVXVE92VVQyVk10a2lydzJJSmRfeFN4RzlfWjhsTGRpREFUeWZQSlRBTlIyNkU?oc=5",
+   "titulo": "Vivir en 2027 será más caro: estas son las principales subidas de precios del nuevo año",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV01SWmdFOUpVQk12V3dWTUc4WkVfa3k4SHhPaktXY3VTQ05qMEJtQ2tQOWdMaTNldWMyeTRPMTNGSEVvN3p5Qnl5RjdzLVozUmJYdWdmUVFHQkw5Q3JDRnNWNnIzOUdoUklyeG9SczBubXNMVS1uQU5RTzZnWUVoN0RMT2NURVptQ1hqUHM4a2QxN0NOdGdwUWdPN3ppY1pKYlc4SFkxTHdZN3lKQTZ3c25EdGU1aGxZRWNuODBlZ3BxQQ?oc=5",
+   "medio": "Economía España",
+   "nivel": "B",
+   "img": "",
+   "fiab": "una sola fuente",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Economía España",
+     "titulo": "Vivir en 2027 será más caro: estas son las principales subidas de precios del nuevo año",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV01SWmdFOUpVQk12V3dWTUc4WkVfa3k4SHhPaktXY3VTQ05qMEJtQ2tQOWdMaTNldWMyeTRPMTNGSEVvN3p5Qnl5RjdzLVozUmJYdWdmUVFHQkw5Q3JDRnNWNnIzOUdoUklyeG9SczBubXNMVS1uQU5RTzZnWUVoN0RMT2NURVptQ1hqUHM4a2QxN0NOdGdwUWdPN3ppY1pKYlc4SFkxTHdZN3lKQTZ3c25EdGU1aGxZRWNuODBlZ3BxQQ?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Las previsiones económicas anticipan un encarecimiento de precios en 2027",
+   "resumen": "El nuevo ejercicio económico comienza con la actualización de tarifas en bienes de consumo y servicios básicos regulados. Los índices apuntan a un incremento en el coste de vida general para los consumidores.",
+   "con_modelo": true
+  },
+  {
+   "id": "espana17",
+   "seccion": "espana",
+   "titulo": "Los retos del presidente Feijóo: de Ceuta a Cuba, pasando por la financiación autonómica",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWdHVmVVakhKeGZ0bXpfRUUtZ2lyM2s4RVktSXZ1YWVpQ1FadFM3MTNpUEdWOWR4M2RwYTQzOUZ5M1M2T2ExSngzbzM0bENYaVBHSmlIVk9tcURaVF90emhHbHFGTDdSeHg0aWpVdTgzZWlTYUlZS3g2ckxmSXVNOEFlMEhvbTZNLWxQX1dTbjd5RFNNUmxGVjRsVGthQ1JOQmliZ3hfakhUYmRETnBpY9IBsAFBVV95cUxPV0xCc0c5d3YzMzB0Sk92bGwxR1dER0lER3k5V2pGZUFyWUdBOEl1YU1ObmswM3F3by14bE1lLUM5WUdra2lUQU5BZEZHNTkxdGhKc1JKMHV6Yzl2ZTRZc2lobWpCajhIdlkzM29QbzRZR2V1OTU3SmFQcE1nclJTaWN0V2IwZnBlV2RVWkdLdzZRaF9SLWNzczR5bzF4ZlVBeUpKTFpIXzRnRjN4VzYtSQ?oc=5",
    "medio": "Google News · inmigración",
    "nivel": "B",
    "img": "",
@@ -1124,244 +1135,127 @@
    "alarma": 1,
    "versiones": [
     {
-     "medio": "Europa Press",
-     "titulo": "\"Remigración\", retornos o \"prioridad nacional\": el debate para 2027 en materia migratoria",
-     "url": "https://www.europapress.es/epsocial/migracion/noticia-remigracion-retornos-prioridad-nacional-debate-2027-materia-migratoria-20261231123251.html",
-     "nivel": "A",
-     "resumen": "La \"remigración\", los retornos y la \"prioridad nacional\" seguirán marcando el debate migratorio en 2027 tras las elecciones del 29 de noviembre y ante la formación de un nuevo gobierno."
-    },
-    {
      "medio": "Google News · inmigración",
-     "titulo": "Debate migratorio 2027: \"remigración\", retornos y \"prioridad nacional\" en foco",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFctX014SjAxZGFtZ1RZY25rMUIxazlBVU1HcGVkOHJKQ2ktWUNwNVdPUW1PaDJ2bzBWSjlDVnJ1OUJ3Y29PS0xITExaN1N1aUlJMVN5Q21janl2SWZkaldoWWZna2o0Rm43NHVSNkptVW1pZ0E4UUVRV0FSRTByaUhjeFMxd2JZZXhSdkRIVkdvNEg2VFpsNkliYVpWX29mcTA0d1d2OXpLVlViSXg1MUt0bEQtVVZNbEJZekdfWGxoVUpWR2tTbjFlMnNUeFBJVWfSAdcBQVVfeXFMTTVnWVk5Tk1TTmZ4b0dzUHZyeGxoUWpSYkdjOXBMZzZDck5udzB6ZnF1SUNYM3BGQy1fRTQtUld6YVhjTHRkWmdjUU9NX1NkZVpYLUtZbFh5TUZmREhjWGxxeWJvT0xvV3IzZHBNcXJQRlFONmJjRXlPRFc1LVJHdmV5OWFsNXJ6bjhSSTR6Wk90cFZTLTVrSTFXMVNfeTBkZlY3UExRVklKUmVXVE92VVQyVk10a2lydzJJSmRfeFN4RzlfWjhsTGRpREFUeWZQSlRBTlIyNkU?oc=5",
+     "titulo": "Los retos del presidente Feijóo: de Ceuta a Cuba, pasando por la financiación autonómica",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWdHVmVVakhKeGZ0bXpfRUUtZ2lyM2s4RVktSXZ1YWVpQ1FadFM3MTNpUEdWOWR4M2RwYTQzOUZ5M1M2T2ExSngzbzM0bENYaVBHSmlIVk9tcURaVF90emhHbHFGTDdSeHg0aWpVdTgzZWlTYUlZS3g2ckxmSXVNOEFlMEhvbTZNLWxQX1dTbjd5RFNNUmxGVjRsVGthQ1JOQmliZ3hfakhUYmRETnBpY9IBsAFBVV95cUxPV0xCc0c5d3YzMzB0Sk92bGwxR1dER0lER3k5V2pGZUFyWUdBOEl1YU1ObmswM3F3by14bE1lLUM5WUdra2lUQU5BZEZHNTkxdGhKc1JKMHV6Yzl2ZTRZc2lobWpCajhIdlkzM29QbzRZR2V1OTU3SmFQcE1nclJTaWN0V2IwZnBlV2RVWkdLdzZRaF9SLWNzczR5bzF4ZlVBeUpKTFpIXzRnRjN4VzYtSQ?oc=5",
      "nivel": "B",
      "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "El debate migratorio de 2027 se centra en retornos y control de fronteras",
-   "resumen": "Las formaciones políticas perfilan sus posiciones ante las exigencias de endurecimiento en la política de extranjería. Conceptos como las devoluciones forzosas y la prioridad para nacionales cobran protagonismo en la agenda parlamentaria.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana16",
-   "seccion": "espana",
-   "titulo": "Frente Amplio exige a Feijóo que sea \"valiente\" y condene como Macron y Le Pen el \"ataque al Derecho Internacional\" de Trump a Cuba",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbWVKRzRjUVpabDY0Q2RRMDZUVHZCM2ZhbE5lS2dnc2hYV05ORklHRERZa1RjYlZ1ckNhLXQ2TWJGRTBjR3ZwWFZyaWRxcmNaUnRWaGFCdU1ydlVQVldKX3RHMjJXNTNRVV9yT0JBWWo0X1k2bV9aa1VZVW41cXhfaVlnUkV2bERWaEp0cGJEQkFReW1KWWNTT1hWb0ttaGZlTHZuZTdLZ0FqalJVdlVON3RyU1kyLXZ2ZEk5cGxXZjdIZ3JxYlEyVXhRektPd2YxTzBpMXZ3d2NscWxiT3JnTUxDTTcxcFpVeXZxMkVTenlGVG81VFFxZ2dVRndRZDBw?oc=5",
-   "medio": "Gobierno y Congreso",
-   "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Europa Press Nacional",
-     "titulo": "Frente Amplio llama \"cobarde\" a Feijóo ante el ataque de Trump a Cuba: \"No ha sido capaz de hacer lo que hizo Le Pen\"",
-     "url": "https://www.europapress.es/nacional/noticia-frente-amplio-llama-cobarde-feijoo-ataque-trump-cuba-no-sido-capaz-hacer-hizo-le-pen-20261231112652.html",
-     "nivel": "A",
-     "resumen": "La diputada de Frente Amplio Verónica Martínez Barbero ha acusado este jueves al líder del PP, Alberto Núñez Feijóo, de ser \"cobarde\" ante el ataque del presidente estadounidense, Donald Trump, a Cuba y le ha reprochado que no haya sido capaz de condenarlo com"
     },
     {
      "medio": "Gobierno y Congreso",
-     "titulo": "Frente Amplio exige a Feijóo que sea \"valiente\" y condene como Macron y Le Pen el \"ataque al Derecho Internacional\" de Trump a Cuba",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNbWVKRzRjUVpabDY0Q2RRMDZUVHZCM2ZhbE5lS2dnc2hYV05ORklHRERZa1RjYlZ1ckNhLXQ2TWJGRTBjR3ZwWFZyaWRxcmNaUnRWaGFCdU1ydlVQVldKX3RHMjJXNTNRVV9yT0JBWWo0X1k2bV9aa1VZVW41cXhfaVlnUkV2bERWaEp0cGJEQkFReW1KWWNTT1hWb0ttaGZlTHZuZTdLZ0FqalJVdlVON3RyU1kyLXZ2ZEk5cGxXZjdIZ3JxYlEyVXhRektPd2YxTzBpMXZ3d2NscWxiT3JnTUxDTTcxcFpVeXZxMkVTenlGVG81VFFxZ2dVRndRZDBw?oc=5",
+     "titulo": "Los retos del presidente Feijóo: de Ceuta a Cuba, pasando por la financiación autonómica",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWdHVmVVakhKeGZ0bXpfRUUtZ2lyM2s4RVktSXZ1YWVpQ1FadFM3MTNpUEdWOWR4M2RwYTQzOUZ5M1M2T2ExSngzbzM0bENYaVBHSmlIVk9tcURaVF90emhHbHFGTDdSeHg0aWpVdTgzZWlTYUlZS3g2ckxmSXVNOEFlMEhvbTZNLWxQX1dTbjd5RFNNUmxGVjRsVGthQ1JOQmliZ3hfakhUYmRETnBpY9IBsAFBVV95cUxPV0xCc0c5d3YzMzB0Sk92bGwxR1dER0lER3k5V2pGZUFyWUdBOEl1YU1ObmswM3F3by14bE1lLUM5WUdra2lUQU5BZEZHNTkxdGhKc1JKMHV6Yzl2ZTRZc2lobWpCajhIdlkzM29QbzRZR2V1OTU3SmFQcE1nclJTaWN0V2IwZnBlV2RVWkdLdzZRaF9SLWNzczR5bzF4ZlVBeUpKTFpIXzRnRjN4VzYtSQ?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "Frente Amplio pide a Feijóo que condene las medidas de Trump sobre Cuba",
-   "resumen": "La formación política reclamó al líder del Partido Popular un pronunciamiento explícito de rechazo a las acciones de Washington contra el gobierno cubano. El grupo demanda que la postura española coincida con las críticas emitidas por dirigentes de otros países europeos.",
+   "titulo_es": "La financiación autonómica y Ceuta marcan las prioridades del nuevo curso",
+   "resumen": "El inicio del año político fija la revisión del modelo fiscal autonómico y la protección de los territorios fronterizos como temas centrales de debate. Estos asuntos formarán parte de la agenda que deberá asumir el próximo Gobierno.",
    "con_modelo": true
   },
   {
-   "id": "espana31",
+   "id": "espana13",
    "seccion": "espana",
-   "titulo": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España",
-   "url": "https://www.elconfidencial.com/espana/2027-01-01/temporal-lluvias-nieve-viento-espana-1tps_4496929/",
-   "medio": "El Confidencial",
-   "nivel": "B",
-   "img": "https://images.ecestaticos.com/bZb8SGpZqhZGRNeI01vjjcxK6RQ=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Feb3%2F52f%2F565%2Feb352f56525b5f957a61f3cf4d45cd6c.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "El Confidencial",
-     "titulo": "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de España",
-     "url": "https://www.elconfidencial.com/espana/2027-01-01/temporal-lluvias-nieve-viento-espana-1tps_4496929/",
-     "nivel": "B",
-     "resumen": "Precipitaciones persistentes afectarán al noroeste, con nieve en cotas altas pirenaicas, rachas intensas y heladas en amplias zonas del interior"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Temporal de lluvia, viento y nieve en zonas de montaña del norte",
-   "resumen": "Un frente meteorológico adverso deja precipitaciones continuas en el cuadrante noroeste y nevadas en cotas altas de los Pirineos. El pronóstico meteorológico prevé además fuertes rachas de viento y heladas en zonas del interior peninsular.",
-   "con_modelo": true
-  },
-  {
-   "id": "espana6",
-   "seccion": "espana",
-   "titulo": "El euro cumple 25 años en nuestros bolsillos",
-   "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20270101/11716980/euro-cumple-25-anos-bolsillos.html",
-   "medio": "La Vanguardia",
-   "nivel": "B",
-   "img": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2017/02/17/5fa3cd3f27ff3.jpeg",
+   "titulo": "Casa Real felicita el año nuevo y reivindica la convivencia, el respeto y la construcción de un \"futuro compartido\"",
+   "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html",
+   "medio": "Europa Press",
+   "nivel": "A",
+   "img": "https://img.europapress.es/fotoweb/fotonoticia_20270101131706_120.jpg",
    "fiab": "confirmada",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "20minutos",
-     "titulo": "El euro cumple hoy 25 años como moneda: así cambió la economía española",
-     "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/euro-cumple-veinticinco-anos-cambiado-moneda-espanola_7079203_0.html",
-     "nivel": "B",
-     "resumen": "La divisa europea ha aportado estabilidad de precios frente a las devaluaciones recurrentes de la peseta y acceso al crédito que antes era más difícil de conseguir en solitario."
+     "medio": "Europa Press",
+     "titulo": "Casa Real felicita el año nuevo y reivindica la convivencia, el respeto y la construcción de un \"futuro compartido\"",
+     "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html",
+     "nivel": "A",
+     "resumen": "La Casa Real ha felicitado el año nuevo y ha reivindicado valores como \"la convivencia\" y \"el respeto\" entre ciudadanos, y ha abogado de este modo por la \"construcción de un futuro compartido\"."
     },
     {
-     "medio": "La Vanguardia",
-     "titulo": "El euro cumple 25 años en nuestros bolsillos",
-     "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20270101/11716980/euro-cumple-25-anos-bolsillos.html",
-     "nivel": "B",
-     "resumen": "El 1 de enero de 2002, doce países estrenaron billetes y monedas comunes. Un cuarto de siglo después, rememoramos lo que representó dejar de contar en pesetas y cuestionamos los mitos que aún rodean la puesta en circulación del euro"
+     "medio": "Europa Press Nacional",
+     "titulo": "Casa Real felicita el año nuevo y reivindica la convivencia, el respeto y la construcción de un \"futuro compartido\"",
+     "url": "https://www.europapress.es/nacional/noticia-casa-real-felicita-ano-nuevo-reivindica-convivencia-respeto-construccion-futuro-compartido-20270101131706.html",
+     "nivel": "A",
+     "resumen": "La Casa Real ha felicitado el año nuevo y ha reivindicado valores como \"la convivencia\" y \"el respeto\" entre ciudadanos, y ha abogado de este modo por la \"construcción de un futuro compartido\"."
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El euro cumple 25 años desde su entrada en circulación como divisa común",
-   "resumen": "Doce países de la Unión Europea comenzaron a emplear las monedas y billetes comunitarios el 1 de enero de 2002. El aniversario conmemora el abandono de las monedas nacionales, entre ellas la peseta, y el asentamiento del marco económico común.",
+   "titulo_es": "La Casa Real apela a la convivencia y al respeto en su felicitación de Año Nuevo",
+   "resumen": "La jefatura del Estado emitió un mensaje institucional en el que instó a consolidar valores cívicos y preservar los marcos de convivencia compartida. El comunicado enfatizó la importancia de asegurar un proyecto común entre los ciudadanos.",
    "con_modelo": true
   },
   {
-   "id": "canarias5",
+   "id": "espana10",
+   "seccion": "espana",
+   "titulo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
+   "url": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
+   "medio": "El País",
+   "nivel": "B",
+   "img": "https://imagenes.elpais.com/resizer/v2/CNVBAPQV3NB6JNYUYLEE4JX6H4.jpg?auth=dda15cafa8ccceaa80f4e8a9e833b6ae71fd54af6f2a17b55eea1523035b65da",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "El País",
+     "titulo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
+     "url": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
+     "nivel": "B",
+     "resumen": "La todavía directora de la Agencia Española del Medicamento asumirá el cargo la próxima primavera"
+    },
+    {
+     "medio": "Cinco Días",
+     "titulo": "María Jesús Lamas, de las páginas de la Espasa a lo más alto de la sanidad europea",
+     "url": "https://cincodias.elpais.com/opinion/2027-01-02/maria-jesus-lamas-de-las-paginas-de-la-espasa-a-lo-mas-alto-de-la-sanidad-europea.html",
+     "nivel": "B",
+     "resumen": "La todavía directora de la Agencia Española del Medicamento asumirá el cargo la próxima primavera"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "María Jesús Lamas asumirá la dirección de los organismos de sanidad europea",
+   "resumen": "La actual responsable de la Agencia Española del Medicamento dejará su cargo estatal para integrarse en la cúpula de las autoridades sanitarias comunitarias. Su incorporación formal a la estructura europea se producirá la próxima primavera.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias10",
    "seccion": "canarias",
-   "titulo": "ÚLTIMA HORA | Una mujer resulta herida tras ser atropellada por una guagua en Las Palmas de Gran Canaria",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkd2SkVLREt2Wk9KaTBGME9PbllhUGF6RzU2T3d6QWNCbjdyZmU3eDhVZ1FleDBTWk1iOUprZjdDaThUdUNSNU41bzJjTlp2QmdBTWg4Wjd5ZlZmQklDQU91cjJaRUlDZ04ydm80NDRFazRKc2w4ZkhEaUo0dmpJRll6UGhKZmNWbnRPeTJUQmpHSUxjX25INF9kQmZWcmdnOGhyVXRCR0hRSldWNDl0c0dVTUZMY1ZZQmo1NlhBOHYtdw?oc=5",
-   "medio": "Google News · Canarias actualidad",
+   "titulo": "Rescatan a 155 personas de un cayuco al sur de El Hierro",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2l3NnVfWEFqYVNkbGpOa1BxeUt1SzQ5VTF0ZGlWMW9MTnlVNjJKM2ZoQ2lRSlF5dWltTjFOZ3dsQ3p1eU8xLXlWSlExR2xnWU9Ud0tZVldDYlJkZVRjUlpMWnNtSVpGNko2WEJlcFFYRjVLRE5SZnlodFhmTXN2eDBvQXpodGZDM0QwVnhVd2QtWVVOQTRURG00dWhVU0VIZkJtZVFjcWs3OHdJVGRueDlOcllXZw?oc=5",
+   "medio": "Canarias cayucos y Salvamento",
    "nivel": "B",
    "img": "",
    "fiab": "confirmada",
    "alarma": 2,
    "versiones": [
     {
-     "medio": "La Provincia",
-     "titulo": "Una guagua atropella a una mujer en la avenida Mesa y López de Las Palmas de Gran Canaria",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWUwzQ0ZRRnMwczBGVW83SEh1cVZNT2pZY2pkcWh0YVhsRWpCZUNqZFJEenN2OXBCNGhXT2trbFhDN1lIb3lSLUVmWHQ4VFlXLTBKdXgyM3NIY1JZUFNMNE5xZEZxb1VQZzdzVWhoeFkyVHZuNGQyYzdrb2dzNEV1VkdISEtORjQ5WDEyVmwxalF0Ync3RkpjNF9xMWZ2LVR4cFg0WURvRzNDaUZEcmgyOHVLSm1fbnPSAbwBQVVfeXFMT05Od0ZHT2U2VUtXVWFzMjFVMFR5OGpCZVBlNXJ2OTUwSmRmRDlaT0tFS3dMZE4zc2JsaWNvNF83V2c3cFI3SUNmOVl4ZTVNTk5RUkNaXzQ2RHdhVlhReDdSckhCMU9hOWdxcF8welFkNTAtUlVrdk16MHpIX2wtVFhsQ3ByTEdNTEFINVZ3ZURVNm92bHR1Q29EdGV6b0x5TjBZc08tVW55YzJCZENHMTc3NWpQeDBwXzFZdk8?oc=5",
+     "medio": "Google News · Canarias migración",
+     "titulo": "Rescatan a 155 inmigrantes que iban a bordo de un cayuco a la deriva al sur de El Hierro",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXRINXREalZFcDd4Sm9ma3BzWElfNmoya29wMmh5cDJZei1zLVZaOXdHLWtFR2F4Znd0bUtjQTRKa2pTT3pHX1V5NXBRbUdjbmhoNkJtVHpDc0ViUldKU1BLREtEQjl5aVFnNnowMEJQdm9ONGdwQWFXNjVHZWlRclBSUi1IbmVjLXFjbTN4NnF6aUYtanJHSldmYkU1OHNLTDhZZHBHdTBmYlpUcU05MktGWdIBuAFBVV95cUxPM3pHUk55c05HeXh6WW1DX0xjZTZ6ZnNIX2x3OEhSLUpHbUxHNjFSbEZqaXJxb290RlUzWTRid2QtUUl5ZnR0QTJUMFhOSlRPQ1lwYVlzOV9lZUx0WTU3RGlHNUZtdWNaYlJ6M0N2QjNBMGh2N3RLQnYwaTRWLTE2czFSaUZJRndnbWhFT3RFUUdKX2hXdmdNaWhSamFFVG1iejM5S1lSRWRuX2lQSnljM2dDMjkwSDgw?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
-     "medio": "Canarias Ahora",
-     "titulo": "Herida una mujer tras ser atropellada por una guagua en la avenida José Mesa y López",
-     "url": "https://www.eldiario.es/canariasahora/sucesos/herida-mujer-atropellada-guagua-avenida-jose-mesa-lopez_1_13768205.html",
-     "nivel": "B",
-     "resumen": "La afectada tuvo que ser trasladada en ambulancia medicalizada al Hospital Universitario de Gran Canaria Doctor Negrín Una mujer ha resultado herida de carácter moderado después de ser atropellada por una guagua este jueves mientras cruzaba por la avenida José"
-    },
-    {
-     "medio": "Google News · Canarias actualidad",
-     "titulo": "ÚLTIMA HORA | Una mujer resulta herida tras ser atropellada por una guagua en Las Palmas de Gran Canaria",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkd2SkVLREt2Wk9KaTBGME9PbllhUGF6RzU2T3d6QWNCbjdyZmU3eDhVZ1FleDBTWk1iOUprZjdDaThUdUNSNU41bzJjTlp2QmdBTWg4Wjd5ZlZmQklDQU91cjJaRUlDZ04ydm80NDRFazRKc2w4ZkhEaUo0dmpJRll6UGhKZmNWbnRPeTJUQmpHSUxjX25INF9kQmZWcmdnOGhyVXRCR0hRSldWNDl0c0dVTUZMY1ZZQmo1NlhBOHYtdw?oc=5",
+     "medio": "Canarias cayucos y Salvamento",
+     "titulo": "Rescatan a 155 personas de un cayuco al sur de El Hierro",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2l3NnVfWEFqYVNkbGpOa1BxeUt1SzQ5VTF0ZGlWMW9MTnlVNjJKM2ZoQ2lRSlF5dWltTjFOZ3dsQ3p1eU8xLXlWSlExR2xnWU9Ud0tZVldDYlJkZVRjUlpMWnNtSVpGNko2WEJlcFFYRjVLRE5SZnlodFhmTXN2eDBvQXpodGZDM0QwVnhVd2QtWVVOQTRURG00dWhVU0VIZkJtZVFjcWs3OHdJVGRueDlOcllXZw?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
-   "destacada": false,
+   "destacada": true,
    "denso": false,
-   "titulo_es": "Una mujer resulta herida tras ser atropellada por una guagua en Las Palmas de Gran Canaria",
-   "resumen": "Los servicios de emergencias atendieron a una mujer de diversa consideración tras sufrir un atropello por un transporte público en la capital grancanaria. La Policía Local intervino para asegurar la zona e iniciar la investigación del suceso.",
+   "titulo_es": "Salvamento Marítimo rescata a 155 migrantes a bordo de un cayuco a la deriva en El Hierro",
+   "resumen": "Efectivos de Salvamento Marítimo interceptaron y auxiliaron a 155 personas que navegaban al sur de la isla de El Hierro. La embarcación se encontraba a la deriva antes de ser trasladada a puerto para la atención de los ocupantes.",
    "con_modelo": true
   },
   {
-   "id": "canarias0",
+   "id": "canarias6",
    "seccion": "canarias",
-   "titulo": "Clavijo llama a la unidad para defender los derechos de Canarias ante el nuevo Gobierno de España y en la UE",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2lsR1VFZnhQQ2J2MFJENHNSamFuTkpUbWNjbkJJZS1TdHBPZzdCejRacldnU0tjcjVZeDlKLVVsb3p0Z3BuTWdfaXZwLVliU2R2UUkxeEZzYWZRVzVtNXNGMWFHeWZRQ0pRVE45dHh3dnUyT1RJWEZ2bTVIU283MFlNMm1vUTZWRjJPeHV6SFpPSmZDVEFGSGg5ay15TGk20gGmAUFVX3lxTFBzNnlNSVZGSThMOEU3QklYMWpETG1HWWVRQVZvSlNQaUdKTlVNNzZzS1hRdy1SaGNjalBqcmFkVXNMNUdBNTBYQkRubld2Wmh0VURfRUNvRVhpVFJULXY1RGxSOEFCbDZXanhfQWtXWm9IUXpVeEVXb0pxUmc5TmZITzhZb25nVnlTd191YmNFNmoxRC1tN3gxb28tcDZERmVXVk1nZEE?oc=5",
-   "medio": "Gobierno de Canarias",
-   "nivel": "B",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "La Provincia",
-     "titulo": "Fernando Clavijo llama a la unidad para defender los derechos de Canarias ante el nuevo Gobierno de España y en la UE",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFhSTFBpdFBBeVRWOVlUbGc4SkppQU1wWlBKY0p6THJsVEdSTmRhTDAybUhCTDF2U2Jad1VWMG00NWllSjJPZVI4bU95VVNvemhFclpRaTZHWjlpMU9kRjZtcHZ3cVRPM3o1Q0c3dTBRNEhMNjZfVHpjX1hNTUZCTXZETzBXaE9IZm1mQnN1RkVzUzZyTDhuU18xREpxOG5lWlHSAacBQVVfeXFMT3U3WTd4bUFINS0wSWpNeFZJVW9pT1JGSXZPaXZnRnN1S0llajk5X0J0WjlRc3I1enVTWFZyejZybWJTTmlBVWV5RmIxZHdQRk1vV0xVV3RRdzlwam4tbHFfVmxkVWY3SUVmUkxTRGs0YklRNU82MmRTczAtajVfTmplSmtSUE9MamlFS2Z5QUVDRFU5NnNPUXR6VmVOWGFfTkQtRzJKa1k?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "Diario de Avisos",
-     "titulo": "Clavijo llama a la unidad para defender los derechos de Canarias ante el nuevo Gobierno de España y en la UE",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/clavijo-presidente-de-canarias-discurso-de-fin-de-ano/",
-     "nivel": "B",
-     "resumen": "En su discurso de fin de año, reivindica los avances en empleo, dependencia, servicios esenciales y vivienda para “garantizar el derecho de los canarios a permanecer en su tierra”"
-    },
-    {
-     "medio": "Google News · Canarias política",
-     "titulo": "Fernando Clavijo llama a la unidad para defender los derechos de Canarias ante el nuevo Gobierno de España y en la UE",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdFhSTFBpdFBBeVRWOVlUbGc4SkppQU1wWlBKY0p6THJsVEdSTmRhTDAybUhCTDF2U2Jad1VWMG00NWllSjJPZVI4bU95VVNvemhFclpRaTZHWjlpMU9kRjZtcHZ3cVRPM3o1Q0c3dTBRNEhMNjZfVHpjX1hNTUZCTXZETzBXaE9IZm1mQnN1RkVzUzZyTDhuU18xREpxOG5lWlHSAacBQVVfeXFMT3U3WTd4bUFINS0wSWpNeFZJVW9pT1JGSXZPaXZnRnN1S0llajk5X0J0WjlRc3I1enVTWFZyejZybWJTTmlBVWV5RmIxZHdQRk1vV0xVV3RRdzlwam4tbHFfVmxkVWY3SUVmUkxTRGs0YklRNU82MmRTczAtajVfTmplSmtSUE9MamlFS2Z5QUVDRFU5NnNPUXR6VmVOWGFfTkQtRzJKa1k?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    },
-    {
-     "medio": "Gobierno de Canarias",
-     "titulo": "Clavijo llama a la unidad para defender los derechos de Canarias ante el nuevo Gobierno de España y en la UE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2lsR1VFZnhQQ2J2MFJENHNSamFuTkpUbWNjbkJJZS1TdHBPZzdCejRacldnU0tjcjVZeDlKLVVsb3p0Z3BuTWdfaXZwLVliU2R2UUkxeEZzYWZRVzVtNXNGMWFHeWZRQ0pRVE45dHh3dnUyT1RJWEZ2bTVIU283MFlNMm1vUTZWRjJPeHV6SFpPSmZDVEFGSGg5ay15TGk20gGmAUFVX3lxTFBzNnlNSVZGSThMOEU3QklYMWpETG1HWWVRQVZvSlNQaUdKTlVNNzZzS1hRdy1SaGNjalBqcmFkVXNMNUdBNTBYQkRubld2Wmh0VURfRUNvRVhpVFJULXY1RGxSOEFCbDZXanhfQWtXWm9IUXpVeEVXb0pxUmc5TmZITzhZb25nVnlTd191YmNFNmoxRC1tN3gxb28tcDZERmVXVk1nZEE?oc=5",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Clavijo reclama unidad para exigir los derechos de Canarias ante el Estado y la UE",
-   "resumen": "El presidente del Gobierno de Canarias apeló a la cohesión política regional para negociar con el Ejecutivo central y las instituciones comunitarias. El mandatario insistió en que el Archipiélago debe hacer valer sus fueros económicos y su condición ultraperiférica.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias2",
-   "seccion": "canarias",
-   "titulo": "2027 comienza en Canarias con lluvias y fuerte oleaje",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHB4LXNtV1h4NUoxU0Q0RmJXNkEwT0dKQ3FNQ09XM0lIa1M0bWU4OExVdzU0TUY4Y3djZFFnMWhSQjJRcl9DOHlRNWdDcXF5Zk16Q29EZG5xT0dXUEZnUlUta3UyR0F4MXlPckJEVGRfNUVoZEcxWWdMSDhkZ0NiMXZ3ZU1BT3ZmTHl5clp0UVpaUQ?oc=5",
-   "medio": "RTVC",
-   "nivel": "A",
-   "img": "",
-   "fiab": "confirmada",
-   "alarma": 1,
-   "versiones": [
-    {
-     "medio": "RTVC",
-     "titulo": "2027 comienza en Canarias con lluvias y fuerte oleaje",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHB4LXNtV1h4NUoxU0Q0RmJXNkEwT0dKQ3FNQ09XM0lIa1M0bWU4OExVdzU0TUY4Y3djZFFnMWhSQjJRcl9DOHlRNWdDcXF5Zk16Q29EZG5xT0dXUEZnUlUta3UyR0F4MXlPckJEVGRfNUVoZEcxWWdMSDhkZ0NiMXZ3ZU1BT3ZmTHl5clp0UVpaUQ?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Canarias avisos",
-     "titulo": "Canarias se pone en prealerta por un potente mar de fondo con olas de hasta 4 metros",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JSmE0YjlRYll2OU1ZMGlrMmN1WWMzOElmejhUc3dCTEpDdXZKUHpvbW9KdjdUWFVncUI5S0huQWRsbW9tOElOcTVaa0NkS0tWSE1RVWZJQl9yd3ZyWFhUOGludUlmZkRqRmNmYWkwb1B4Vzh6Wlg1YTlXREs?oc=5",
-     "nivel": "A",
-     "resumen": ""
-    },
-    {
-     "medio": "Diario de Avisos",
-     "titulo": "Canarias comienza 2027 con prealerta por fuerte oleaje: las olas superarán los 4 metros",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/prealerta-fuerte-oleaje-en-canarias/",
-     "nivel": "B",
-     "resumen": "El Gobierno activa la medida en todas las islas ante el empeoramiento del estado del mar"
-    }
-   ],
-   "destacada": false,
-   "denso": true,
-   "titulo_es": "Canarias inicia el año con temporal de lluvias intensas y fuerte oleaje costero",
-   "resumen": "Las islas han recibido el nuevo año bajo condiciones meteorológicas adversas caracterizadas por precipitaciones generalizadas y mala mar. Los servicios de emergencias mantienen el seguimiento de las costas ante el riesgo de incidencias marítimas.",
-   "con_modelo": true
-  },
-  {
-   "id": "canarias8",
-   "seccion": "canarias",
-   "titulo": "Canarias cierra un 2026 marcado por la histórica visita del Papa, la crisis del 'Hondius' y la reactivación migratoria",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2tzaDc5eVQ5NmxPZVVCYVQ4VnlVV3B6d2dZRWxlTnlLZkRKamdFejVySnNUZDloQzF2R3NoSER1YkFCejhCZ2VLNy1wM0hxR3I1Rkg2TTEyWlA0STlBOVhpZDEzNDNkR0FkM3UzWkNfalJxd0d0UG1EVzYyb2VFcXJrZzl4NC1uaGZVeTVDdUx5Umh6OUtLbTg2eWVPZW9wS3fSAacBQVVfeXFMTVZackI5anZOOFpvc1Njem9PcTlJVjRrcFNhcUtMVlE3MXZwd0FBdnNoOWZNbENSSkJyTVdGY0xNdTNEQzA0RGxpTC1XNV9ZcDVhOEJ4VHdNamFPeE9adU54MVppaVhqMUdzT2hXWk9hbkd3dTJ5a3RxSjJ1WjI1N0N2dVU0SW1lMmVTV0dPVlNlb2dqUGRQZWswZ0hiblU1RFdJNVpEZ28?oc=5",
+   "titulo": "Feijóo contacta con los nacionalistas canarios para negociar su investidura",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanlSeno4Qjh5dTVSbDJyS21QMGxYN3ozWVpIVjM0Ym5TNzRuMDktaktnUUtYY2hTRHFEeEZLcHZsVHJHWDRILXJUME9vRnlFZDJWNFBjcTdsT3FjbWpZV0kzYUdLZ2RPaURNUjJKc0JvQk82RGpmYTNPM01aaXJQcnVVOEx4U3ByVWxoMHhGOUxCR0xEZXhHWHk3eVRqdmVsVlFsd1VsS3JYRmlDZFHSAbMBQVVfeXFMTlNPZmFWODFJcWd5MlV1anVTMC1JMlFuTUJ5WjFPdVZGTXNqTnVMQTBhSzVMNFNWdmhhTDFzd1RoUHlmTTVXWXRya1Rua2VMSnJkY0F4cDhGSjhSb1RxdkxRWmRlZ3U5SVNhelB2SUR0VEw1VHJkWDVJMThtaDhZdmU3WTJBUUtvUnVaZlVGNEw3dS03NjZpZHlxMjVoQi13NHB6eHotdndGNjRJU1k3NEhISmc?oc=5",
    "medio": "Google News · Canarias política",
    "nivel": "B",
    "img": "",
@@ -1369,99 +1263,206 @@
    "alarma": 1,
    "versiones": [
     {
-     "medio": "Diario de Avisos",
-     "titulo": "La visita del papa León XIV, el crucero del hantavirus o la crisis migratoria: las grandes noticias que marcaron el 2026 en Canarias",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/grandes-noticias-de-canarias-en-2026/",
-     "nivel": "B",
-     "resumen": "Además, el archipiélago avanzó en la cogestión aeroportuaria, acordó un nuevo FDCAN y reivindicó el 'decreto Canarias'"
-    },
-    {
-     "medio": "Google News · Canarias migración",
-     "titulo": "Cayucos, un crucero con hantavirus y la visita del Papa: el año que puso a prueba a Canarias",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0lfUFQ2cjFsc1JvckxqT3ZXTlhDdUdiRGpvNnc1OUlkMlhCWEt0Um5paHB1bkc5WWFJQ1lzUEdzOXhZWk1JdHUwbFpIaU4wVUQwQThFRExVYlNXRHFEQmNnLWk4ZkQ4bDRxaWNHLW9ZT0pPb183Sm54bHRJOUxVS241Mnh1c2RwcnVlNVNPd3BlVHJoOFdnd1dYMWxFSWx4YTZNNy10NjAzbHBBejNtZ083YTdFWDFKcHZGWmVlcURCcmhfLThaN1djWjM0Y0VGaG000gHnAUFVX3lxTE5OMzRhYWJodWtsT3RoeTVXbFJUemJ0M3VtcU14cUI1a0YtalRxaXhoMTJNZENEMERlcTBiRTVoVmpyeE5oaWMwaWlCOXhLaHpBb3FzZDJFbWhVYTBnUUJncDE0dnpJTE5KWEtXT0dfbmZJZGpUNGhZTjQ4dmRWYzZMZnFvd3RHbGNqNUVhSDRIdUZuS1pXR254bndUcThNZVRQSEp6NjZlcHdWU1F6X2U2dndLWWpuTS1fLTNfTDRnNmd3eUNXckMxRldXRWpodE9jMk9NR01LZGV5ZVlhczcwVmZzZEVUaw?oc=5",
+     "medio": "Google News · Canarias política",
+     "titulo": "Feijóo contacta con los nacionalistas canarios para negociar su investidura",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanlSeno4Qjh5dTVSbDJyS21QMGxYN3ozWVpIVjM0Ym5TNzRuMDktaktnUUtYY2hTRHFEeEZLcHZsVHJHWDRILXJUME9vRnlFZDJWNFBjcTdsT3FjbWpZV0kzYUdLZ2RPaURNUjJKc0JvQk82RGpmYTNPM01aaXJQcnVVOEx4U3ByVWxoMHhGOUxCR0xEZXhHWHk3eVRqdmVsVlFsd1VsS3JYRmlDZFHSAbMBQVVfeXFMTlNPZmFWODFJcWd5MlV1anVTMC1JMlFuTUJ5WjFPdVZGTXNqTnVMQTBhSzVMNFNWdmhhTDFzd1RoUHlmTTVXWXRya1Rua2VMSnJkY0F4cDhGSjhSb1RxdkxRWmRlZ3U5SVNhelB2SUR0VEw1VHJkWDVJMThtaDhZdmU3WTJBUUtvUnVaZlVGNEw3dS03NjZpZHlxMjVoQi13NHB6eHotdndGNjRJU1k3NEhISmc?oc=5",
      "nivel": "B",
      "resumen": ""
     },
     {
-     "medio": "Google News · Canarias política",
-     "titulo": "Canarias cierra un 2026 marcado por la histórica visita del Papa, la crisis del 'Hondius' y la reactivación migratoria",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2tzaDc5eVQ5NmxPZVVCYVQ4VnlVV3B6d2dZRWxlTnlLZkRKamdFejVySnNUZDloQzF2R3NoSER1YkFCejhCZ2VLNy1wM0hxR3I1Rkg2TTEyWlA0STlBOVhpZDEzNDNkR0FkM3UzWkNfalJxd0d0UG1EVzYyb2VFcXJrZzl4NC1uaGZVeTVDdUx5Umh6OUtLbTg2eWVPZW9wS3fSAacBQVVfeXFMTVZackI5anZOOFpvc1Njem9PcTlJVjRrcFNhcUtMVlE3MXZwd0FBdnNoOWZNbENSSkJyTVdGY0xNdTNEQzA0RGxpTC1XNV9ZcDVhOEJ4VHdNamFPeE9adU54MVppaVhqMUdzT2hXWk9hbkd3dTJ5a3RxSjJ1WjI1N0N2dVU0SW1lMmVTV0dPVlNlb2dqUGRQZWswZ0hiblU1RFdJNVpEZ28?oc=5",
+     "medio": "Gobierno de Canarias",
+     "titulo": "Feijóo contacta con los nacionalistas canarios para negociar su investidura",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanlSeno4Qjh5dTVSbDJyS21QMGxYN3ozWVpIVjM0Ym5TNzRuMDktaktnUUtYY2hTRHFEeEZLcHZsVHJHWDRILXJUME9vRnlFZDJWNFBjcTdsT3FjbWpZV0kzYUdLZ2RPaURNUjJKc0JvQk82RGpmYTNPM01aaXJQcnVVOEx4U3ByVWxoMHhGOUxCR0xEZXhHWHk3eVRqdmVsVlFsd1VsS3JYRmlDZFHSAbMBQVVfeXFMTlNPZmFWODFJcWd5MlV1anVTMC1JMlFuTUJ5WjFPdVZGTXNqTnVMQTBhSzVMNFNWdmhhTDFzd1RoUHlmTTVXWXRya1Rua2VMSnJkY0F4cDhGSjhSb1RxdkxRWmRlZ3U5SVNhelB2SUR0VEw1VHJkWDVJMThtaDhZdmU3WTJBUUtvUnVaZlVGNEw3dS03NjZpZHlxMjVoQi13NHB6eHotdndGNjRJU1k3NEhISmc?oc=5",
      "nivel": "B",
      "resumen": ""
     }
    ],
    "destacada": false,
-   "denso": true,
-   "titulo_es": "Canarias despide el año con alta presión migratoria y tensión sociopolítica",
-   "resumen": "El balance del año concluye con cifras históricas en la ruta migratoria atlántica y episodios de fricción institucional como la crisis del barco Hondius. El Archipiélago mantiene abiertas las demandas de derivación de menores y apoyo presupuestario estatal.",
+   "denso": false,
+   "titulo_es": "Feijóo abre contactos con partidos nacionalistas canarios para negociar su investidura",
+   "resumen": "El Partido Popular ha iniciado conversaciones con representantes de las fuerzas nacionalistas del archipiélago para evaluar apoyos parlamentarios. Los contactos forman parte de la ronda previa a las negociaciones para conformar gobierno.",
    "con_modelo": true
   },
   {
-   "id": "canarias6",
+   "id": "canarias9",
    "seccion": "canarias",
-   "titulo": "La línea 1 del tranvía de Tenerife estará operativa toda la noche de Fin de Año, con dos paradas fuera de servicio",
-   "url": "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/linea-1-tranvia-tenerife-servicio-31-de-diciembre-1-de-enero-frecuencias_1_13768777.html",
+   "titulo": "El PSOE de Canarias afea el tono triunfalista de Clavijo y reprocha que su Gobierno \"no ha mejorado la vida de la gente\"",
+   "url": "https://www.eldiario.es/canariasahora/politica/psoe-canarias-fernando-clavijo_1_13769271.html",
    "medio": "Canarias Ahora",
    "nivel": "B",
-   "img": "https://static.eldiario.es/clip/0c39700b-f49a-4f7c-9183-9b5ccad6a99e_16-9-discover-aspect-ratio_default_0.jpg",
+   "img": "https://static.eldiario.es/clip/25857e15-6120-4475-bf86-d87956dba0f1_16-9-discover-aspect-ratio_default_0_x1201y351.jpg",
    "fiab": "confirmada",
    "alarma": 1,
    "versiones": [
     {
-     "medio": "RTVC",
-     "titulo": "El tranvía de Tenerife circulará toda la noche de Fin de Año con cambios en su recorrido",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY2pGY1ZybHBKVDNkTzNIMnpEbFJ6Rjhvbm1VNVQ4eGFFZ3RIaVdsRDNIV3A1bUY4bkEyZ2YyUzBvTThZZ1hGSDdNMEF2dEpacjRvTkRXc2thMUJ1QnRHb0Fsc240WnN6OEUzcWZ1UUFxSVdIS1U4MW9IVVN1M2dFbUJOMXBpZDREUGdEMURKaTVWMDR4LUdz?oc=5",
+     "medio": "Canarias Ahora",
+     "titulo": "El PSOE de Canarias afea el tono triunfalista de Clavijo y reprocha que su Gobierno \"no ha mejorado la vida de la gente\"",
+     "url": "https://www.eldiario.es/canariasahora/politica/psoe-canarias-fernando-clavijo_1_13769271.html",
+     "nivel": "B",
+     "resumen": "El presidente autonómico, entre las claves de su discurso de fin de año, aseguró que los expedientes en dependencia se resuelven ya “por debajo de los 90 días que establece la ley”, frente a los 782 del inicio del mandato. Sin embargo, el plazo legal es de 180"
+    },
+    {
+     "medio": "Gobierno de Canarias",
+     "titulo": "El PSOE de Canarias afea el tono triunfalista de Clavijo y reprocha que su Gobierno \"no ha mejorado la vida de la gente\"",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd09xdXNLZDBudDdublVuR1NjdVZ3WlhOaWpPMHVyRmpRTkRCdF9DeUxSWUhnNlBiY2UtUjZrUFd5SEVGdWdiMllNancwR3pxZy1SdXNvQmdHM0RPQ1R6V0ZscURJcXpaUmZoZGFaTUk5b1VEZzFHblRod1ZsaHZlT21TelhmRUw3S3FZdlVscEQxRlV4RW5odtIBngFBVV95cUxPdi1YYXNrUmdvbF94bnlKRFhiZ0tMT3NNUk5aakc0WVUySTliTmpKLUFaYkk5RlZiU0puWHNqci1GLUhGcEJ5MDgwNElWVmxVekIzZEtLT1NadW9uWUZjQVRGd2tBS1lXcFpsZzN3bDdvREtmaUhMYTh0aWEtb3RidjRtYnluRDJyQzV4VElCOEtlcGhzdnVaanE0ZHpiZw?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "El PSOE canario critica la gestión del Gobierno autonómico y el discurso de Fernando Clavijo",
+   "resumen": "El grupo socialista reprochó el balance de fin de año del presidente regional y sostuvo que sus medidas no han mejorado los servicios públicos. La controversia se centra principalmente en los tiempos de tramitación de los expedientes del sistema de dependencia.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias5",
+   "seccion": "canarias",
+   "titulo": "Las lluvias dan una tregua a Canarias, pero persisten el viento y el fuerte oleaje",
+   "url": "https://diariodeavisos.elespanol.com/2027/01/lluvias-canarias-viento-oleaje/",
+   "medio": "Diario de Avisos",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Canarias avisos",
+     "titulo": "Nochevieja en Canarias: lluvias débiles en el norte y viento fuerte sin alertas",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWs1NG1oZF9BQ29iRmdlOUQ2UFJKYlpKNkZyMkdOckF6Skhhd3dCN0hLZG9hLURVbEd1bzlNZHY0NXktbmVTUHAzbmZyRFNLbGE5bk1FRF9ka0dQZ093NXFFLTlfT0VuRjJUSXpQZnlkcW44bnN1QWE5YWpiOXMtRGF3?oc=5",
      "nivel": "A",
      "resumen": ""
     },
     {
-     "medio": "Canarias Ahora",
-     "titulo": "La línea 1 del tranvía de Tenerife estará operativa toda la noche de Fin de Año, con dos paradas fuera de servicio",
-     "url": "https://www.eldiario.es/canariasahora/tenerifeahora/sociedad/linea-1-tranvia-tenerife-servicio-31-de-diciembre-1-de-enero-frecuencias_1_13768777.html",
-     "nivel": "B",
-     "resumen": "Según ha informado la empresa pública, las frecuencias serán entre 15 y 20 minutos El conflicto del tranvía de Tenerife escala a una fase sombría con la difusión de los salarios de los trabajadores El tranvía de Tenerife contará con un servicio especial este 3"
-    },
-    {
      "medio": "Diario de Avisos",
-     "titulo": "Tranvía de Tenerife circulará toda la noche de Fin de Año con cambios en el servicio",
-     "url": "https://diariodeavisos.elespanol.com/2026/12/tranvia-de-tenerife-circulara-fin-de-ano/",
+     "titulo": "Las lluvias dan una tregua a Canarias, pero persisten el viento y el fuerte oleaje",
+     "url": "https://diariodeavisos.elespanol.com/2027/01/lluvias-canarias-viento-oleaje/",
      "nivel": "B",
-     "resumen": "Con frecuencias de entre 15 y 20 minutos"
+     "resumen": "Los termómetros oscilarán entre los 12 grados de mínima en Valverde y los 23 de máxima en San Sebastián de La Gomera"
     }
    ],
    "destacada": false,
    "denso": true,
-   "titulo_es": "El tranvía de Tenerife opera con servicios mínimos y dos paradas cerradas por huelga",
-   "resumen": "El transporte metropolitano tinerfeño mantuvo frecuencias especiales durante la Nochevieja en un contexto de conflicto laboral con su plantilla. La publicación no autorizada de retribuciones salariales ha endurecido las negociaciones con los trabajadores.",
+   "titulo_es": "Las lluvias remiten en Canarias mientras continúan activos los avisos por viento y oleaje",
+   "resumen": "El archipiélago experimenta una disminución en las precipitaciones, manteniéndose rachas de viento y fuerte alteración marítima. Las temperaturas registrarán valores mínimos cercanos a los 12 grados y máximas de hasta 23 grados.",
    "con_modelo": true
   },
   {
-   "id": "motion2",
+   "id": "canarias7",
+   "seccion": "canarias",
+   "titulo": "Dos emergencias médicas en pleno vuelo obligan a desviar dos aviones a Canarias",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGZKV2M2UDBnOXU3TXRLY0JFLWZOZ3I0bjhyQVVuRURraFl4dG9jX3RwbHYxcnZ2Qk8zdldQbUIxWlltdHZtZm02eVRIRjdSUW1mT0w1R0N5b0dCQV9vX05UQlBTczJZLU5ESm9LWGw3UU4wZE1CZGtkNWZQcFN1LU1xaWl5RGFHRE9WVDB6MUVCSTVGY3pNRTBlcjdFSmE0ODRidVlIVkxLd3EwclM3dzBabTNkUXlp0gG-AUFVX3lxTE1TcHhDY2RaUmJLTFhDaHVYdkF6TXgydzRQcFk3VVJqaHhBd1F0NDRIb0tyMkJpZFBweTRwQkZ0Q0h5c1VGY0VjYjMwMTJybkRsSUJKRElhUHgzQS1XSl82NGtCRzV3dUFQSWpUenZsam41Z2o0eW1fcHFkN2o3MWFpOG9nR0VpQV9SWEhqNVFhdzR2aGZwLUFydmY5Wk56Snl0V2dtRHZuWkp3a1JRbHFnZlFDMmxsX3Vyb3Q3MHc?oc=5",
+   "medio": "Canarias7",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 1,
+   "versiones": [
+    {
+     "medio": "Canarias7",
+     "titulo": "Dos emergencias médicas en pleno vuelo obligan a desviar dos aviones a Canarias",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGZKV2M2UDBnOXU3TXRLY0JFLWZOZ3I0bjhyQVVuRURraFl4dG9jX3RwbHYxcnZ2Qk8zdldQbUIxWlltdHZtZm02eVRIRjdSUW1mT0w1R0N5b0dCQV9vX05UQlBTczJZLU5ESm9LWGw3UU4wZE1CZGtkNWZQcFN1LU1xaWl5RGFHRE9WVDB6MUVCSTVGY3pNRTBlcjdFSmE0ODRidVlIVkxLd3EwclM3dzBabTNkUXlp0gG-AUFVX3lxTE1TcHhDY2RaUmJLTFhDaHVYdkF6TXgydzRQcFk3VVJqaHhBd1F0NDRIb0tyMkJpZFBweTRwQkZ0Q0h5c1VGY0VjYjMwMTJybkRsSUJKRElhUHgzQS1XSl82NGtCRzV3dUFQSWpUenZsam41Z2o0eW1fcHFkN2o3MWFpOG9nR0VpQV9SWEhqNVFhdzR2aGZwLUFydmY5Wk56Snl0V2dtRHZuWkp3a1JRbHFnZlFDMmxsX3Vyb3Q3MHc?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    },
+    {
+     "medio": "Diario de Avisos",
+     "titulo": "Dos urgencias médicas simultáneas obligan a desviar sendos aviones a Tenerife Sur y Lanzarote",
+     "url": "https://diariodeavisos.elespanol.com/2027/01/urgencias-medicas-aviones-canarias/",
+     "nivel": "B",
+     "resumen": "Uno de los aviones solicitó la presencia preventiva de los servicios de emergencia en tierra y presentó un sobrecalentamiento de los frenos"
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Dos aviones son desviados a aeropuertos de Canarias por urgencias médicas a bordo",
+   "resumen": "Dos vuelos internacionales tuvieron que aterrizar en las islas tras declararse problemas de salud graves en pasajeros durante el trayecto. Los servicios sanitarios insulares asistieron a los afectados inmediatamente después del aterrizaje.",
+   "con_modelo": true
+  },
+  {
+   "id": "canarias8",
+   "seccion": "canarias",
+   "titulo": "Fernando Clavijo se congela el sueldo en 2027: esto es lo que cobra el presidente de Canarias",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm1oTVRzc3VhOExwOGFPWmhyWTNhS2NHSTZ5eHVtTVBFUEEzUHN2NDc3YzVxOEpiaXdGMUFWdjhjTGRENG1KU0RvTkxHVTNDRjV6N2NjNGdoZm8ybnNRZWRNallmS0o3VnUta0x4T29LeTF1NGowQzJaZ0RKRElHa0RBbWduV1pObzd4TS1aN0tkZkJMb0dwVzhKWXNpaEXSAaQBQVVfeXFMTU9PNGxINW1JaUJCNWFaMm14YjNZMV9Mb2JKTnR0d3hRVzNyYWdZdk5MV0xOTXFxV3VyMVhuSEFQLWFTZWtVM3ZBeUg3a29mbF9xbDNXQ2RGQnNUSDJ6aGNlMndjMWVkT3BsOFg3enZ2anZKYjdCbElFTHpjcXZXTENsNGFqSVhnZWFhSWtpY0pNNzU1d2VxdUl3amp1V1NCdzlmNnc?oc=5",
+   "medio": "Google News · Canarias política",
+   "nivel": "B",
+   "img": "",
+   "fiab": "confirmada",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Google News · Canarias política",
+     "titulo": "Fernando Clavijo se congela el sueldo en 2027: esto es lo que cobra el presidente de Canarias",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm1oTVRzc3VhOExwOGFPWmhyWTNhS2NHSTZ5eHVtTVBFUEEzUHN2NDc3YzVxOEpiaXdGMUFWdjhjTGRENG1KU0RvTkxHVTNDRjV6N2NjNGdoZm8ybnNRZWRNallmS0o3VnUta0x4T29LeTF1NGowQzJaZ0RKRElHa0RBbWduV1pObzd4TS1aN0tkZkJMb0dwVzhKWXNpaEXSAaQBQVVfeXFMTU9PNGxINW1JaUJCNWFaMm14YjNZMV9Mb2JKTnR0d3hRVzNyYWdZdk5MV0xOTXFxV3VyMVhuSEFQLWFTZWtVM3ZBeUg3a29mbF9xbDNXQ2RGQnNUSDJ6aGNlMndjMWVkT3BsOFg3enZ2anZKYjdCbElFTHpjcXZXTENsNGFqSVhnZWFhSWtpY0pNNzU1d2VxdUl3amp1V1NCdzlmNnc?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    },
+    {
+     "medio": "Gobierno de Canarias",
+     "titulo": "Fernando Clavijo se congela el sueldo en 2027: esto es lo que cobra el presidente de Canarias",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZm1oTVRzc3VhOExwOGFPWmhyWTNhS2NHSTZ5eHVtTVBFUEEzUHN2NDc3YzVxOEpiaXdGMUFWdjhjTGRENG1KU0RvTkxHVTNDRjV6N2NjNGdoZm8ybnNRZWRNallmS0o3VnUta0x4T29LeTF1NGowQzJaZ0RKRElHa0RBbWduV1pObzd4TS1aN0tkZkJMb0dwVzhKWXNpaEXSAaQBQVVfeXFMTU9PNGxINW1JaUJCNWFaMm14YjNZMV9Mb2JKTnR0d3hRVzNyYWdZdk5MV0xOTXFxV3VyMVhuSEFQLWFTZWtVM3ZBeUg3a29mbF9xbDNXQ2RGQnNUSDJ6aGNlMndjMWVkT3BsOFg3enZ2anZKYjdCbElFTHpjcXZXTENsNGFqSVhnZWFhSWtpY0pNNzU1d2VxdUl3amp1V1NCdzlmNnc?oc=5",
+     "nivel": "B",
+     "resumen": ""
+    }
+   ],
+   "destacada": false,
+   "denso": true,
+   "titulo_es": "Fernando Clavijo mantendrá congelado su salario como presidente autonómico en 2027",
+   "resumen": "El titular del Gobierno de Canarias acordó no aplicar subidas a su retribución oficial durante el presente ejercicio. La decisión fija la remuneración institucional del mandatario regional sin variaciones respecto al periodo previo.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion4",
    "seccion": "motion",
-   "titulo": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
-   "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/",
+   "titulo": "Creating a Procedural Forest Creature in Houdini & Blender",
+   "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
    "medio": "80 Level",
    "nivel": "B",
-   "img": "https://cdn.80.lv/api/upload/post/42781/images/6b2e536dacd9b/cover_800x800.jpg",
+   "img": "https://cdn.80.lv/api/upload/post/42780/images/6b2e4c9b8cb3e/cover_800x800.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
      "medio": "80 Level",
-     "titulo": "Creating Tribal-Inspired Female Warrior Character Portrait In 3D",
-     "url": "https://80.lv/articles/creating-tribal-inspired-female-warrior-character-portrait-in-3d/",
+     "titulo": "Creating a Procedural Forest Creature in Houdini & Blender",
+     "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
      "nivel": "B",
-     "resumen": "Quentin Pinaud explained how he translated a 2D illustration into 3D while preserving its comic-book aesthetic, sharing his technique for creating outlines and tips for rendering hand-painted textures."
+     "resumen": "Oleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with Vellum, and rigged it by hand."
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "Cómo trasladar una ilustración 2D a un personaje 3D con estética de cómic",
-   "resumen": "El artista Quentin Pinaud detalla el flujo de trabajo para conservar el trazo tradicional al esculpir e iluminar personajes en tres dimensiones. Su técnica combina renderizado no fotorrealista, extracción de contornos estilizados y texturas pintadas a mano.",
+   "titulo_es": "Creación procedural de una criatura de bosque combinando Houdini y Blender",
+   "resumen": "El artista Oleg Mendelson detalló el flujo de trabajo empleado para generar una criatura procedural desde el esqueleto interior hasta la superficie. El proceso incluyó simulaciones de cuerdas y suciedad mediante el motor Vellum y el posterior rig manual en Blender.",
    "con_modelo": true
   },
   {
    "id": "motion0",
+   "seccion": "motion",
+   "titulo": "Bose: Immersive Audio Brand Identity by COLLINS",
+   "url": "https://abduzeedo.com/bose-immersive-audio-brand-identity-collins/",
+   "medio": "Abduzeedo",
+   "nivel": "B",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_bose-collins.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Abduzeedo",
+     "titulo": "Bose: Immersive Audio Brand Identity by COLLINS",
+     "url": "https://abduzeedo.com/bose-immersive-audio-brand-identity-collins/",
+     "nivel": "B",
+     "resumen": "COLLINS evolved the Bose brand identity for its 60-year mark, shifting from pure acoustic engineering to a kinetic system built around sound. Bose has been engineering audio hardware since 1964, and f..."
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Collins rediseña la identidad de marca de Bose con un sistema visual cinético",
+   "resumen": "El estudio Collins presentó la nueva identidad de marca para Bose con motivo de su 60 aniversario. La propuesta traslada la ingeniería acústica tradicional a un lenguaje visual dinámico y cinético articulado alrededor del comportamiento del sonido.",
+   "con_modelo": true
+  },
+  {
+   "id": "motion10",
    "seccion": "motion",
    "titulo": "2026 Recap: The Best 3D Prop Breakdowns of the Year",
    "url": "https://80.lv/articles/2026-recap-the-best-3d-prop-breakdowns-of-the-year/",
@@ -1481,37 +1482,12 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Recopilación de los mejores desgloses técnicos de modelado 3D del año",
-   "resumen": "Una selección de proyectos reúne los flujos de trabajo más destacados en creación de accesorios, armamento y piezas mecánicas complejas. Los tutoriales desglosan el proceso completo desde el bloqueo geométrico hasta el sombreado final.",
+   "titulo_es": "Recopilación de los desgloses técnicos de modelado 3D de atrezo más destacados de 2026",
+   "resumen": "Una selección técnica revisa los mejores procesos de modelado y texturizado de objetos tridimensionales del año. El análisis abarca desde componentes mecánicos complejos hasta accesorios orgánicos y complementos de vestuario.",
    "con_modelo": true
   },
   {
-   "id": "motion5",
-   "seccion": "motion",
-   "titulo": "2026 was the year AI plagiarism became a real problem in art and design",
-   "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
-   "medio": "Creative Bloq",
-   "nivel": "B",
-   "img": "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1920-80.jpg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Creative Bloq",
-     "titulo": "2026 was the year AI plagiarism became a real problem in art and design",
-     "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
-     "nivel": "B",
-     "resumen": "Stephanie Garber is just the latest victim."
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "El impacto del plagio con IA en el diseño visual y la ilustración comercial",
-   "resumen": "El sector creativo afronta un aumento de reclamaciones por apropiación indebida de estilos visuales mediante modelos generativos entrenados sin consentimiento. Autores de portadas editoriales denuncian cómo estas prácticas precarizan los encargos de arte original.",
-   "con_modelo": true
-  },
-  {
-   "id": "motion9",
+   "id": "motion11",
    "seccion": "motion",
    "titulo": "Alireza Moradpour | Nourison “Holiday Mess”",
    "url": "https://motionographer.com/quickie/alireza-moradpour-nourison-holiday-mess/",
@@ -1531,12 +1507,12 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Alireza Moradpour dirige la animación comercial de estilo stop-motion 'Holiday Mess'",
-   "resumen": "El director presenta una pieza animada en 3D que combina texturas táctiles y estética de muñecos clásicos para la firma Nourison. El cortometraje destaca por su iluminación expresiva y la integración de físicas en la limpieza de una alfombra.",
+   "titulo_es": "Alireza Moradpour publica la animación publicitaria 'Holiday Mess' para Nourison",
+   "resumen": "El director y animador Alireza Moradpour realizó una pieza audiovisual corta centrada en una escena de animación de personajes y limpieza de escenario. La pieza combina dirección de arte y composición visual para una campaña comercial.",
    "con_modelo": true
   },
   {
-   "id": "motion11",
+   "id": "motion13",
    "seccion": "motion",
    "titulo": "Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
    "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
@@ -1556,83 +1532,83 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Pinaffo & Pluvinage crean autómatas cinéticos que ondulan seda y color en el espacio",
-   "resumen": "Una instalación de siete mecanismos sincronizados agita grandes telas bicolores en el interior de una capilla histórica. La coreografía mecánica genera ondas fluidas y contrastes visuales a partir del movimiento controlado del aire.",
+   "titulo_es": "Pinaffo & Pluvinage crean una instalación cinética de autómatas sincronizados en una capilla",
+   "resumen": "El dúo de diseñadores instaló siete dispositivos mecánicos automatizados en el interior de un templo histórico. Los mecanismos mueven paneles de seda bicolor por el aire de forma coordinada generando patrones continuos de movimiento.",
    "con_modelo": true
   },
   {
-   "id": "motion3",
+   "id": "motion8",
    "seccion": "motion",
-   "titulo": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
-   "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/",
-   "medio": "80 Level",
+   "titulo": "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
+   "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
+   "medio": "Creative Bloq",
    "nivel": "B",
-   "img": "https://cdn.80.lv/api/upload/post/42690/images/6b25826b10732/cover_800x800.jpg",
+   "img": "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1920-80.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "80 Level",
-     "titulo": "This Dreamy Action Roguelike Blends Deadlock & Alice: Madness Returns",
-     "url": "https://80.lv/articles/this-dreamy-action-roguelike-blends-deadlock-alice-madness-returns/",
+     "medio": "Creative Bloq",
+     "titulo": "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
+     "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
      "nivel": "B",
-     "resumen": "The upcoming action roguelike Koshmar: The Last Reverie from Purple Ray Studio follows a mortician's daughter who can lucid dream and travel between the real and the dream worlds."
+     "resumen": "Indie developers predict a renewed appetite for single-player games and original ideas in 2027."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "El apartado visual de Koshmar combina la estética de Deadlock y Alice Madness Returns",
-   "resumen": "Purple Ray Studio muestra el arte conceptual y modelado de su próximo juego de acción onírica. La dirección artística destaca por su ambientación decadente y el uso de transiciones estilizadas entre mundos lúcidos y reales.",
+   "titulo_es": "Desarrolladores independientes analizan la influencia del diseño de GTA 6 en la industria",
+   "resumen": "Estudios y creadores independientes debaten cómo el estándar visual y mecánico establecido por los grandes lanzamientos condicionará las mecánicas para un solo jugador en los próximos desarrollos.",
    "con_modelo": true
   },
   {
-   "id": "motion10",
+   "id": "motion9",
    "seccion": "motion",
-   "titulo": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
-   "url": "https://www.thisiscolossal.com/2026/12/january-2027-opportunities-open-calls-residencies-grants-for-artists/",
-   "medio": "Colossal",
+   "titulo": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
+   "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
+   "medio": "Creative Bloq",
    "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/aurora-1.jpg",
+   "img": "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1920-80.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Colossal",
-     "titulo": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
-     "url": "https://www.thisiscolossal.com/2026/12/january-2027-opportunities-open-calls-residencies-grants-for-artists/",
+     "medio": "Creative Bloq",
+     "titulo": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
+     "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
      "nivel": "B",
-     "resumen": "New year, new opportunities! Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article January 2027 Opportunities: Open Calls, Residencies, and Grants for A"
+     "resumen": "André Pelaes David finds strength in simplicity."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Convocatorias abiertas de residencias y becas de creación artística para 2027",
-   "resumen": "Colossal recopila las fechas límite de programas internacionales de financiación y residencias para creadores visuales. Las convocatorias incluyen estancias para escultura, arte interactivo e investigación multidisciplinar.",
+   "titulo_es": "El ilustrador André Pelaes David expone su metodología de boceto analógico para arte digital",
+   "resumen": "El artista mostró su proceso de conceptualización gráfica basado en ilustraciones manuales con bolígrafo. Este método le permite definir la estructura y proporciones básicas antes de transferir el trabajo a entornos digitales.",
    "con_modelo": true
   },
   {
-   "id": "motion12",
+   "id": "motion2",
    "seccion": "motion",
-   "titulo": "Our Favorite Stories of 2026",
-   "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
-   "medio": "Colossal",
+   "titulo": "Packaging Design: OnePlus by Alphabet",
+   "url": "https://abduzeedo.com/oneplus-packaging-design-alphabet/",
+   "medio": "Abduzeedo",
    "nivel": "B",
-   "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/07/popup.gif",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/oneplus-packaging-hero.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Colossal",
-     "titulo": "Our Favorite Stories of 2026",
-     "url": "https://www.thisiscolossal.com/2026/12/our-favorite-stories-of-2026/",
+     "medio": "Abduzeedo",
+     "titulo": "Packaging Design: OnePlus by Alphabet",
+     "url": "https://abduzeedo.com/oneplus-packaging-design-alphabet/",
      "nivel": "B",
-     "resumen": "Before turning the page on 2026, we're sharing some of the best stories of the year. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Our Favorite "
+     "resumen": "Alphabet’s OnePlus packaging design uses a flexible grid, red panels, and simple product drawings to connect phones, cases and chargers. I love looking at the way a design system works when you have t..."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Selección editorial con las piezas de arte contemporáneo e instalación más vistas",
-   "resumen": "Un repaso anual reúne los proyectos visuales independientes con mayor repercusión estética y técnica en disciplinas como la escultura y el diseño experimental. El compendio subraya el valor del trabajo tangible y los montajes físicos a gran escala.",
+   "titulo_es": "Alphabet diseña un sistema de empaquetado modular y unificado para OnePlus",
+   "resumen": "El estudio Alphabet estructuró la identidad de empaquetado de OnePlus a través de cuadrículas geométricas y paneles en contraste. El sistema normaliza la presentación de teléfonos móviles, fundas y accesorios en una misma línea visual.",
    "con_modelo": true
   },
   {
@@ -1642,7 +1618,7 @@
    "url": "https://github.com/tiann/iDroid",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/21418b53789effa6629628196b0f01cd7d558f373227be7e3ce8bd7026131020/tiann/iDroid",
+   "img": "https://opengraph.githubassets.com/6b8ba03ef11007338c75c79a1ef7155170eedd957bcc212ea96e4e9fb82e4c5b/tiann/iDroid",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1651,23 +1627,23 @@
      "titulo": "tiann/iDroid: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
      "url": "https://github.com/tiann/iDroid",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (GPL-3.0) con 25115 estrellas, tema android. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
+     "resumen": "Repositorio de código abierto (GPL-3.0) con 25775 estrellas, tema android. Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation."
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "iDroid ejecuta sistemas iOS de forma nativa en Android sin emulación ni root",
-   "resumen": "Este repositorio de código abierto permite arrancar entornos iOS, iPadOS y watchOS directamente en una aplicación estándar de Android. El proyecto funciona sin requerir permisos de administrador ni capas lentas de traducción virtual.",
+   "titulo_es": "iDroid permite ejecutar versiones completas de iOS de forma nativa en dispositivos Android",
+   "resumen": "El proyecto de código abierto iDroid ofrece la posibilidad de ejecutar aplicaciones y entornos de iOS, iPadOS y macOS directamente en Android. El sistema opera como una aplicación estándar sin necesidad de rootear el terminal ni utilizar capas de emulación.",
    "con_modelo": true
   },
   {
-   "id": "curiosa2",
+   "id": "curiosa1",
    "seccion": "curiosa",
    "titulo": "codeWithNitish01/OpenUltron: Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before any",
    "url": "https://github.com/codeWithNitish01/OpenUltron",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/39720420465c2aa68bcbe94281495d3f786da4bafb01ac271ce4475efc1f9cdc/codeWithNitish01/OpenUltron",
+   "img": "https://opengraph.githubassets.com/8b2ceadc4ea250bd48782e284eecb6dda8071c170998c0e22cac4920a4d3a15c/codeWithNitish01/OpenUltron",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1676,67 +1652,17 @@
      "titulo": "codeWithNitish01/OpenUltron: Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before any",
      "url": "https://github.com/codeWithNitish01/OpenUltron",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (Apache-2.0) con 6605 estrellas, tema android. Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open sou"
+     "resumen": "Repositorio de código abierto (Apache-2.0) con 6801 estrellas, tema android. Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open sou"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "OpenUltron, un asistente por voz local para controlar el sistema en Windows y Android",
-   "resumen": "Una herramienta gratuita de código abierto diseñada para ejecutar órdenes directas en el ordenador o teléfono sin costes de suscripción. El sistema solicita confirmación manual antes de realizar modificaciones críticas o ejecutar tareas sensibles.",
+   "titulo_es": "OpenUltron, asistente por voz de código abierto para automatizar tareas en Windows y Android",
+   "resumen": "OpenUltron es un desarrollo gratuito bajo licencia Apache que integra control por voz y gestión automatizada del sistema operativo en PC y teléfonos móviles. El software incorpora solicitudes de confirmación antes de ejecutar operaciones críticas.",
    "con_modelo": true
   },
   {
-   "id": "curiosa4",
-   "seccion": "curiosa",
-   "titulo": "DIY E-Paper Clamshell Typer",
-   "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
-   "medio": "Hackaday",
-   "nivel": "B",
-   "img": "https://hackaday.com/wp-content/uploads/2026/12/e-inktyper-feature_fe7566.png",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Hackaday",
-     "titulo": "DIY E-Paper Clamshell Typer",
-     "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
-     "nivel": "B",
-     "resumen": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Construyen una máquina de escribir portátil con pantalla e-ink y microcontrolador ESP32",
-   "resumen": "El proyecto integra un panel de tinta electrónica de 4,26 pulgadas, teclado mecánico ortolineal y carcasa plegable impresa en 3D. El dispositivo opera con bajo consumo energético y está pensado para escritura sin distracciones.",
-   "con_modelo": true
-  },
-  {
-   "id": "curiosa8",
-   "seccion": "curiosa",
-   "titulo": "This cool ESP32-C3 project turns your Wi-Fi and Bluetooth signals into a lovely landscape",
-   "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-turns-your-wi-fi-and-bluetooth-signals-into-a-lovely-landscape/",
-   "medio": "XDA",
-   "nivel": "B",
-   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/yoke-air-radar-featured-fbd4e04362defb9e2adf5737cc26813b.jpeg",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "XDA",
-     "titulo": "This cool ESP32-C3 project turns your Wi-Fi and Bluetooth signals into a lovely landscape",
-     "url": "https://www.xda-developers.com/this-cool-esp32-c3-project-turns-your-wi-fi-and-bluetooth-signals-into-a-lovely-landscape/",
-     "nivel": "B",
-     "resumen": "It's really easy to forget that our homes are full to the brim with signals from all kinds of devices. At the very least, there's a good chance you have both Wi-Fi and Bluetooth signals pinging around your home."
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Un proyecto con ESP32-C3 traduce el tráfico Wi-Fi y Bluetooth en arte generativo",
-   "resumen": "Mediante el escaneo en tiempo real de paquetes y señales inalámbricas del entorno doméstico, este circuito crea paisajes visuales abstractos en pantalla. Cada tipo de dispositivo conectado altera la topografía y los colores de la escena.",
-   "con_modelo": true
-  },
-  {
-   "id": "curiosa1",
+   "id": "curiosa2",
    "seccion": "curiosa",
    "titulo": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40",
    "url": "https://github.com/INK-Q/agy-fast",
@@ -1751,38 +1677,88 @@
      "titulo": "INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40",
      "url": "https://github.com/INK-Q/agy-fast",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 6664 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
+     "resumen": "Repositorio de código abierto (MIT) con 6729 estrellas, tema plugin. Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "agy-fast, plugin MCP que reduce llamadas a LLM y consumo de tokens hasta un 34%",
-   "resumen": "Un complemento ligero para entornos IDE y de línea de comandos que optimiza los mensajes enviados a través del protocolo Model Context Protocol. Permite rebajar la cuota de uso de tokens y el volumen de datos en flujos de programación asistida.",
+   "titulo_es": "agy-fast, acelerador MCP de código abierto para optimizar consumo y velocidad en entornos LLM",
+   "resumen": "Un plugin de integración ligera para Google Antigravity optimiza el tráfico de datos y reduce los turnos de consulta a modelos de lenguaje. Las mediciones reportan descensos del 31% en cuota de tokens y un 40% en tráfico de subida.",
    "con_modelo": true
   },
   {
-   "id": "curiosa9",
+   "id": "curiosa6",
    "seccion": "curiosa",
-   "titulo": "5 Home Assistant blueprints the community swears by in winter",
-   "url": "https://www.howtogeek.com/home-assistant-blueprints-the-community-swears-by-in-winter/",
-   "medio": "How-To Geek",
+   "titulo": "My Steam Deck doubles as the admin terminal for my homelab, and it's better at it than my laptop",
+   "url": "https://www.xda-developers.com/my-steam-deck-doubles-as-the-admin-terminal-for-my-homelab/",
+   "medio": "XDA",
    "nivel": "B",
-   "img": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/the-home-assistant-blueprints-exchange-on-an-iphone-1.jpg",
+   "img": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/steam-deck-server-terminal-2-aa6e103f00fe4defd0b77303e17ca6ef.jpg",
    "fiab": "una sola fuente",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "How-To Geek",
-     "titulo": "5 Home Assistant blueprints the community swears by in winter",
-     "url": "https://www.howtogeek.com/home-assistant-blueprints-the-community-swears-by-in-winter/",
+     "medio": "XDA",
+     "titulo": "My Steam Deck doubles as the admin terminal for my homelab, and it's better at it than my laptop",
+     "url": "https://www.xda-developers.com/my-steam-deck-doubles-as-the-admin-terminal-for-my-homelab/",
      "nivel": "B",
-     "resumen": "Nabu, it's cold outside."
+     "resumen": "I love this little console, as a console"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Cinco automatizaciones comunitarias para optimizar Home Assistant durante el invierno",
-   "resumen": "Una selección de 'blueprints' listos para importar permite sincronizar calefacción, detección de presencia y control de persianas según las temperaturas exteriores. Los esquemas reducen la complejidad de configuración en plataformas de domótica local.",
+   "titulo_es": "Uso de la consola Steam Deck como terminal de control para servidores y redes domésticas",
+   "resumen": "Un proyecto técnico documenta la adaptación de la consola portátil Steam Deck para funciones de administración de infraestructura local. El dispositivo se utiliza como estación portátil de control para gestionar servidores de pruebas y servicios de red.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa3",
+   "seccion": "curiosa",
+   "titulo": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+   "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+   "medio": "Hackaday",
+   "nivel": "B",
+   "img": "https://hackaday.com/wp-content/uploads/2027/01/MiniMainframe-Z80-scottBaker.jpg",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hackaday",
+     "titulo": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+     "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+     "nivel": "B",
+     "resumen": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There’d be a processor in one cabinet, storage in another, and so …read more"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Construyen un mini-mainframe funcional conectando ocho microprocesadores clásicos de 8 bits",
+   "resumen": "Un experimento de hardware retro recrea la arquitectura distribuida de los servidores históricos conectando ocho CPUs de ocho bits en una sola placa. El circuito coordina el almacenamiento y la capacidad de cómputo de cada módulo.",
+   "con_modelo": true
+  },
+  {
+   "id": "curiosa4",
+   "seccion": "curiosa",
+   "titulo": "Passively Detecting Airplanes with Weather Radar",
+   "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+   "medio": "Hackaday",
+   "nivel": "B",
+   "img": "https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "Hackaday",
+     "titulo": "Passively Detecting Airplanes with Weather Radar",
+     "url": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+     "nivel": "B",
+     "resumen": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Desarrollan un método de radar pasivo para rastrear aviones con señales meteorológicas",
+   "resumen": "Un proyecto técnico describe la detección y seguimiento de tráfico aéreo mediante la captación pasiva de emisiones procedentes de radares de previsión del tiempo. La técnica no emite radiofrecuencia y procesa ecos indirectos de las señales.",
    "con_modelo": true
   },
   {
@@ -1792,7 +1768,7 @@
    "url": "https://github.com/wrong-nebula/sculta",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/6ed83f7400110d893b725f66048a700b557391aa185cfdcf07824b980476eb8d/wrong-nebula/sculta",
+   "img": "https://opengraph.githubassets.com/36e3429b50ce41f79a9370fecb16b6f0baf0c4f88b85b99ee0097dcde4387b2f/wrong-nebula/sculta",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1801,38 +1777,38 @@
      "titulo": "wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
      "url": "https://github.com/wrong-nebula/sculta",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 43262 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+     "resumen": "Repositorio de código abierto (MIT) con 43867 estrellas, tema 3d. A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     }
    ],
    "destacada": true,
    "denso": false,
-   "titulo_es": "sculta: motor de modelado 3D B-rep en Rust de 1,2 MB diseñado para agentes de IA",
-   "resumen": "Una alternativa ultraligera a la ejecución sin interfaz de Blender que opera mediante línea de comandos y como servidor MCP. El motor ofrece modelado paramétrico B-rep y generación de geometría con un consumo insignificante de memoria.",
+   "titulo_es": "Sculta, motor 3D ultraligero en Rust para modelado procedural y agentes autónomos",
+   "resumen": "Sculta es un motor de modelado B-rep de 1,2 MB programado en Rust pensado como alternativa ligera a Blender headless. Incluye interfaz de línea de comandos y compatibilidad con servidores MCP para interactuar con agentes de software.",
    "con_modelo": true
   },
   {
-   "id": "radar0",
+   "id": "radar13",
    "seccion": "radar",
-   "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "medio": "GitHub",
+   "titulo": "Unsloth Creative Studio",
+   "url": "https://www.producthunt.com/products/unsloth",
+   "medio": "Product Hunt",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/29e25f6c653850641ac50dbb92335e7b22182664c494434e8ffc074870a1fbb2/walidboulanouar/freefall",
+   "img": "",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "GitHub",
-     "titulo": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-     "url": "https://github.com/walidboulanouar/freefall",
+     "medio": "Product Hunt",
+     "titulo": "Unsloth Creative Studio",
+     "url": "https://www.producthunt.com/products/unsloth",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (MIT) con 48426 estrellas, tema windows. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+     "resumen": "Create images, video and audio with local AI Discussion | Link"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "freefall: agente de código abierto para interacción por voz y pantalla",
-   "resumen": "Una alternativa abierta a OpenAI Skydive orientada a la navegación y pulsación automática de interfaces gráficas. Funciona con cualquier modelo de lenguaje para interpretar órdenes y manipular elementos en el escritorio.",
+   "titulo_es": "Unsloth Creative Studio, herramienta de código abierto para generar imagen, vídeo y audio local",
+   "resumen": "Se ha presentado una suite de software enfocada a creadores que reúne generación multimedia mediante modelos de IA ejecutados enteramente en local. La herramienta permite procesar audio, vídeo e imágenes sin dependencia de servicios externos.",
    "con_modelo": true
   },
   {
@@ -1842,7 +1818,7 @@
    "url": "https://github.com/LewisOrton/tailremote",
    "medio": "GitHub",
    "nivel": "C",
-   "img": "https://opengraph.githubassets.com/a51d127c394e6e4c9e82b782a97f2209a5bde924e6b77b05f29f81f42840f632/LewisOrton/tailremote",
+   "img": "https://opengraph.githubassets.com/a89e2ef666a7d0de2e99d374193e2e0dc8326aad6714d601a07b2c74673726a5/LewisOrton/tailremote",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
@@ -1851,42 +1827,67 @@
      "titulo": "LewisOrton/tailremote: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
      "url": "https://github.com/LewisOrton/tailremote",
      "nivel": "C",
-     "resumen": "Repositorio de código abierto (AGPL-3.0) con 20956 estrellas, tema windows. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN."
+     "resumen": "Repositorio de código abierto (AGPL-3.0) con 21266 estrellas, tema windows. The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN."
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "tailremote: cliente de escritorio remoto nativo de 0,5 MB y bajísima latencia",
-   "resumen": "Una utilidad multiplataforma compatible con Windows que ofrece transmisión gráfica de alto rendimiento sobre redes Tailscale o LAN local. Ocupa medio megabyte en disco y prescinde de componentes pesados de empaquetado.",
+   "titulo_es": "Tailremote, cliente de escritorio remoto nativo de baja latencia para Windows y Tailscale",
+   "resumen": "Tailremote ofrece control remoto de escritorios mediante un ejecutable nativo de solo 0,5 MB optimizado para Windows. El sistema prioriza el ancho de banda mínimo y la baja latencia operando a través de redes locales o enlaces Tailscale.",
    "con_modelo": true
   },
   {
-   "id": "radar4",
+   "id": "radar8",
    "seccion": "radar",
-   "titulo": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-   "url": "https://github.com/sunmodza/picgrep",
-   "medio": "Show HN",
+   "titulo": "Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card",
+   "url": "https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/",
+   "medio": "gHacks",
+   "nivel": "B",
+   "img": "https://www.ghacks.net/wp-content/uploads/2027/01/second-seat-windows-11-two-users-one-pc.webp",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "gHacks",
+     "titulo": "Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card",
+     "url": "https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/",
+     "nivel": "B",
+     "resumen": "Second Seat is a free, open source tool that lets two people use one Windows 11 PC at the same time, each with their own monitor, keyboard, mouse,… Thank you for being a Ghacks reader. The post Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing "
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Second Seat permite compartir un PC con Windows 11 en dos puestos de trabajo simultáneos",
+   "resumen": "Second Seat es una utilidad gratuita y abierta diseñada para configurar dos puestos independientes conectados a una misma torre con Windows 11. Cada usuario dispone de monitor, teclado y ratón propios compartiendo los recursos de la tarjeta gráfica.",
+   "con_modelo": true
+  },
+  {
+   "id": "radar14",
+   "seccion": "radar",
+   "titulo": "Stem Fission by Meta",
+   "url": "https://www.producthunt.com/products/meta",
+   "medio": "Product Hunt",
    "nivel": "C",
-   "img": "https://repository-images.githubusercontent.com/1517050653/547f5aa0-e49e-4e75-9cff-2d7275c06b06",
+   "img": "",
    "fiab": "rumor",
    "alarma": 0,
    "versiones": [
     {
-     "medio": "Show HN",
-     "titulo": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-     "url": "https://github.com/sunmodza/picgrep",
+     "medio": "Product Hunt",
+     "titulo": "Stem Fission by Meta",
+     "url": "https://www.producthunt.com/products/meta",
      "nivel": "C",
-     "resumen": "Article URL: https://github.com/sunmodza/picgrep Comments URL: https://news.ycombinator.com/item?id=51129845 Points: 211 # Comments: 41"
+     "resumen": "Split any song into vocals, drums, bass and the rest Discussion | Link"
     }
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "picgrep: búsqueda local de imágenes en terminal mediante CLIP y reconocimiento OCR",
-   "resumen": "Herramienta que emula la velocidad de ripgrep para localizar archivos gráficos en el disco mediante descripciones en lenguaje natural o texto contenido en las imágenes. Permite búsquedas complejas con operadores booleanos sin subir datos a la nube.",
+   "titulo_es": "Stem Fission de Meta permite separar pistas de voz, batería y bajo de cualquier pista de audio",
+   "resumen": "Meta ha lanzado una herramienta enfocada a dividir cualquier pista musical en tallos o elementos aislados como voces, percusión y líneas de bajo. La utilidad facilita tareas de remezcla y edición sonora.",
    "con_modelo": true
   },
   {
-   "id": "radar13",
+   "id": "radar12",
    "seccion": "radar",
    "titulo": "Audial Audio to MIDI",
    "url": "https://www.producthunt.com/products/audialmusic-ai",
@@ -1906,8 +1907,33 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Audial: herramienta para transcribir grabaciones de audio en pistas MIDI",
-   "resumen": "Esta utilidad procesa archivos o stems musicales y extrae la información melódica y rítmica a ficheros MIDI reproducibles. Su algoritmo alcanza un 94% de precisión en la detección de patrones de percusión y baterías.",
+   "titulo_es": "Audial Audio to MIDI convierte grabaciones y elementos de percusión en notas MIDI editables",
+   "resumen": "Audial es un conversor de audio a información MIDI capaz de extraer notas con alta fidelidad a partir de pistas aisladas. El sistema está optimizado para identificar patrones rítmicos y transcripciones de batería.",
+   "con_modelo": true
+  },
+  {
+   "id": "radar7",
+   "seccion": "radar",
+   "titulo": "Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content",
+   "url": "https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/",
+   "medio": "gHacks",
+   "nivel": "B",
+   "img": "https://www.ghacks.net/wp-content/uploads/2027/01/ladybird-browser-alpha-windows-download.webp",
+   "fiab": "una sola fuente",
+   "alarma": 0,
+   "versiones": [
+    {
+     "medio": "gHacks",
+     "titulo": "Ladybird Browser Alpha Arrives on Windows With Direct3D Rendering and a Sandbox for Web Content",
+     "url": "https://www.ghacks.net/2027/01/01/ladybird-browser-alpha-windows-download/",
+     "nivel": "B",
+     "resumen": "The Ladybird browser is now available for Windows as an alpha, starting with version 2026.53.0. Andreas Kling announced the Windows build on December 30, and a second release… Thank you for being a Ghacks reader. The post Ladybird Browser Alpha Arrives on Wind"
+    }
+   ],
+   "destacada": false,
+   "denso": false,
+   "titulo_es": "Ladybird lanza su primera versión alfa para Windows con motor gráfico Direct3D",
+   "resumen": "El navegador web independiente Ladybird publicó su compilación inicial para sistemas Windows. La versión introduce renderizado acelerado mediante la API Direct3D y arquitectura de aislamiento seguro para la ejecución de contenidos web.",
    "con_modelo": true
   },
   {
@@ -1931,58 +1957,8 @@
    ],
    "destacada": false,
    "denso": false,
-   "titulo_es": "Kanti TTS: modelo de síntesis de voz en CPU de 254 KB para ejecución local",
-   "resumen": "Una biblioteca neural extremadamente ligera optimizada para generar voz sintética sin aceleración gráfica dedicada. Resulta adecuada para integrar locuciones básicas en utilidades de escritorio sin penalizar el rendimiento del sistema.",
-   "con_modelo": true
-  },
-  {
-   "id": "radar11",
-   "seccion": "radar",
-   "titulo": "Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch",
-   "url": "https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/",
-   "medio": "gHacks",
-   "nivel": "B",
-   "img": "https://www.ghacks.net/wp-content/uploads/2026/12/intel-computing-improvement-program-ssd-writes.webp",
-   "fiab": "una sola fuente",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "gHacks",
-     "titulo": "Intel Computing Improvement Program Wrote 11.5GB a Day on a Laptop and Logs Every Program Launch",
-     "url": "https://www.ghacks.net/2026/12/31/intel-computing-improvement-program-ssd-writes/",
-     "nivel": "B",
-     "resumen": ""
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "El programa de telemetría de Intel escribía hasta 11,5 GB diarios en unidades SSD",
-   "resumen": "Análisis técnicos demuestran que el módulo Computing Improvement Program de Intel registra cada inicio de aplicación y genera escrituras masivas en disco. Los usuarios recomiendan verificar si el servicio opcional está activo en sistemas Windows.",
-   "con_modelo": true
-  },
-  {
-   "id": "radar3",
-   "seccion": "radar",
-   "titulo": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "url": "https://john-leitch.github.io/win31.html",
-   "medio": "Show HN",
-   "nivel": "C",
-   "img": "",
-   "fiab": "rumor",
-   "alarma": 0,
-   "versiones": [
-    {
-     "medio": "Show HN",
-     "titulo": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-     "url": "https://john-leitch.github.io/win31.html",
-     "nivel": "C",
-     "resumen": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough a"
-    }
-   ],
-   "destacada": false,
-   "denso": false,
-   "titulo_es": "Portan Windows 3.1 a WebAssembly con soporte de audio, impresión y aplicaciones",
-   "resumen": "El sistema operativo clásico ha sido adaptado para ejecutarse íntegramente en navegadores web mediante WASM sin necesidad de emuladores ni máquinas virtuales externas. Incluye soporte para periféricos serie, gráficos originales y sonido.",
+   "titulo_es": "Kanti TTS, modelo neuronal de síntesis de voz ligero de 254 KB optimizado para CPU",
+   "resumen": "Kanti TTS es un modelo de texto a voz de código abierto diseñado para ejecutarse con bajo consumo de memoria exclusivamente en procesadores comerciales. Ofrece salida de voz natural sin requerir aceleración gráfica dedicada.",
    "con_modelo": true
   }
  ]
